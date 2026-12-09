@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.diwan-ai/diwan",
+  "description": "Search Diwan, the open record of Arabic and MENA AI: models, datasets, MCP servers, skills.",
+  "repository": {
+    "url": "https://github.com/diwan-ai/diwan",
+    "source": "github",
+    "id": "1490566563",
+    "subfolder": "mcp"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@diwan-ai/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DIWAN_INDEX_URL",
+          "description": "Optional: a path or URL to another index.json",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "title": "Diwan",
+  "websiteUrl": "https://diwan-ai.github.io"
+}

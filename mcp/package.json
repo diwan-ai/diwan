@@ -26,5 +26,16 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^4.6.7"
-  }
+  },
+  "mcpName": "io.github.diwan-ai/diwan",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "arabic",
+    "arabic-nlp",
+    "mena",
+    "ai-agents",
+    "directory"
+  ],
+  "homepage": "https://diwan-ai.github.io"
 }
