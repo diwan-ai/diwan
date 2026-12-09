@@ -1,0 +1,14 @@
+id: awesome-arabic
+type: list
+name: "awesome-arabic"
+summary:
+  en: "A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP."
+  ar: ""
+url: https://github.com/01walid/awesome-arabic
+repo: 01walid/awesome-arabic
+publisher: "01walid"
+official: false
+regions: [MENA]
+tags: [dev, design, rtl, fonts]
+added: 2026-12-10
+last_checked: 2026-12-10

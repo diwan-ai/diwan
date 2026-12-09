@@ -1,0 +1,15 @@
+id: wasl-mcp
+type: mcp-server
+name: "wasl"
+summary:
+  en: "A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects."
+  ar: ""
+url: https://github.com/Moshe-ship/wasl
+repo: Moshe-ship/wasl
+publisher: "Moshe-ship"
+official: false
+license: MIT
+regions: [MENA]
+tags: [islamic, translation, dialects]
+added: 2026-12-10
+last_checked: 2026-12-10

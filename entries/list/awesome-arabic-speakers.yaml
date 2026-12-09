@@ -1,0 +1,15 @@
+id: awesome-arabic-speakers
+type: list
+name: "Awesome Arabic Speakers"
+summary:
+  en: "A community list of Arabic speakers who share talks and content in tech."
+  ar: ""
+url: https://github.com/sahaba-ai/awesome-arabic-speakers
+repo: sahaba-ai/awesome-arabic-speakers
+publisher: "sahaba-ai"
+official: false
+license: MIT
+regions: [MENA]
+tags: [community, people]
+added: 2026-12-10
+last_checked: 2026-12-10

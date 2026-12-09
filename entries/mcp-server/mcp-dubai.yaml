@@ -1,0 +1,15 @@
+id: mcp-dubai
+type: mcp-server
+name: "MCP-Dubai"
+summary:
+  en: "A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health."
+  ar: ""
+url: https://github.com/mahdi-salmanzade/MCP-Dubai
+repo: mahdi-salmanzade/MCP-Dubai
+publisher: "mahdi-salmanzade"
+official: false
+license: MIT
+regions: [AE]
+tags: [government, open-data, real-estate, transport]
+added: 2026-12-10
+last_checked: 2026-12-10

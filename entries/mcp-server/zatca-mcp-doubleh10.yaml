@@ -1,0 +1,14 @@
+id: zatca-mcp-doubleh10
+type: mcp-server
+name: "zatca-mcp"
+summary:
+  en: "A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices."
+  ar: ""
+url: https://github.com/DoubleH10/zatca-mcp
+repo: DoubleH10/zatca-mcp
+publisher: "DoubleH10"
+official: false
+regions: [SA]
+tags: [e-invoicing, zatca, tax]
+added: 2026-12-10
+last_checked: 2026-12-10

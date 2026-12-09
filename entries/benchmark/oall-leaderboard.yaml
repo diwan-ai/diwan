@@ -1,0 +1,14 @@
+id: oall-leaderboard
+type: benchmark
+name: "Open Arabic LLM Leaderboard (OALL)"
+summary:
+  en: "An open leaderboard that ranks open-weight LLMs on Arabic benchmarks."
+  ar: ""
+url: https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard
+publisher: "OALL"
+official: true
+official_evidence: https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard
+regions: [MENA]
+tags: [leaderboard, llm, evaluation]
+added: 2026-12-10
+last_checked: 2026-12-10

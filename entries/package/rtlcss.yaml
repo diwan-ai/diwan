@@ -1,0 +1,15 @@
+id: rtlcss
+type: package
+name: "RTLCSS"
+summary:
+  en: "Turns left-to-right CSS into right-to-left CSS."
+  ar: ""
+url: https://github.com/MohammadYounes/rtlcss
+repo: MohammadYounes/rtlcss
+publisher: "MohammadYounes"
+official: false
+license: MIT
+regions: [GLOBAL]
+tags: [rtl, css, frontend]
+added: 2026-12-10
+last_checked: 2026-12-10

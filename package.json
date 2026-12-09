@@ -1,0 +1,16 @@
+{
+  "name": "diwan",
+  "private": true,
+  "type": "module",
+  "description": "The open record of Arabic and MENA AI: models, datasets, packages, skills and MCP servers.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.8.0"
+  }
+}

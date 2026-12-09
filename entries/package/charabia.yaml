@@ -1,0 +1,16 @@
+id: charabia
+type: package
+name: "charabia"
+summary:
+  en: "The tokenizer behind Meilisearch search. It includes Arabic normalisation."
+  ar: ""
+url: https://github.com/meilisearch/charabia
+repo: meilisearch/charabia
+publisher: "Meilisearch"
+official: true
+official_evidence: https://github.com/meilisearch
+license: MIT
+regions: [GLOBAL]
+tags: [search, tokenizer, normalization]
+added: 2026-12-10
+last_checked: 2026-12-10

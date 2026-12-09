@@ -1,0 +1,15 @@
+id: pyarabic
+type: package
+name: "PyArabic"
+summary:
+  en: "A Python library for basic Arabic text work: letters, diacritics, normalisation."
+  ar: ""
+url: https://github.com/linuxscout/pyarabic
+repo: linuxscout/pyarabic
+publisher: "linuxscout"
+official: false
+license: GPL-3.0
+regions: [MENA]
+tags: [nlp, python, normalization]
+added: 2026-12-10
+last_checked: 2026-12-10

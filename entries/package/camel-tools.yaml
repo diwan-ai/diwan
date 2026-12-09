@@ -1,0 +1,16 @@
+id: camel-tools
+type: package
+name: "CAMeL Tools"
+summary:
+  en: "A Python suite for Arabic NLP: morphology, dialect identification, named entities and more."
+  ar: ""
+url: https://github.com/CAMeL-Lab/camel_tools
+repo: CAMeL-Lab/camel_tools
+publisher: "CAMeL Lab, NYU Abu Dhabi"
+official: true
+official_evidence: https://github.com/CAMeL-Lab
+license: MIT
+regions: [AE, MENA]
+tags: [nlp, python, morphology, dialects]
+added: 2026-12-10
+last_checked: 2026-12-10

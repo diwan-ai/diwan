@@ -1,0 +1,14 @@
+id: helm-arabic
+type: benchmark
+name: "HELM Arabic"
+summary:
+  en: "Stanford's holistic evaluation of language models on Arabic tasks."
+  ar: ""
+url: https://crfm.stanford.edu/2025/12/18/helm-arabic.html
+publisher: "Stanford CRFM"
+official: true
+official_evidence: https://crfm.stanford.edu/2025/12/18/helm-arabic.html
+regions: [MENA]
+tags: [leaderboard, llm, evaluation]
+added: 2026-12-10
+last_checked: 2026-12-10

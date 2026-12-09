@@ -1,0 +1,14 @@
+id: falcon-h1-arabic
+type: model
+name: "Falcon-H1-Arabic"
+summary:
+  en: "Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design."
+  ar: ""
+url: https://huggingface.co/blog/tiiuae/falcon-h1-arabic
+publisher: "TII"
+official: true
+official_evidence: https://huggingface.co/tiiuae
+regions: [AE]
+tags: [llm, open-weights]
+added: 2026-12-10
+last_checked: 2026-12-10

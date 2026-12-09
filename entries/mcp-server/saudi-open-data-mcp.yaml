@@ -1,0 +1,15 @@
+id: saudi-open-data-mcp
+type: mcp-server
+name: "Saudi Open Data MCP"
+summary:
+  en: "A community MCP server that gives AI agents access to curated Saudi official open data."
+  ar: ""
+url: https://github.com/raheb77/saudi-open-data-mcp
+repo: raheb77/saudi-open-data-mcp
+publisher: "raheb77"
+official: false
+license: Apache-2.0
+regions: [SA]
+tags: [government, open-data]
+added: 2026-12-10
+last_checked: 2026-12-10

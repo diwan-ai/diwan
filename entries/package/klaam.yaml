@@ -1,0 +1,16 @@
+id: klaam
+type: package
+name: "klaam"
+summary:
+  en: "Arabic speech recognition, classification and text-to-speech."
+  ar: ""
+url: https://github.com/ARBML/klaam
+repo: ARBML/klaam
+publisher: "ARBML"
+official: true
+official_evidence: https://github.com/ARBML
+license: MIT
+regions: [MENA]
+tags: [speech, asr, tts]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,15 @@
+id: storybook-addon-rtl
+type: package
+name: "storybook-addon-rtl"
+summary:
+  en: "A Storybook add-on to switch components between left-to-right and right-to-left."
+  ar: ""
+url: https://github.com/literalpie/storybook-addon-rtl
+repo: literalpie/storybook-addon-rtl
+publisher: "literalpie"
+official: false
+license: MIT
+regions: [GLOBAL]
+tags: [rtl, frontend, storybook]
+added: 2026-12-10
+last_checked: 2026-12-10

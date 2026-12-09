@@ -1,0 +1,14 @@
+id: jais
+type: model
+name: "Jais model family"
+summary:
+  en: "The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM."
+  ar: ""
+url: https://huggingface.co/IFM
+publisher: "MBZUAI Institute of Foundation Models"
+official: true
+official_evidence: https://huggingface.co/IFM
+regions: [AE]
+tags: [llm, open-weights, speech]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,15 @@
+id: awesome-arabic-claude-skills
+type: list
+name: "Awesome Arabic Claude Skills"
+summary:
+  en: "Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers."
+  ar: ""
+url: https://github.com/EngDawood/awesome-arabic-claude-skills
+repo: EngDawood/awesome-arabic-claude-skills
+publisher: "EngDawood"
+official: false
+license: MIT
+regions: [MENA]
+tags: [skills, claude-code, mcp]
+added: 2026-12-10
+last_checked: 2026-12-10

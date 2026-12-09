@@ -1,0 +1,15 @@
+id: nbrain-zatca-mcp
+type: mcp-server
+name: "NBrain ZATCA MCP"
+summary:
+  en: "An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing."
+  ar: ""
+url: https://github.com/NBrain-Studio/nbrain-zatca-mcp
+repo: NBrain-Studio/nbrain-zatca-mcp
+publisher: "NBrain"
+official: false
+license: MIT
+regions: [SA, AE]
+tags: [e-invoicing, zatca, tax]
+added: 2026-12-10
+last_checked: 2026-12-10

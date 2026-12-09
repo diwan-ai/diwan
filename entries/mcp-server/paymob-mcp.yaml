@@ -1,0 +1,14 @@
+id: paymob-mcp
+type: mcp-server
+name: "Paymob MCP server"
+summary:
+  en: "Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in."
+  ar: ""
+url: https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp
+publisher: "Paymob"
+official: true
+official_evidence: https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp
+regions: [EG]
+tags: [payments, fintech, official-mcp]
+added: 2026-12-10
+last_checked: 2026-12-10

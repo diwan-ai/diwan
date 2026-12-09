@@ -1,0 +1,14 @@
+id: awesome-arabic-nlp-h9
+type: list
+name: "Awesome Arabic NLP"
+summary:
+  en: "A rich list of Arabic NLP resources: organisations, leaderboards, LLMs, embeddings, OCR, speech and diacritics."
+  ar: ""
+url: https://github.com/h9-tec/Awesome_Arabic_NLP
+repo: h9-tec/Awesome_Arabic_NLP
+publisher: "h9-tec"
+official: false
+regions: [MENA]
+tags: [nlp, llm, embeddings, ocr, speech]
+added: 2026-12-10
+last_checked: 2026-12-10

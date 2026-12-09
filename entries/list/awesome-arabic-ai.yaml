@@ -1,0 +1,15 @@
+id: awesome-arabic-ai
+type: list
+name: "Awesome-Arabic-AI"
+summary:
+  en: "A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers."
+  ar: ""
+url: https://github.com/OmarSalah26/Awesome-Arabic-AI
+repo: OmarSalah26/Awesome-Arabic-AI
+publisher: "OmarSalah26"
+official: false
+license: Apache-2.0
+regions: [MENA]
+tags: [llm, speech, datasets]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,15 @@
+id: arabic-llm-benchmarks
+type: benchmark
+name: "Arabic LLM Benchmarks"
+summary:
+  en: "A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute."
+  ar: ""
+url: https://github.com/tiiuae/Arabic-LLM-Benchmarks
+repo: tiiuae/Arabic-LLM-Benchmarks
+publisher: "TII"
+official: true
+official_evidence: https://github.com/tiiuae/Arabic-LLM-Benchmarks
+regions: [AE, MENA]
+tags: [benchmarks, llm]
+added: 2026-12-10
+last_checked: 2026-12-10
