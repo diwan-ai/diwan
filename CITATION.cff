@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use Diwan, please cite it as below."
+type: dataset
+title: "Diwan: the open record of Arabic and MENA AI"
+abstract: "Diwan is an open, bilingual (Arabic and English) directory of Arabic and MENA AI models, datasets, benchmarks, packages, agent skills, plugins and MCP servers, with a read-only MCP server; the data is CC0 and the code is MIT."
+authors:
+  - name: "Diwan contributors"
+repository-code: "https://github.com/diwan-ai/diwan"
+url: "https://diwan-ai.github.io"
+license: MIT
+keywords:
+  - Arabic
+  - MENA
+  - AI
+  - LLM
+  - MCP
+  - agents
+  - NLP
+  - Arabic NLP
+  - datasets
+  - Saudi Arabia
+  - UAE
+  - Egypt
+date-released: "2026-12-10"
