@@ -1,0 +1,15 @@
+id: fanar-1-9b-instruct
+type: model
+name: "Fanar-1-9B-Instruct"
+summary:
+  en: "A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights."
+  ar: "نموذج من QCRI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة بأوزان مفتوحة، ضمن مشروع Fanar القطري."
+url: https://huggingface.co/QCRI/Fanar-1-9B-Instruct
+publisher: "QCRI (Qatar Computing Research Institute)"
+official: true
+official_evidence: https://huggingface.co/QCRI
+license: Apache-2.0
+regions: [QA]
+tags: [llm, open-weights]
+added: 2026-12-10
+last_checked: 2026-12-10

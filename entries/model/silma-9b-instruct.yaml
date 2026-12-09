@@ -1,0 +1,15 @@
+id: silma-9b-instruct
+type: model
+name: "SILMA 9B Instruct"
+summary:
+  en: "A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2."
+  ar: "نموذج من SILMA AI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة ومبني على Google Gemma 2."
+url: https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0
+publisher: "SILMA AI"
+official: true
+official_evidence: https://huggingface.co/silma-ai
+license: Gemma
+regions: [SA]
+tags: [llm, open-weights]
+added: 2026-12-10
+last_checked: 2026-12-10

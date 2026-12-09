@@ -1,0 +1,15 @@
+id: qalsadi
+type: package
+name: "Qalsadi"
+summary:
+  en: "A Python library for Arabic morphological analysis and lemmatization of words in text."
+  ar: "مكتبة Python للتحليل الصرفي للكلمات العربية في النصوص وردّها إلى صيغها المعجمية."
+url: https://github.com/linuxscout/qalsadi
+repo: linuxscout/qalsadi
+publisher: "linuxscout (Taha Zerrouki)"
+official: false
+license: GPL-3.0
+regions: [MENA]
+tags: [nlp, python, morphology, lemmatization]
+added: 2026-12-10
+last_checked: 2026-12-10

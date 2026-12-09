@@ -1,0 +1,15 @@
+id: tailwindcss-rtl
+type: package
+name: "tailwindcss-rtl"
+summary:
+  en: "A Tailwind CSS plugin that adds RTL and logical-direction utilities for bidirectional layouts in Tailwind v3 and v4."
+  ar: "إضافة لـTailwind CSS توفّر أدوات للكتابة من اليمين إلى اليسار والاتجاهات المنطقية، لبناء تخطيطات ثنائية الاتجاه في الإصدارين v3 وv4."
+url: https://github.com/20lives/tailwindcss-rtl
+repo: 20lives/tailwindcss-rtl
+publisher: "20lives"
+official: false
+license: MIT
+regions: [GLOBAL]
+tags: [rtl, css, tailwind, frontend]
+added: 2026-12-10
+last_checked: 2026-12-10

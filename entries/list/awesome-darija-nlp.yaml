@@ -1,0 +1,15 @@
+id: awesome-darija-nlp
+type: list
+name: "Awesome Darija Arabic NLP Resources"
+summary:
+  en: "A curated list of datasets, models and tools for NLP and speech in Moroccan Darija Arabic."
+  ar: "قائمة منتقاة من مجموعات البيانات والنماذج والأدوات لمعالجة اللغة الطبيعية والكلام بالدارجة المغربية."
+url: https://github.com/UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources
+repo: UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources
+publisher: "UM6P EMINES"
+official: false
+license: MIT
+regions: [MA]
+tags: [nlp, darija, dialects, datasets]
+added: 2026-12-10
+last_checked: 2026-12-10

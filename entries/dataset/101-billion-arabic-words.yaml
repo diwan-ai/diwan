@@ -1,0 +1,15 @@
+id: 101-billion-arabic-words
+type: dataset
+name: "101 Billion Arabic Words Dataset"
+summary:
+  en: "A cleaned web corpus of about 101 billion Arabic words for pretraining Arabic language models."
+  ar: "مدوّنة نصية منقّحة من الويب تضم نحو 101 مليار كلمة عربية، للتدريب المسبق لنماذج اللغة العربية."
+url: https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset
+publisher: "Clusterlab"
+official: true
+official_evidence: https://huggingface.co/ClusterlabAi
+license: Apache-2.0
+regions: [MENA]
+tags: [pretraining, corpus, llm]
+added: 2026-12-10
+last_checked: 2026-12-10

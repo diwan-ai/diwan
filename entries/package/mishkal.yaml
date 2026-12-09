@@ -1,0 +1,15 @@
+id: mishkal
+type: package
+name: "Mishkal"
+summary:
+  en: "A Python tool that adds diacritics (tashkeel) to Arabic text, with a library, command line and web interface."
+  ar: "أداة Python لتشكيل النصوص العربية، تتوفّر كمكتبة وعبر سطر الأوامر وواجهة ويب."
+url: https://github.com/linuxscout/mishkal
+repo: linuxscout/mishkal
+publisher: "linuxscout (Taha Zerrouki)"
+official: false
+license: GPL-3.0
+regions: [MENA]
+tags: [nlp, python, diacritization, tashkeel]
+added: 2026-12-10
+last_checked: 2026-12-10

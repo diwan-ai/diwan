@@ -1,0 +1,15 @@
+id: arabic-ready
+type: plugin
+name: "arabic-ready"
+summary:
+  en: "A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts."
+  ar: "إضافة ومهارة وكيل لـClaude Code لإخراج العربية بصورة صحيحة، تشمل وصل الحروف والكتابة من اليمين إلى اليسار والنصوص ثنائية الاتجاه والخطوط، في الويب وPDF وWord والرسوم البيانية."
+url: https://github.com/jubyuhanna-create/arabic-ready
+repo: jubyuhanna-create/arabic-ready
+publisher: "jubyuhanna-create"
+official: false
+license: MIT
+regions: [GLOBAL]
+tags: [rtl, documents, claude-code]
+added: 2026-12-10
+last_checked: 2026-12-10

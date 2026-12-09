@@ -1,0 +1,16 @@
+id: cidar
+type: dataset
+name: "CIDAR"
+summary:
+  en: "A culturally relevant Arabic instruction dataset with 10,000 reviewed instruction-output pairs."
+  ar: "مجموعة بيانات تعليمات بالعربية تراعي السياق الثقافي، تضم 10,000 زوج من التعليمات والمخرجات خضعت للمراجعة."
+url: https://huggingface.co/datasets/arbml/CIDAR
+repo: ARBML/CIDAR
+publisher: "ARBML"
+official: true
+official_evidence: https://huggingface.co/arbml
+license: Apache-2.0
+regions: [MENA]
+tags: [instruction-tuning, llm]
+added: 2026-12-10
+last_checked: 2026-12-10

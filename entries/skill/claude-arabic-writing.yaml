@@ -1,0 +1,15 @@
+id: claude-arabic-writing
+type: skill
+name: "claude-arabic-writing"
+summary:
+  en: "A Claude skill for natural, correct Arabic writing and translation, in MSA and Egyptian, Levantine, Gulf and Maghrebi dialects."
+  ar: "مهارة وكيل لـClaude للكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى واللهجات المصرية والشامية والخليجية والمغاربية."
+url: https://github.com/ahmeddabak/claude-arabic-writing
+repo: ahmeddabak/claude-arabic-writing
+publisher: "ahmeddabak"
+official: false
+license: MIT
+regions: [MENA]
+tags: [writing, translation, dialects]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,16 @@
+id: zid-agent-skill
+type: skill
+name: "Zid AI Agent Skill"
+summary:
+  en: "Zid's official agent skill for building Zid apps: OAuth flow, per-store tokens, Merchant API, rate limits and errors."
+  ar: "مهارة وكيل رسمية من Zid لبناء تطبيقاتها، تشمل خطوات OAuth، ورموز الوصول لكل متجر، وواجهة برمجة التطبيقات (API) للتجار، وحدود الطلبات والأخطاء."
+url: https://github.com/zidsa/zid-agent-skill
+repo: zidsa/zid-agent-skill
+publisher: "Zid"
+official: true
+official_evidence: https://docs.zid.sa/zid-agent-skill.md
+license: MIT
+regions: [SA]
+tags: [e-commerce, developer-tools, oauth]
+added: 2026-12-10
+last_checked: 2026-12-10

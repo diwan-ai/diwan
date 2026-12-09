@@ -1,0 +1,15 @@
+id: arabic-reshaper
+type: package
+name: "Python Arabic Reshaper"
+summary:
+  en: "A Python library that reshapes Arabic letters into their joined forms for apps and renderers without Arabic shaping support."
+  ar: "مكتبة Python تحوّل الحروف العربية إلى أشكالها المتصلة للتطبيقات ومحركات العرض التي لا تدعم وصل الحروف العربية."
+url: https://github.com/mpcabd/python-arabic-reshaper
+repo: mpcabd/python-arabic-reshaper
+publisher: "Abdullah Diab (mpcabd)"
+official: false
+license: MIT
+regions: [MENA]
+tags: [python, text-rendering, reshaping, rtl]
+added: 2026-12-10
+last_checked: 2026-12-10

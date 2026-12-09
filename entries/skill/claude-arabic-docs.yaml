@@ -1,0 +1,15 @@
+id: claude-arabic-docs
+type: skill
+name: "claude-arabic-docs"
+summary:
+  en: "A Claude skill and fix script so Arabic and other RTL Word and PDF files show right-to-left in Word, Google Docs and LibreOffice."
+  ar: "مهارة وكيل لـClaude وبرنامج نصي للإصلاح يضمنان عرض ملفات Word وPDF بالعربية وغيرها من اللغات التي تُكتب من اليمين إلى اليسار بالاتجاه الصحيح في Word وGoogle Docs وLibreOffice."
+url: https://github.com/muhmoosa/claude-arabic-docs
+repo: muhmoosa/claude-arabic-docs
+publisher: "muhmoosa"
+official: false
+license: MIT
+regions: [GLOBAL]
+tags: [rtl, documents, docx, pdf]
+added: 2026-12-10
+last_checked: 2026-12-10

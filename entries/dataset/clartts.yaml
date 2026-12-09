@@ -1,0 +1,15 @@
+id: clartts
+type: dataset
+name: "ClArTTS"
+summary:
+  en: "A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI."
+  ar: "مدوّنة لتحويل النص إلى كلام بالعربية الفصحى من MBZUAI، تضم نحو 12 ساعة بصوت متحدث واحد."
+url: https://huggingface.co/datasets/MBZUAI/ClArTTS
+publisher: "MBZUAI"
+official: true
+official_evidence: https://huggingface.co/MBZUAI
+license: CC-BY-4.0
+regions: [AE]
+tags: [speech, tts]
+added: 2026-12-10
+last_checked: 2026-12-10

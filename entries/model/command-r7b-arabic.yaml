@@ -1,0 +1,15 @@
+id: command-r7b-arabic
+type: model
+name: "Command R7B Arabic"
+summary:
+  en: "A 7B Arabic-English model from Cohere Labs for chat, RAG and tool use; open weights under a non-commercial license."
+  ar: "نموذج من Cohere Labs بالعربية والإنجليزية يضم 7 مليارات معلمة، للمحادثة والتوليد المعزّز بالاسترجاع واستخدام الأدوات، بأوزان مفتوحة بترخيص غير تجاري."
+url: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025
+publisher: "Cohere Labs"
+official: true
+official_evidence: https://huggingface.co/CohereLabs
+license: CC-BY-NC-4.0
+regions: [MENA]
+tags: [llm, open-weights, rag]
+added: 2026-12-10
+last_checked: 2026-12-10

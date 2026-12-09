@@ -1,0 +1,14 @@
+id: balsam
+type: benchmark
+name: "BALSAM"
+summary:
+  en: "A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA."
+  ar: "معيار تقييم مجتمعي ولوحة صدارة للنماذج اللغوية الكبيرة بالعربية، يضم 78 مهمة ومجموعات اختبار محجوبة، وتستضيفه KSAA."
+url: https://benchmarks.ksaa.gov.sa/b/balsam
+publisher: "King Salman Global Academy for Arabic Language (KSAA)"
+official: true
+official_evidence: https://benchmarks.ksaa.gov.sa/b/balsam
+regions: [SA, MENA]
+tags: [leaderboard, llm, evaluation]
+added: 2026-12-10
+last_checked: 2026-12-10

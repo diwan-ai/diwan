@@ -1,0 +1,14 @@
+id: stream-mcp
+type: mcp-server
+name: "Stream MCP Server"
+summary:
+  en: "Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds."
+  ar: "خادم MCP رسمي مستضاف من Stream، وهي منصة دفع سعودية، لإدارة روابط الدفع والعملاء والمنتجات والفواتير وعمليات استرداد المدفوعات."
+url: https://docs.streampay.sa/docs/guides/mcp-server
+publisher: "Stream (streampay.sa)"
+official: true
+official_evidence: https://docs.streampay.sa/docs/guides/mcp-server
+regions: [SA]
+tags: [payments, fintech, official-mcp]
+added: 2026-12-10
+last_checked: 2026-12-10

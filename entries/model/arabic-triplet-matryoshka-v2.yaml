@@ -1,0 +1,15 @@
+id: arabic-triplet-matryoshka-v2
+type: model
+name: "Arabic Triplet Matryoshka V2"
+summary:
+  en: "An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval."
+  ar: "نموذج لتمثيل الجمل العربية بمتجهات، مدرّب على ثلاثيات نصية عربية للبحث الدلالي واسترجاع المعلومات."
+url: https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2
+publisher: "Omartificial Intelligence Space"
+official: true
+official_evidence: https://huggingface.co/Omartificial-Intelligence-Space
+license: Apache-2.0
+regions: [MENA]
+tags: [embeddings, open-weights, search]
+added: 2026-12-10
+last_checked: 2026-12-10

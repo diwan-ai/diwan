@@ -1,0 +1,14 @@
+id: aladhan-api
+type: api
+name: "AlAdhan Prayer Times API"
+summary:
+  en: "A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates."
+  ar: "واجهة برمجة التطبيقات (API) مجانية ومتاحة للجميع من Islamic Network، وفق نمط REST، لمواقيت الصلاة والتقويم الهجري والقبلة بحسب المدينة أو الإحداثيات."
+url: https://aladhan.com/prayer-times-api
+publisher: "Islamic Network"
+official: true
+official_evidence: https://aladhan.com/prayer-times-api
+regions: [MENA]
+tags: [prayer-times, islamic, hijri, rest-api]
+added: 2026-12-10
+last_checked: 2026-12-10

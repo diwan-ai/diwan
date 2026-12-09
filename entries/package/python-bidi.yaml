@@ -1,0 +1,15 @@
+id: python-bidi
+type: package
+name: "python-bidi"
+summary:
+  en: "A Python implementation of the Unicode bidirectional (BiDi) algorithm, often used with arabic-reshaper to display RTL text."
+  ar: "تنفيذ بلغة Python لخوارزمية Unicode للنصوص ثنائية الاتجاه، يُستخدم غالبًا مع arabic-reshaper لعرض النصوص من اليمين إلى اليسار."
+url: https://github.com/MeirKriheli/python-bidi
+repo: MeirKriheli/python-bidi
+publisher: "Meir Kriheli"
+official: false
+license: LGPL-3.0
+regions: [GLOBAL]
+tags: [python, bidi, rtl, text-rendering]
+added: 2026-12-10
+last_checked: 2026-12-10

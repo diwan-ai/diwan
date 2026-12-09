@@ -1,0 +1,16 @@
+id: catt
+type: package
+name: "CATT (catt-tashkeel)"
+summary:
+  en: "Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text."
+  ar: "الشيفرة الرسمية وحزمة pip لنماذج CATT، التي تستخدم بنية المحوّلات لتشكيل النصوص العربية."
+url: https://github.com/abjadai/catt
+repo: abjadai/catt
+publisher: "Abjad"
+official: true
+official_evidence: https://github.com/abjadai
+license: Apache-2.0
+regions: [SA, MENA]
+tags: [nlp, python, diacritization, tashkeel]
+added: 2026-12-10
+last_checked: 2026-12-10

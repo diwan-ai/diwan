@@ -1,6 +1,77 @@
 {
-  "count": 24,
+  "count": 58,
   "entries": [
+    {
+      "id": "aladhan-api",
+      "type": "api",
+      "name": "AlAdhan Prayer Times API",
+      "summary": {
+        "en": "A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates.",
+        "ar": "واجهة برمجة التطبيقات (API) مجانية ومتاحة للجميع من Islamic Network، وفق نمط REST، لمواقيت الصلاة والتقويم الهجري والقبلة بحسب المدينة أو الإحداثيات."
+      },
+      "url": "https://aladhan.com/prayer-times-api",
+      "publisher": "Islamic Network",
+      "official": true,
+      "official_evidence": "https://aladhan.com/prayer-times-api",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "prayer-times",
+        "islamic",
+        "hijri",
+        "rest-api"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "quran-foundation-api",
+      "type": "api",
+      "name": "Quran Foundation API",
+      "summary": {
+        "en": "Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app.",
+        "ar": "واجهات برمجة التطبيقات (API) الرسمية من Quran.com لنص القرآن الكريم وترجمات معانيه والتفسير والتلاوات، إلى جانب واجهات المستخدمين. تتطلب تسجيل تطبيق مجاني للمطورين."
+      },
+      "url": "https://api-docs.quran.foundation",
+      "publisher": "Quran Foundation",
+      "official": true,
+      "official_evidence": "https://api-docs.quran.foundation",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "quran",
+        "islamic",
+        "tafsir",
+        "rest-api"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-broad-leaderboard",
+      "type": "benchmark",
+      "name": "Arabic Broad Leaderboard (ABL)",
+      "summary": {
+        "en": "A leaderboard from SILMA AI that ranks LLMs on a broad set of Arabic skills and tasks.",
+        "ar": "لوحة صدارة من SILMA AI ترتّب النماذج اللغوية الكبيرة بحسب أدائها في مجموعة واسعة من المهارات والمهام بالعربية."
+      },
+      "url": "https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard",
+      "publisher": "SILMA AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/silma-ai",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
     {
       "id": "arabic-llm-benchmarks",
       "type": "benchmark",
@@ -21,6 +92,54 @@
       "tags": [
         "benchmarks",
         "llm"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabicmmlu",
+      "type": "benchmark",
+      "name": "ArabicMMLU",
+      "summary": {
+        "en": "A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world.",
+        "ar": "معيار تقييم يضم 14,575 سؤال اختيار من متعدد بالعربية ضمن 40 مهمة، مأخوذة من اختبارات مدرسية في أنحاء العالم العربي."
+      },
+      "url": "https://huggingface.co/datasets/MBZUAI/ArabicMMLU",
+      "repo": "mbzuai-nlp/ArabicMMLU",
+      "publisher": "MBZUAI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/MBZUAI",
+      "license": "CC-BY-NC-4.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "evaluation",
+        "llm"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "balsam",
+      "type": "benchmark",
+      "name": "BALSAM",
+      "summary": {
+        "en": "A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA.",
+        "ar": "معيار تقييم مجتمعي ولوحة صدارة للنماذج اللغوية الكبيرة بالعربية، يضم 78 مهمة ومجموعات اختبار محجوبة، وتستضيفه KSAA."
+      },
+      "url": "https://benchmarks.ksaa.gov.sa/b/balsam",
+      "publisher": "King Salman Global Academy for Arabic Language (KSAA)",
+      "official": true,
+      "official_evidence": "https://benchmarks.ksaa.gov.sa/b/balsam",
+      "regions": [
+        "SA",
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -67,6 +186,103 @@
         "leaderboard",
         "llm",
         "evaluation"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "open-universal-arabic-asr-leaderboard",
+      "type": "benchmark",
+      "name": "Open Universal Arabic ASR Leaderboard",
+      "summary": {
+        "en": "A leaderboard that ranks open speech recognition models on Arabic in many dialects.",
+        "ar": "لوحة صدارة ترتّب نماذج التعرّف على الكلام المفتوحة بحسب أدائها في العربية بلهجات متعددة."
+      },
+      "url": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard",
+      "publisher": "Elm Company",
+      "official": true,
+      "official_evidence": "https://huggingface.co/elmresearchcenter",
+      "license": "Apache-2.0",
+      "regions": [
+        "SA",
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "speech",
+        "asr",
+        "evaluation"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "101-billion-arabic-words",
+      "type": "dataset",
+      "name": "101 Billion Arabic Words Dataset",
+      "summary": {
+        "en": "A cleaned web corpus of about 101 billion Arabic words for pretraining Arabic language models.",
+        "ar": "مدوّنة نصية منقّحة من الويب تضم نحو 101 مليار كلمة عربية، للتدريب المسبق لنماذج اللغة العربية."
+      },
+      "url": "https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset",
+      "publisher": "Clusterlab",
+      "official": true,
+      "official_evidence": "https://huggingface.co/ClusterlabAi",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "pretraining",
+        "corpus",
+        "llm"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "cidar",
+      "type": "dataset",
+      "name": "CIDAR",
+      "summary": {
+        "en": "A culturally relevant Arabic instruction dataset with 10,000 reviewed instruction-output pairs.",
+        "ar": "مجموعة بيانات تعليمات بالعربية تراعي السياق الثقافي، تضم 10,000 زوج من التعليمات والمخرجات خضعت للمراجعة."
+      },
+      "url": "https://huggingface.co/datasets/arbml/CIDAR",
+      "repo": "ARBML/CIDAR",
+      "publisher": "ARBML",
+      "official": true,
+      "official_evidence": "https://huggingface.co/arbml",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "instruction-tuning",
+        "llm"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "clartts",
+      "type": "dataset",
+      "name": "ClArTTS",
+      "summary": {
+        "en": "A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI.",
+        "ar": "مدوّنة لتحويل النص إلى كلام بالعربية الفصحى من MBZUAI، تضم نحو 12 ساعة بصوت متحدث واحد."
+      },
+      "url": "https://huggingface.co/datasets/MBZUAI/ClArTTS",
+      "publisher": "MBZUAI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/MBZUAI",
+      "license": "CC-BY-4.0",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "speech",
+        "tts"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -170,6 +386,31 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "awesome-darija-nlp",
+      "type": "list",
+      "name": "Awesome Darija Arabic NLP Resources",
+      "summary": {
+        "en": "A curated list of datasets, models and tools for NLP and speech in Moroccan Darija Arabic.",
+        "ar": "قائمة منتقاة من مجموعات البيانات والنماذج والأدوات لمعالجة اللغة الطبيعية والكلام بالدارجة المغربية."
+      },
+      "url": "https://github.com/UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources",
+      "repo": "UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources",
+      "publisher": "UM6P EMINES",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MA"
+      ],
+      "tags": [
+        "nlp",
+        "darija",
+        "dialects",
+        "datasets"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "awesome-arabic",
       "type": "list",
       "name": "awesome-arabic",
@@ -213,6 +454,30 @@
         "llm",
         "speech",
         "datasets"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "dorar-hadith-mcp",
+      "type": "mcp-server",
+      "name": "Dorar Hadith MCP",
+      "summary": {
+        "en": "A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English.",
+        "ar": "خادم MCP مجتمعي للبحث في الأحاديث النبوية على Dorar.net، يوفّر الأسانيد والتخريج والشروح وأحكام العلماء بالعربية والإنجليزية."
+      },
+      "url": "https://github.com/ibnsaleem29/dorar-hadith-mcp",
+      "repo": "ibnsaleem29/dorar-hadith-mcp",
+      "publisher": "ibnsaleem29",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "hadith",
+        "islamic",
+        "search"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -291,6 +556,55 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "quran-mcp",
+      "type": "mcp-server",
+      "name": "Quran MCP (quran.ai)",
+      "summary": {
+        "en": "Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology.",
+        "ar": "خادم MCP رسمي من Quran.com يوفّر نص القرآن الكريم بعدة قراءات، وأكثر من 50 ترجمة لمعانيه، والتفسير والبحث والتحليل الصرفي للكلمات."
+      },
+      "url": "https://github.com/quran/quran-mcp",
+      "repo": "quran/quran-mcp",
+      "publisher": "Quran.com (Quran Foundation)",
+      "official": true,
+      "official_evidence": "https://github.com/quran",
+      "license": "QFGPL-1.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "quran",
+        "islamic",
+        "tafsir",
+        "morphology"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "salla-partners-mcp",
+      "type": "mcp-server",
+      "name": "Salla Partners MCP",
+      "summary": {
+        "en": "Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in.",
+        "ar": "خادم MCP رسمي عن بُعد من Salla لشركاء التطبيقات، لإنشاء تطبيقات Salla وإعدادها وربطها ونشرها، مع تسجيل الدخول عبر OAuth."
+      },
+      "url": "https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md",
+      "publisher": "Salla",
+      "official": true,
+      "official_evidence": "https://github.com/SallaApp/salla-partners-agent-kit",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "official-mcp",
+        "developer-tools"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "saudi-open-data-mcp",
       "type": "mcp-server",
       "name": "Saudi Open Data MCP",
@@ -309,6 +623,29 @@
       "tags": [
         "government",
         "open-data"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "stream-mcp",
+      "type": "mcp-server",
+      "name": "Stream MCP Server",
+      "summary": {
+        "en": "Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds.",
+        "ar": "خادم MCP رسمي مستضاف من Stream، وهي منصة دفع سعودية، لإدارة روابط الدفع والعملاء والمنتجات والفواتير وعمليات استرداد المدفوعات."
+      },
+      "url": "https://docs.streampay.sa/docs/guides/mcp-server",
+      "publisher": "Stream (streampay.sa)",
+      "official": true,
+      "official_evidence": "https://docs.streampay.sa/docs/guides/mcp-server",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "payments",
+        "fintech",
+        "official-mcp"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -383,6 +720,54 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "arabic-triplet-matryoshka-v2",
+      "type": "model",
+      "name": "Arabic Triplet Matryoshka V2",
+      "summary": {
+        "en": "An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval.",
+        "ar": "نموذج لتمثيل الجمل العربية بمتجهات، مدرّب على ثلاثيات نصية عربية للبحث الدلالي واسترجاع المعلومات."
+      },
+      "url": "https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2",
+      "publisher": "Omartificial Intelligence Space",
+      "official": true,
+      "official_evidence": "https://huggingface.co/Omartificial-Intelligence-Space",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "embeddings",
+        "open-weights",
+        "search"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "command-r7b-arabic",
+      "type": "model",
+      "name": "Command R7B Arabic",
+      "summary": {
+        "en": "A 7B Arabic-English model from Cohere Labs for chat, RAG and tool use; open weights under a non-commercial license.",
+        "ar": "نموذج من Cohere Labs بالعربية والإنجليزية يضم 7 مليارات معلمة، للمحادثة والتوليد المعزّز بالاسترجاع واستخدام الأدوات، بأوزان مفتوحة بترخيص غير تجاري."
+      },
+      "url": "https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025",
+      "publisher": "Cohere Labs",
+      "official": true,
+      "official_evidence": "https://huggingface.co/CohereLabs",
+      "license": "CC-BY-NC-4.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "llm",
+        "open-weights",
+        "rag"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "falcon-h1-arabic",
       "type": "model",
       "name": "Falcon-H1-Arabic",
@@ -396,6 +781,29 @@
       "official_evidence": "https://huggingface.co/tiiuae",
       "regions": [
         "AE"
+      ],
+      "tags": [
+        "llm",
+        "open-weights"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "fanar-1-9b-instruct",
+      "type": "model",
+      "name": "Fanar-1-9B-Instruct",
+      "summary": {
+        "en": "A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights.",
+        "ar": "نموذج من QCRI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة بأوزان مفتوحة، ضمن مشروع Fanar القطري."
+      },
+      "url": "https://huggingface.co/QCRI/Fanar-1-9B-Instruct",
+      "publisher": "QCRI (Qatar Computing Research Institute)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/QCRI",
+      "license": "Apache-2.0",
+      "regions": [
+        "QA"
       ],
       "tags": [
         "llm",
@@ -428,6 +836,103 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "silma-9b-instruct",
+      "type": "model",
+      "name": "SILMA 9B Instruct",
+      "summary": {
+        "en": "A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2.",
+        "ar": "نموذج من SILMA AI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة ومبني على Google Gemma 2."
+      },
+      "url": "https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0",
+      "publisher": "SILMA AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/silma-ai",
+      "license": "Gemma",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "llm",
+        "open-weights"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "silma-embedding-matryoshka",
+      "type": "model",
+      "name": "SILMA Embedding Matryoshka v0.1",
+      "summary": {
+        "en": "An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity.",
+        "ar": "نموذج من SILMA AI لتمثيل النصوص العربية بمتجهات، مبني على AraBERT للبحث الدلالي وقياس التشابه."
+      },
+      "url": "https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1",
+      "publisher": "SILMA AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/silma-ai",
+      "license": "Apache-2.0",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "embeddings",
+        "open-weights",
+        "search"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "alfanous",
+      "type": "package",
+      "name": "Alfanous",
+      "summary": {
+        "en": "A Python search engine and API for simple and advanced Arabic search in the Quran text, published on PyPI as alfanous3.",
+        "ar": "محرك بحث بلغة Python وواجهة برمجة التطبيقات (API) للبحث البسيط والمتقدم بالعربية في نص القرآن الكريم، منشور على PyPI باسم alfanous3."
+      },
+      "url": "https://github.com/Alfanous-team/alfanous",
+      "repo": "Alfanous-team/alfanous",
+      "publisher": "Alfanous team",
+      "official": false,
+      "license": "LGPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "search",
+        "python",
+        "quran",
+        "api"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "ar-php",
+      "type": "package",
+      "name": "Ar-PHP",
+      "summary": {
+        "en": "A PHP library for Arabic web apps: search, transliteration, number and date formatting, glyph joining and sentiment.",
+        "ar": "مكتبة PHP لتطبيقات الويب العربية، تشمل البحث والنقل بين أنظمة الكتابة وتنسيق الأرقام والتواريخ ووصل الحروف وتحليل المشاعر."
+      },
+      "url": "https://github.com/khaled-alshamaa/ar-php",
+      "repo": "khaled-alshamaa/ar-php",
+      "publisher": "Khaled Al-Sham'aa",
+      "official": false,
+      "license": "LGPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "php",
+        "search",
+        "transliteration",
+        "text-rendering"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "camel-tools",
       "type": "package",
       "name": "CAMeL Tools",
@@ -450,6 +955,33 @@
         "python",
         "morphology",
         "dialects"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "catt",
+      "type": "package",
+      "name": "CATT (catt-tashkeel)",
+      "summary": {
+        "en": "Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text.",
+        "ar": "الشيفرة الرسمية وحزمة pip لنماذج CATT، التي تستخدم بنية المحوّلات لتشكيل النصوص العربية."
+      },
+      "url": "https://github.com/abjadai/catt",
+      "repo": "abjadai/catt",
+      "publisher": "Abjad",
+      "official": true,
+      "official_evidence": "https://github.com/abjadai",
+      "license": "Apache-2.0",
+      "regions": [
+        "SA",
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "diacritization",
+        "tashkeel"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -480,6 +1012,31 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "farasapy",
+      "type": "package",
+      "name": "farasapy",
+      "summary": {
+        "en": "A Python wrapper for QCRI's Farasa toolkit: Arabic segmentation, stemming, POS tagging, NER and diacritization.",
+        "ar": "واجهة Python لأدوات Farasa من QCRI، لتجزئة النصوص العربية واستخراج جذور الكلمات ووسم أقسام الكلام والتعرّف على الكيانات المسماة والتشكيل."
+      },
+      "url": "https://github.com/MagedSaeed/farasapy",
+      "repo": "MagedSaeed/farasapy",
+      "publisher": "Maged Saeed",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "segmentation",
+        "diacritization"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "klaam",
       "type": "package",
       "name": "klaam",
@@ -505,6 +1062,56 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "maha",
+      "type": "package",
+      "name": "Maha",
+      "summary": {
+        "en": "A Python library for Arabic text processing: cleaning, normalization, and parsing of numbers, dates and times.",
+        "ar": "مكتبة Python لمعالجة النصوص العربية، تشمل التنظيف وتوحيد الصيغ وتحليل الأرقام والتواريخ والأوقات."
+      },
+      "url": "https://github.com/TRoboto/Maha",
+      "repo": "TRoboto/Maha",
+      "publisher": "TRoboto",
+      "official": false,
+      "license": "BSD-3-Clause",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "normalization",
+        "text-cleaning"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "mishkal",
+      "type": "package",
+      "name": "Mishkal",
+      "summary": {
+        "en": "A Python tool that adds diacritics (tashkeel) to Arabic text, with a library, command line and web interface.",
+        "ar": "أداة Python لتشكيل النصوص العربية، تتوفّر كمكتبة وعبر سطر الأوامر وواجهة ويب."
+      },
+      "url": "https://github.com/linuxscout/mishkal",
+      "repo": "linuxscout/mishkal",
+      "publisher": "linuxscout (Taha Zerrouki)",
+      "official": false,
+      "license": "GPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "diacritization",
+        "tashkeel"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "pyarabic",
       "type": "package",
       "name": "PyArabic",
@@ -524,6 +1131,81 @@
         "nlp",
         "python",
         "normalization"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-reshaper",
+      "type": "package",
+      "name": "Python Arabic Reshaper",
+      "summary": {
+        "en": "A Python library that reshapes Arabic letters into their joined forms for apps and renderers without Arabic shaping support.",
+        "ar": "مكتبة Python تحوّل الحروف العربية إلى أشكالها المتصلة للتطبيقات ومحركات العرض التي لا تدعم وصل الحروف العربية."
+      },
+      "url": "https://github.com/mpcabd/python-arabic-reshaper",
+      "repo": "mpcabd/python-arabic-reshaper",
+      "publisher": "Abdullah Diab (mpcabd)",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "python",
+        "text-rendering",
+        "reshaping",
+        "rtl"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "python-bidi",
+      "type": "package",
+      "name": "python-bidi",
+      "summary": {
+        "en": "A Python implementation of the Unicode bidirectional (BiDi) algorithm, often used with arabic-reshaper to display RTL text.",
+        "ar": "تنفيذ بلغة Python لخوارزمية Unicode للنصوص ثنائية الاتجاه، يُستخدم غالبًا مع arabic-reshaper لعرض النصوص من اليمين إلى اليسار."
+      },
+      "url": "https://github.com/MeirKriheli/python-bidi",
+      "repo": "MeirKriheli/python-bidi",
+      "publisher": "Meir Kriheli",
+      "official": false,
+      "license": "LGPL-3.0",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "python",
+        "bidi",
+        "rtl",
+        "text-rendering"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "qalsadi",
+      "type": "package",
+      "name": "Qalsadi",
+      "summary": {
+        "en": "A Python library for Arabic morphological analysis and lemmatization of words in text.",
+        "ar": "مكتبة Python للتحليل الصرفي للكلمات العربية في النصوص وردّها إلى صيغها المعجمية."
+      },
+      "url": "https://github.com/linuxscout/qalsadi",
+      "repo": "linuxscout/qalsadi",
+      "publisher": "linuxscout (Taha Zerrouki)",
+      "official": false,
+      "license": "GPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "morphology",
+        "lemmatization"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -572,6 +1254,153 @@
         "rtl",
         "frontend",
         "storybook"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "tailwindcss-rtl",
+      "type": "package",
+      "name": "tailwindcss-rtl",
+      "summary": {
+        "en": "A Tailwind CSS plugin that adds RTL and logical-direction utilities for bidirectional layouts in Tailwind v3 and v4.",
+        "ar": "إضافة لـTailwind CSS توفّر أدوات للكتابة من اليمين إلى اليسار والاتجاهات المنطقية، لبناء تخطيطات ثنائية الاتجاه في الإصدارين v3 وv4."
+      },
+      "url": "https://github.com/20lives/tailwindcss-rtl",
+      "repo": "20lives/tailwindcss-rtl",
+      "publisher": "20lives",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "rtl",
+        "css",
+        "tailwind",
+        "frontend"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-ready",
+      "type": "plugin",
+      "name": "arabic-ready",
+      "summary": {
+        "en": "A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts.",
+        "ar": "إضافة ومهارة وكيل لـClaude Code لإخراج العربية بصورة صحيحة، تشمل وصل الحروف والكتابة من اليمين إلى اليسار والنصوص ثنائية الاتجاه والخطوط، في الويب وPDF وWord والرسوم البيانية."
+      },
+      "url": "https://github.com/jubyuhanna-create/arabic-ready",
+      "repo": "jubyuhanna-create/arabic-ready",
+      "publisher": "jubyuhanna-create",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "rtl",
+        "documents",
+        "claude-code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "salla-partners-agent-kit",
+      "type": "plugin",
+      "name": "Salla Partners Agent Kit",
+      "summary": {
+        "en": "Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks.",
+        "ar": "إضافة رسمية من Salla لـClaude Code وCursor وCodex وGemini CLI، تضم 29 مهارة لبناء تطبيقات Salla وقوالبها وإشعارات الويب."
+      },
+      "url": "https://github.com/SallaApp/salla-partners-agent-kit",
+      "repo": "SallaApp/salla-partners-agent-kit",
+      "publisher": "Salla",
+      "official": true,
+      "official_evidence": "https://github.com/SallaApp/salla-partners-agent-kit",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "claude-code",
+        "developer-tools"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "claude-arabic-docs",
+      "type": "skill",
+      "name": "claude-arabic-docs",
+      "summary": {
+        "en": "A Claude skill and fix script so Arabic and other RTL Word and PDF files show right-to-left in Word, Google Docs and LibreOffice.",
+        "ar": "مهارة وكيل لـClaude وبرنامج نصي للإصلاح يضمنان عرض ملفات Word وPDF بالعربية وغيرها من اللغات التي تُكتب من اليمين إلى اليسار بالاتجاه الصحيح في Word وGoogle Docs وLibreOffice."
+      },
+      "url": "https://github.com/muhmoosa/claude-arabic-docs",
+      "repo": "muhmoosa/claude-arabic-docs",
+      "publisher": "muhmoosa",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "rtl",
+        "documents",
+        "docx",
+        "pdf"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "claude-arabic-writing",
+      "type": "skill",
+      "name": "claude-arabic-writing",
+      "summary": {
+        "en": "A Claude skill for natural, correct Arabic writing and translation, in MSA and Egyptian, Levantine, Gulf and Maghrebi dialects.",
+        "ar": "مهارة وكيل لـClaude للكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى واللهجات المصرية والشامية والخليجية والمغاربية."
+      },
+      "url": "https://github.com/ahmeddabak/claude-arabic-writing",
+      "repo": "ahmeddabak/claude-arabic-writing",
+      "publisher": "ahmeddabak",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "writing",
+        "translation",
+        "dialects"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "zid-agent-skill",
+      "type": "skill",
+      "name": "Zid AI Agent Skill",
+      "summary": {
+        "en": "Zid's official agent skill for building Zid apps: OAuth flow, per-store tokens, Merchant API, rate limits and errors.",
+        "ar": "مهارة وكيل رسمية من Zid لبناء تطبيقاتها، تشمل خطوات OAuth، ورموز الوصول لكل متجر، وواجهة برمجة التطبيقات (API) للتجار، وحدود الطلبات والأخطاء."
+      },
+      "url": "https://github.com/zidsa/zid-agent-skill",
+      "repo": "zidsa/zid-agent-skill",
+      "publisher": "Zid",
+      "official": true,
+      "official_evidence": "https://docs.zid.sa/zid-agent-skill.md",
+      "license": "MIT",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "developer-tools",
+        "oauth"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"

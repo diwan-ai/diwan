@@ -1,0 +1,15 @@
+id: ar-php
+type: package
+name: "Ar-PHP"
+summary:
+  en: "A PHP library for Arabic web apps: search, transliteration, number and date formatting, glyph joining and sentiment."
+  ar: "مكتبة PHP لتطبيقات الويب العربية، تشمل البحث والنقل بين أنظمة الكتابة وتنسيق الأرقام والتواريخ ووصل الحروف وتحليل المشاعر."
+url: https://github.com/khaled-alshamaa/ar-php
+repo: khaled-alshamaa/ar-php
+publisher: "Khaled Al-Sham'aa"
+official: false
+license: LGPL-3.0
+regions: [MENA]
+tags: [php, search, transliteration, text-rendering]
+added: 2026-12-10
+last_checked: 2026-12-10

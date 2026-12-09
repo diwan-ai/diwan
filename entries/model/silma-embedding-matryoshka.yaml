@@ -1,0 +1,15 @@
+id: silma-embedding-matryoshka
+type: model
+name: "SILMA Embedding Matryoshka v0.1"
+summary:
+  en: "An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity."
+  ar: "نموذج من SILMA AI لتمثيل النصوص العربية بمتجهات، مبني على AraBERT للبحث الدلالي وقياس التشابه."
+url: https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1
+publisher: "SILMA AI"
+official: true
+official_evidence: https://huggingface.co/silma-ai
+license: Apache-2.0
+regions: [SA]
+tags: [embeddings, open-weights, search]
+added: 2026-12-10
+last_checked: 2026-12-10

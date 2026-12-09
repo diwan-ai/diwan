@@ -1,0 +1,15 @@
+id: maha
+type: package
+name: "Maha"
+summary:
+  en: "A Python library for Arabic text processing: cleaning, normalization, and parsing of numbers, dates and times."
+  ar: "مكتبة Python لمعالجة النصوص العربية، تشمل التنظيف وتوحيد الصيغ وتحليل الأرقام والتواريخ والأوقات."
+url: https://github.com/TRoboto/Maha
+repo: TRoboto/Maha
+publisher: "TRoboto"
+official: false
+license: BSD-3-Clause
+regions: [MENA]
+tags: [nlp, python, normalization, text-cleaning]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,16 @@
+id: quran-mcp
+type: mcp-server
+name: "Quran MCP (quran.ai)"
+summary:
+  en: "Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology."
+  ar: "خادم MCP رسمي من Quran.com يوفّر نص القرآن الكريم بعدة قراءات، وأكثر من 50 ترجمة لمعانيه، والتفسير والبحث والتحليل الصرفي للكلمات."
+url: https://github.com/quran/quran-mcp
+repo: quran/quran-mcp
+publisher: "Quran.com (Quran Foundation)"
+official: true
+official_evidence: https://github.com/quran
+license: QFGPL-1.0
+regions: [MENA]
+tags: [quran, islamic, tafsir, morphology]
+added: 2026-12-10
+last_checked: 2026-12-10

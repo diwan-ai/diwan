@@ -1,0 +1,14 @@
+id: arabic-broad-leaderboard
+type: benchmark
+name: "Arabic Broad Leaderboard (ABL)"
+summary:
+  en: "A leaderboard from SILMA AI that ranks LLMs on a broad set of Arabic skills and tasks."
+  ar: "لوحة صدارة من SILMA AI ترتّب النماذج اللغوية الكبيرة بحسب أدائها في مجموعة واسعة من المهارات والمهام بالعربية."
+url: https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard
+publisher: "SILMA AI"
+official: true
+official_evidence: https://huggingface.co/silma-ai
+regions: [MENA]
+tags: [leaderboard, llm, evaluation]
+added: 2026-12-10
+last_checked: 2026-12-10

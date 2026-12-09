@@ -1,0 +1,14 @@
+id: salla-partners-mcp
+type: mcp-server
+name: "Salla Partners MCP"
+summary:
+  en: "Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in."
+  ar: "خادم MCP رسمي عن بُعد من Salla لشركاء التطبيقات، لإنشاء تطبيقات Salla وإعدادها وربطها ونشرها، مع تسجيل الدخول عبر OAuth."
+url: https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md
+publisher: "Salla"
+official: true
+official_evidence: https://github.com/SallaApp/salla-partners-agent-kit
+regions: [SA]
+tags: [e-commerce, official-mcp, developer-tools]
+added: 2026-12-10
+last_checked: 2026-12-10

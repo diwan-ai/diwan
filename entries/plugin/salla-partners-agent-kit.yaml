@@ -1,0 +1,15 @@
+id: salla-partners-agent-kit
+type: plugin
+name: "Salla Partners Agent Kit"
+summary:
+  en: "Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks."
+  ar: "إضافة رسمية من Salla لـClaude Code وCursor وCodex وGemini CLI، تضم 29 مهارة لبناء تطبيقات Salla وقوالبها وإشعارات الويب."
+url: https://github.com/SallaApp/salla-partners-agent-kit
+repo: SallaApp/salla-partners-agent-kit
+publisher: "Salla"
+official: true
+official_evidence: https://github.com/SallaApp/salla-partners-agent-kit
+regions: [SA]
+tags: [e-commerce, claude-code, developer-tools]
+added: 2026-12-10
+last_checked: 2026-12-10

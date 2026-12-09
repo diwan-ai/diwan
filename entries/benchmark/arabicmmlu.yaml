@@ -1,0 +1,16 @@
+id: arabicmmlu
+type: benchmark
+name: "ArabicMMLU"
+summary:
+  en: "A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world."
+  ar: "معيار تقييم يضم 14,575 سؤال اختيار من متعدد بالعربية ضمن 40 مهمة، مأخوذة من اختبارات مدرسية في أنحاء العالم العربي."
+url: https://huggingface.co/datasets/MBZUAI/ArabicMMLU
+repo: mbzuai-nlp/ArabicMMLU
+publisher: "MBZUAI"
+official: true
+official_evidence: https://huggingface.co/MBZUAI
+license: CC-BY-NC-4.0
+regions: [MENA]
+tags: [evaluation, llm]
+added: 2026-12-10
+last_checked: 2026-12-10

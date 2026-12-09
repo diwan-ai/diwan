@@ -1,0 +1,14 @@
+id: quran-foundation-api
+type: api
+name: "Quran Foundation API"
+summary:
+  en: "Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app."
+  ar: "واجهات برمجة التطبيقات (API) الرسمية من Quran.com لنص القرآن الكريم وترجمات معانيه والتفسير والتلاوات، إلى جانب واجهات المستخدمين. تتطلب تسجيل تطبيق مجاني للمطورين."
+url: https://api-docs.quran.foundation
+publisher: "Quran Foundation"
+official: true
+official_evidence: https://api-docs.quran.foundation
+regions: [MENA]
+tags: [quran, islamic, tafsir, rest-api]
+added: 2026-12-10
+last_checked: 2026-12-10

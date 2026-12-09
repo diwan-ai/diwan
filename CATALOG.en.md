@@ -1,59 +1,108 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 24.
+> Generated from `entries/`. Do not edit by hand. Entries: 58.
 
 [العربية](CATALOG.md)
 
-## Models (3)
+## Models (8)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | An Arabic-English instruction model first built by SDAIA and now published by HUMAIN. | HUMAIN (SDAIA) | ✅ Official | SA |
+| [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2) | An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval. | Omartificial Intelligence Space | ✅ Official | MENA |
+| [Command R7B Arabic](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) | A 7B Arabic-English model from Cohere Labs for chat, RAG and tool use; open weights under a non-commercial license. | Cohere Labs | ✅ Official | MENA |
 | [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design. | TII | ✅ Official | AE |
+| [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) | A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights. | QCRI (Qatar Computing Research Institute) | ✅ Official | QA |
 | [Jais model family](https://huggingface.co/IFM) | The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM. | MBZUAI Institute of Foundation Models | ✅ Official | AE |
+| [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2. | SILMA AI | ✅ Official | SA |
+| [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity. | SILMA AI | ✅ Official | SA |
 
-## Datasets (1)
+## Datasets (4)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [101 Billion Arabic Words Dataset](https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset) | A cleaned web corpus of about 101 billion Arabic words for pretraining Arabic language models. | Clusterlab | ✅ Official | MENA |
+| [CIDAR](https://huggingface.co/datasets/arbml/CIDAR) | A culturally relevant Arabic instruction dataset with 10,000 reviewed instruction-output pairs. | ARBML | ✅ Official | MENA |
+| [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI. | MBZUAI | ✅ Official | AE |
 | [Masader](https://github.com/ARBML/masader) | The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes. | ARBML | ✅ Official | MENA |
 
-## Benchmarks and leaderboards (3)
+## Benchmarks and leaderboards (7)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [Arabic Broad Leaderboard (ABL)](https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard) | A leaderboard from SILMA AI that ranks LLMs on a broad set of Arabic skills and tasks. | SILMA AI | ✅ Official | MENA |
 | [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) | A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute. | TII | ✅ Official | AE, MENA |
+| [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world. | MBZUAI | ✅ Official | MENA |
+| [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ Official | SA, MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | Stanford's holistic evaluation of language models on Arabic tasks. | Stanford CRFM | ✅ Official | MENA |
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. | OALL | ✅ Official | MENA |
+| [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | A leaderboard that ranks open speech recognition models on Arabic in many dialects. | Elm Company | ✅ Official | SA, MENA |
 
-## Packages and libraries (6)
+## Packages and libraries (16)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [Alfanous](https://github.com/Alfanous-team/alfanous) | A Python search engine and API for simple and advanced Arabic search in the Quran text, published on PyPI as alfanous3. | Alfanous team | Community | MENA |
+| [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) | A PHP library for Arabic web apps: search, transliteration, number and date formatting, glyph joining and sentiment. | Khaled Al-Sham'aa | Community | MENA |
 | [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | A Python suite for Arabic NLP: morphology, dialect identification, named entities and more. | CAMeL Lab, NYU Abu Dhabi | ✅ Official | AE, MENA |
+| [CATT (catt-tashkeel)](https://github.com/abjadai/catt) | Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text. | Abjad | ✅ Official | SA, MENA |
 | [charabia](https://github.com/meilisearch/charabia) | The tokenizer behind Meilisearch search. It includes Arabic normalisation. | Meilisearch | ✅ Official | GLOBAL |
+| [farasapy](https://github.com/MagedSaeed/farasapy) | A Python wrapper for QCRI's Farasa toolkit: Arabic segmentation, stemming, POS tagging, NER and diacritization. | Maged Saeed | Community | MENA |
 | [klaam](https://github.com/ARBML/klaam) | Arabic speech recognition, classification and text-to-speech. | ARBML | ✅ Official | MENA |
+| [Maha](https://github.com/TRoboto/Maha) | A Python library for Arabic text processing: cleaning, normalization, and parsing of numbers, dates and times. | TRoboto | Community | MENA |
+| [Mishkal](https://github.com/linuxscout/mishkal) | A Python tool that adds diacritics (tashkeel) to Arabic text, with a library, command line and web interface. | linuxscout (Taha Zerrouki) | Community | MENA |
 | [PyArabic](https://github.com/linuxscout/pyarabic) | A Python library for basic Arabic text work: letters, diacritics, normalisation. | linuxscout | Community | MENA |
+| [Python Arabic Reshaper](https://github.com/mpcabd/python-arabic-reshaper) | A Python library that reshapes Arabic letters into their joined forms for apps and renderers without Arabic shaping support. | Abdullah Diab (mpcabd) | Community | MENA |
+| [python-bidi](https://github.com/MeirKriheli/python-bidi) | A Python implementation of the Unicode bidirectional (BiDi) algorithm, often used with arabic-reshaper to display RTL text. | Meir Kriheli | Community | GLOBAL |
+| [Qalsadi](https://github.com/linuxscout/qalsadi) | A Python library for Arabic morphological analysis and lemmatization of words in text. | linuxscout (Taha Zerrouki) | Community | MENA |
 | [RTLCSS](https://github.com/MohammadYounes/rtlcss) | Turns left-to-right CSS into right-to-left CSS. | MohammadYounes | Community | GLOBAL |
 | [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl) | A Storybook add-on to switch components between left-to-right and right-to-left. | literalpie | Community | GLOBAL |
+| [tailwindcss-rtl](https://github.com/20lives/tailwindcss-rtl) | A Tailwind CSS plugin that adds RTL and logical-direction utilities for bidirectional layouts in Tailwind v3 and v4. | 20lives | Community | GLOBAL |
 
-## MCP servers (6)
+## Agent skills (3)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [claude-arabic-docs](https://github.com/muhmoosa/claude-arabic-docs) | A Claude skill and fix script so Arabic and other RTL Word and PDF files show right-to-left in Word, Google Docs and LibreOffice. | muhmoosa | Community | GLOBAL |
+| [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing) | A Claude skill for natural, correct Arabic writing and translation, in MSA and Egyptian, Levantine, Gulf and Maghrebi dialects. | ahmeddabak | Community | MENA |
+| [Zid AI Agent Skill](https://github.com/zidsa/zid-agent-skill) | Zid's official agent skill for building Zid apps: OAuth flow, per-store tokens, Merchant API, rate limits and errors. | Zid | ✅ Official | SA |
+
+## Plugins (2)
+
+| Name | Summary | Publisher | Status | Region |
+|---|---|---|---|---|
+| [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts. | jubyuhanna-create | Community | GLOBAL |
+| [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks. | Salla | ✅ Official | SA |
+
+## MCP servers (10)
+
+| Name | Summary | Publisher | Status | Region |
+|---|---|---|---|---|
+| [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English. | ibnsaleem29 | Community | MENA |
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health. | mahdi-salmanzade | Community | AE |
 | [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing. | NBrain | Community | SA, AE |
 | [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in. | Paymob | ✅ Official | EG |
+| [Quran MCP (quran.ai)](https://github.com/quran/quran-mcp) | Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology. | Quran.com (Quran Foundation) | ✅ Official | MENA |
+| [Salla Partners MCP](https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md) | Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in. | Salla | ✅ Official | SA |
 | [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | A community MCP server that gives AI agents access to curated Saudi official open data. | raheb77 | Community | SA |
+| [Stream MCP Server](https://docs.streampay.sa/docs/guides/mcp-server) | Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds. | Stream (streampay.sa) | ✅ Official | SA |
 | [wasl](https://github.com/Moshe-ship/wasl) | A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects. | Moshe-ship | Community | MENA |
 | [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices. | DoubleH10 | Community | SA |
 
-## Other lists (5)
+## Agent-ready APIs (2)
+
+| Name | Summary | Publisher | Status | Region |
+|---|---|---|---|---|
+| [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api) | A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates. | Islamic Network | ✅ Official | MENA |
+| [Quran Foundation API](https://api-docs.quran.foundation) | Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. | Quran Foundation | ✅ Official | MENA |
+
+## Other lists (6)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [Awesome Arabic Claude Skills](https://github.com/EngDawood/awesome-arabic-claude-skills) | Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers. | EngDawood | Community | MENA |
 | [Awesome Arabic NLP](https://github.com/h9-tec/Awesome_Arabic_NLP) | A rich list of Arabic NLP resources: organisations, leaderboards, LLMs, embeddings, OCR, speech and diacritics. | h9-tec | Community | MENA |
 | [Awesome Arabic Speakers](https://github.com/sahaba-ai/awesome-arabic-speakers) | A community list of Arabic speakers who share talks and content in tech. | sahaba-ai | Community | MENA |
+| [Awesome Darija Arabic NLP Resources](https://github.com/UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources) | A curated list of datasets, models and tools for NLP and speech in Moroccan Darija Arabic. | UM6P EMINES | Community | MA |
 | [awesome-arabic](https://github.com/01walid/awesome-arabic) | A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP. | 01walid | Community | MENA |
 | [Awesome-Arabic-AI](https://github.com/OmarSalah26/Awesome-Arabic-AI) | A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers. | OmarSalah26 | Community | MENA |

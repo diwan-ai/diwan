@@ -1,0 +1,15 @@
+id: open-universal-arabic-asr-leaderboard
+type: benchmark
+name: "Open Universal Arabic ASR Leaderboard"
+summary:
+  en: "A leaderboard that ranks open speech recognition models on Arabic in many dialects."
+  ar: "لوحة صدارة ترتّب نماذج التعرّف على الكلام المفتوحة بحسب أدائها في العربية بلهجات متعددة."
+url: https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard
+publisher: "Elm Company"
+official: true
+official_evidence: https://huggingface.co/elmresearchcenter
+license: Apache-2.0
+regions: [SA, MENA]
+tags: [leaderboard, speech, asr, evaluation]
+added: 2026-12-10
+last_checked: 2026-12-10

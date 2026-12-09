@@ -1,0 +1,15 @@
+id: farasapy
+type: package
+name: "farasapy"
+summary:
+  en: "A Python wrapper for QCRI's Farasa toolkit: Arabic segmentation, stemming, POS tagging, NER and diacritization."
+  ar: "واجهة Python لأدوات Farasa من QCRI، لتجزئة النصوص العربية واستخراج جذور الكلمات ووسم أقسام الكلام والتعرّف على الكيانات المسماة والتشكيل."
+url: https://github.com/MagedSaeed/farasapy
+repo: MagedSaeed/farasapy
+publisher: "Maged Saeed"
+official: false
+license: MIT
+regions: [MENA]
+tags: [nlp, python, segmentation, diacritization]
+added: 2026-12-10
+last_checked: 2026-12-10

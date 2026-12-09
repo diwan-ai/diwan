@@ -1,0 +1,15 @@
+id: alfanous
+type: package
+name: "Alfanous"
+summary:
+  en: "A Python search engine and API for simple and advanced Arabic search in the Quran text, published on PyPI as alfanous3."
+  ar: "محرك بحث بلغة Python وواجهة برمجة التطبيقات (API) للبحث البسيط والمتقدم بالعربية في نص القرآن الكريم، منشور على PyPI باسم alfanous3."
+url: https://github.com/Alfanous-team/alfanous
+repo: Alfanous-team/alfanous
+publisher: "Alfanous team"
+official: false
+license: LGPL-3.0
+regions: [MENA]
+tags: [search, python, quran, api]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,15 @@
+id: dorar-hadith-mcp
+type: mcp-server
+name: "Dorar Hadith MCP"
+summary:
+  en: "A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English."
+  ar: "خادم MCP مجتمعي للبحث في الأحاديث النبوية على Dorar.net، يوفّر الأسانيد والتخريج والشروح وأحكام العلماء بالعربية والإنجليزية."
+url: https://github.com/ibnsaleem29/dorar-hadith-mcp
+repo: ibnsaleem29/dorar-hadith-mcp
+publisher: "ibnsaleem29"
+official: false
+license: MIT
+regions: [MENA]
+tags: [hadith, islamic, search]
+added: 2026-12-10
+last_checked: 2026-12-10
