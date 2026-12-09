@@ -3,7 +3,7 @@ type: list
 name: "Awesome Arabic Claude Skills"
 summary:
   en: "Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers."
-  ar: ""
+  ar: "مهارات عربية لـ Claude Code ووكلاء الذكاء الاصطناعي تشمل دعم الكتابة من اليمين إلى اليسار، والترجمة النصية للفيديو، وكتابة المحتوى، مع قسم لخوادم MCP العربية."
 url: https://github.com/EngDawood/awesome-arabic-claude-skills
 repo: EngDawood/awesome-arabic-claude-skills
 publisher: "EngDawood"

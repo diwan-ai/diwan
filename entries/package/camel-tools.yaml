@@ -3,7 +3,7 @@ type: package
 name: "CAMeL Tools"
 summary:
   en: "A Python suite for Arabic NLP: morphology, dialect identification, named entities and more."
-  ar: ""
+  ar: "حزمة أدوات بلغة Python لمعالجة اللغة العربية: التحليل الصرفي، وتحديد اللهجات، والتعرّف على الكيانات المسماة، وغيرها."
 url: https://github.com/CAMeL-Lab/camel_tools
 repo: CAMeL-Lab/camel_tools
 publisher: "CAMeL Lab, NYU Abu Dhabi"

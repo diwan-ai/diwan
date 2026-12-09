@@ -3,7 +3,7 @@ type: package
 name: "charabia"
 summary:
   en: "The tokenizer behind Meilisearch search. It includes Arabic normalisation."
-  ar: ""
+  ar: "أداة تقسيم النصوص التي يعتمد عليها البحث في Meilisearch، وتشمل توحيد صيغ الكتابة العربية."
 url: https://github.com/meilisearch/charabia
 repo: meilisearch/charabia
 publisher: "Meilisearch"

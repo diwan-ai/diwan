@@ -3,7 +3,7 @@ type: list
 name: "Awesome Arabic Speakers"
 summary:
   en: "A community list of Arabic speakers who share talks and content in tech."
-  ar: ""
+  ar: "قائمة مجتمعية بمتحدثين بالعربية يقدّمون محاضرات ومحتوى في التقنية."
 url: https://github.com/sahaba-ai/awesome-arabic-speakers
 repo: sahaba-ai/awesome-arabic-speakers
 publisher: "sahaba-ai"

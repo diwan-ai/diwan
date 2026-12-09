@@ -3,7 +3,7 @@ type: dataset
 name: "Masader"
 summary:
   en: "The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes."
-  ar: ""
+  ar: "أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية."
 url: https://github.com/ARBML/masader
 repo: ARBML/masader
 publisher: "ARBML"

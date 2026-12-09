@@ -3,7 +3,7 @@ type: list
 name: "awesome-arabic"
 summary:
   en: "A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP."
-  ar: ""
+  ar: "قائمة منتقاة من المشاريع وموارد التطوير والتصميم للحوسبة العربية: الخطوط، ودعم الكتابة من اليمين إلى اليسار، ومعالجة اللغة الطبيعية."
 url: https://github.com/01walid/awesome-arabic
 repo: 01walid/awesome-arabic
 publisher: "01walid"

@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.jpg" alt="Diwan: a majlis at dusk with an open book turning into a network of light (AI-generated image)" width="100%"></p>
+
 # Diwan
 
 [العربية](README.ar.md)

@@ -1,0 +1,580 @@
+{
+  "count": 24,
+  "entries": [
+    {
+      "id": "arabic-llm-benchmarks",
+      "type": "benchmark",
+      "name": "Arabic LLM Benchmarks",
+      "summary": {
+        "en": "A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute.",
+        "ar": "قائمة بمعايير تقييم نماذج اللغة العربية الكبيرة، يشرف عليها Technology Innovation Institute."
+      },
+      "url": "https://github.com/tiiuae/Arabic-LLM-Benchmarks",
+      "repo": "tiiuae/Arabic-LLM-Benchmarks",
+      "publisher": "TII",
+      "official": true,
+      "official_evidence": "https://github.com/tiiuae/Arabic-LLM-Benchmarks",
+      "regions": [
+        "AE",
+        "MENA"
+      ],
+      "tags": [
+        "benchmarks",
+        "llm"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "helm-arabic",
+      "type": "benchmark",
+      "name": "HELM Arabic",
+      "summary": {
+        "en": "Stanford's holistic evaluation of language models on Arabic tasks.",
+        "ar": "تقييم شامل من Stanford لأداء نماذج اللغة في مهام باللغة العربية."
+      },
+      "url": "https://crfm.stanford.edu/2025/12/18/helm-arabic.html",
+      "publisher": "Stanford CRFM",
+      "official": true,
+      "official_evidence": "https://crfm.stanford.edu/2025/12/18/helm-arabic.html",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "oall-leaderboard",
+      "type": "benchmark",
+      "name": "Open Arabic LLM Leaderboard (OALL)",
+      "summary": {
+        "en": "An open leaderboard that ranks open-weight LLMs on Arabic benchmarks.",
+        "ar": "لوحة صدارة مفتوحة ترتّب نماذج اللغة الكبيرة ذات الأوزان المتاحة وفق معايير تقييم عربية."
+      },
+      "url": "https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard",
+      "publisher": "OALL",
+      "official": true,
+      "official_evidence": "https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "masader",
+      "type": "dataset",
+      "name": "Masader",
+      "summary": {
+        "en": "The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes.",
+        "ar": "أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية."
+      },
+      "url": "https://github.com/ARBML/masader",
+      "repo": "ARBML/masader",
+      "publisher": "ARBML",
+      "official": true,
+      "official_evidence": "https://github.com/ARBML/masader",
+      "license": "GPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "datasets",
+        "catalogue",
+        "speech",
+        "nlp"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awesome-arabic-claude-skills",
+      "type": "list",
+      "name": "Awesome Arabic Claude Skills",
+      "summary": {
+        "en": "Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers.",
+        "ar": "مهارات عربية لـ Claude Code ووكلاء الذكاء الاصطناعي تشمل دعم الكتابة من اليمين إلى اليسار، والترجمة النصية للفيديو، وكتابة المحتوى، مع قسم لخوادم MCP العربية."
+      },
+      "url": "https://github.com/EngDawood/awesome-arabic-claude-skills",
+      "repo": "EngDawood/awesome-arabic-claude-skills",
+      "publisher": "EngDawood",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "skills",
+        "claude-code",
+        "mcp"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awesome-arabic-nlp-h9",
+      "type": "list",
+      "name": "Awesome Arabic NLP",
+      "summary": {
+        "en": "A rich list of Arabic NLP resources: organisations, leaderboards, LLMs, embeddings, OCR, speech and diacritics.",
+        "ar": "قائمة موسّعة بموارد معالجة اللغة العربية: المؤسسات، ولوحات الصدارة، ونماذج اللغة الكبيرة، والتمثيلات المتجهية، والتعرّف الضوئي على الحروف، والكلام، والتشكيل."
+      },
+      "url": "https://github.com/h9-tec/Awesome_Arabic_NLP",
+      "repo": "h9-tec/Awesome_Arabic_NLP",
+      "publisher": "h9-tec",
+      "official": false,
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "llm",
+        "embeddings",
+        "ocr",
+        "speech"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awesome-arabic-speakers",
+      "type": "list",
+      "name": "Awesome Arabic Speakers",
+      "summary": {
+        "en": "A community list of Arabic speakers who share talks and content in tech.",
+        "ar": "قائمة مجتمعية بمتحدثين بالعربية يقدّمون محاضرات ومحتوى في التقنية."
+      },
+      "url": "https://github.com/sahaba-ai/awesome-arabic-speakers",
+      "repo": "sahaba-ai/awesome-arabic-speakers",
+      "publisher": "sahaba-ai",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "community",
+        "people"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awesome-arabic",
+      "type": "list",
+      "name": "awesome-arabic",
+      "summary": {
+        "en": "A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP.",
+        "ar": "قائمة منتقاة من المشاريع وموارد التطوير والتصميم للحوسبة العربية: الخطوط، ودعم الكتابة من اليمين إلى اليسار، ومعالجة اللغة الطبيعية."
+      },
+      "url": "https://github.com/01walid/awesome-arabic",
+      "repo": "01walid/awesome-arabic",
+      "publisher": "01walid",
+      "official": false,
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "dev",
+        "design",
+        "rtl",
+        "fonts"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awesome-arabic-ai",
+      "type": "list",
+      "name": "Awesome-Arabic-AI",
+      "summary": {
+        "en": "A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers.",
+        "ar": "قائمة بموارد الذكاء الاصطناعي للعربية: نماذج اللغة الكبيرة، وتحويل الكلام إلى نص والنص إلى كلام، واللهجات، ومجموعات البيانات، والباحثون."
+      },
+      "url": "https://github.com/OmarSalah26/Awesome-Arabic-AI",
+      "repo": "OmarSalah26/Awesome-Arabic-AI",
+      "publisher": "OmarSalah26",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "llm",
+        "speech",
+        "datasets"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "mcp-dubai",
+      "type": "mcp-server",
+      "name": "MCP-Dubai",
+      "summary": {
+        "en": "A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health.",
+        "ar": "خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة."
+      },
+      "url": "https://github.com/mahdi-salmanzade/MCP-Dubai",
+      "repo": "mahdi-salmanzade/MCP-Dubai",
+      "publisher": "mahdi-salmanzade",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "government",
+        "open-data",
+        "real-estate",
+        "transport"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "nbrain-zatca-mcp",
+      "type": "mcp-server",
+      "name": "NBrain ZATCA MCP",
+      "summary": {
+        "en": "An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing.",
+        "ar": "خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات."
+      },
+      "url": "https://github.com/NBrain-Studio/nbrain-zatca-mcp",
+      "repo": "NBrain-Studio/nbrain-zatca-mcp",
+      "publisher": "NBrain",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA",
+        "AE"
+      ],
+      "tags": [
+        "e-invoicing",
+        "zatca",
+        "tax"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "paymob-mcp",
+      "type": "mcp-server",
+      "name": "Paymob MCP server",
+      "summary": {
+        "en": "Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in.",
+        "ar": "خادم MCP رسمي من Paymob لروابط الدفع، والمعاملات، والأرصدة، والفواتير، مع تسجيل الدخول عبر OAuth."
+      },
+      "url": "https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp",
+      "publisher": "Paymob",
+      "official": true,
+      "official_evidence": "https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp",
+      "regions": [
+        "EG"
+      ],
+      "tags": [
+        "payments",
+        "fintech",
+        "official-mcp"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "saudi-open-data-mcp",
+      "type": "mcp-server",
+      "name": "Saudi Open Data MCP",
+      "summary": {
+        "en": "A community MCP server that gives AI agents access to curated Saudi official open data.",
+        "ar": "خادم MCP مجتمعي يتيح لوكلاء الذكاء الاصطناعي الوصول إلى بيانات سعودية رسمية مفتوحة ومنتقاة."
+      },
+      "url": "https://github.com/raheb77/saudi-open-data-mcp",
+      "repo": "raheb77/saudi-open-data-mcp",
+      "publisher": "raheb77",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "government",
+        "open-data"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "wasl-mcp",
+      "type": "mcp-server",
+      "name": "wasl",
+      "summary": {
+        "en": "A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects.",
+        "ar": "خادم MCP عربي مجتمعي لمواقيت الصلاة، والقرآن، والحديث، والترجمة، واللهجات."
+      },
+      "url": "https://github.com/Moshe-ship/wasl",
+      "repo": "Moshe-ship/wasl",
+      "publisher": "Moshe-ship",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "islamic",
+        "translation",
+        "dialects"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "zatca-mcp-doubleh10",
+      "type": "mcp-server",
+      "name": "zatca-mcp",
+      "summary": {
+        "en": "A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices.",
+        "ar": "خادم MCP مجتمعي للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية، يتيح لوكلاء الذكاء الاصطناعي إنشاء فواتير متوافقة معها."
+      },
+      "url": "https://github.com/DoubleH10/zatca-mcp",
+      "repo": "DoubleH10/zatca-mcp",
+      "publisher": "DoubleH10",
+      "official": false,
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-invoicing",
+        "zatca",
+        "tax"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "allam-7b-instruct",
+      "type": "model",
+      "name": "ALLaM 7B Instruct (preview)",
+      "summary": {
+        "en": "An Arabic-English instruction model first built by SDAIA and now published by HUMAIN.",
+        "ar": "نموذج بالعربية والإنجليزية مدرّب على اتباع التعليمات، طوّرته SDAIA أولًا وتنشره HUMAIN حاليًا."
+      },
+      "url": "https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview",
+      "publisher": "HUMAIN (SDAIA)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/humain-ai",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "llm",
+        "open-weights"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "falcon-h1-arabic",
+      "type": "model",
+      "name": "Falcon-H1-Arabic",
+      "summary": {
+        "en": "Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design.",
+        "ar": "نماذج عربية من TII بأحجام 3B و7B و34B، مبنية على بنية Falcon-H1 الهجينة."
+      },
+      "url": "https://huggingface.co/blog/tiiuae/falcon-h1-arabic",
+      "publisher": "TII",
+      "official": true,
+      "official_evidence": "https://huggingface.co/tiiuae",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "llm",
+        "open-weights"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "jais",
+      "type": "model",
+      "name": "Jais model family",
+      "summary": {
+        "en": "The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM.",
+        "ar": "عائلة نماذج Jais بالعربية والإنجليزية، تشمل إصدارات Jais-3 وJais-ASR، وينشرها IFM التابع لـ MBZUAI."
+      },
+      "url": "https://huggingface.co/IFM",
+      "publisher": "MBZUAI Institute of Foundation Models",
+      "official": true,
+      "official_evidence": "https://huggingface.co/IFM",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "llm",
+        "open-weights",
+        "speech"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "camel-tools",
+      "type": "package",
+      "name": "CAMeL Tools",
+      "summary": {
+        "en": "A Python suite for Arabic NLP: morphology, dialect identification, named entities and more.",
+        "ar": "حزمة أدوات بلغة Python لمعالجة اللغة العربية: التحليل الصرفي، وتحديد اللهجات، والتعرّف على الكيانات المسماة، وغيرها."
+      },
+      "url": "https://github.com/CAMeL-Lab/camel_tools",
+      "repo": "CAMeL-Lab/camel_tools",
+      "publisher": "CAMeL Lab, NYU Abu Dhabi",
+      "official": true,
+      "official_evidence": "https://github.com/CAMeL-Lab",
+      "license": "MIT",
+      "regions": [
+        "AE",
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "morphology",
+        "dialects"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "charabia",
+      "type": "package",
+      "name": "charabia",
+      "summary": {
+        "en": "The tokenizer behind Meilisearch search. It includes Arabic normalisation.",
+        "ar": "أداة تقسيم النصوص التي يعتمد عليها البحث في Meilisearch، وتشمل توحيد صيغ الكتابة العربية."
+      },
+      "url": "https://github.com/meilisearch/charabia",
+      "repo": "meilisearch/charabia",
+      "publisher": "Meilisearch",
+      "official": true,
+      "official_evidence": "https://github.com/meilisearch",
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "search",
+        "tokenizer",
+        "normalization"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "klaam",
+      "type": "package",
+      "name": "klaam",
+      "summary": {
+        "en": "Arabic speech recognition, classification and text-to-speech.",
+        "ar": "التعرّف على الكلام العربي وتصنيفه، وتحويل النص إلى كلام."
+      },
+      "url": "https://github.com/ARBML/klaam",
+      "repo": "ARBML/klaam",
+      "publisher": "ARBML",
+      "official": true,
+      "official_evidence": "https://github.com/ARBML",
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "speech",
+        "asr",
+        "tts"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "pyarabic",
+      "type": "package",
+      "name": "PyArabic",
+      "summary": {
+        "en": "A Python library for basic Arabic text work: letters, diacritics, normalisation.",
+        "ar": "مكتبة بلغة Python للمعالجة الأساسية للنصوص العربية: الحروف، والتشكيل، وتوحيد صيغ الكتابة."
+      },
+      "url": "https://github.com/linuxscout/pyarabic",
+      "repo": "linuxscout/pyarabic",
+      "publisher": "linuxscout",
+      "official": false,
+      "license": "GPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "python",
+        "normalization"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "rtlcss",
+      "type": "package",
+      "name": "RTLCSS",
+      "summary": {
+        "en": "Turns left-to-right CSS into right-to-left CSS.",
+        "ar": "يحوّل تنسيقات CSS من اليسار إلى اليمين إلى تنسيقات من اليمين إلى اليسار."
+      },
+      "url": "https://github.com/MohammadYounes/rtlcss",
+      "repo": "MohammadYounes/rtlcss",
+      "publisher": "MohammadYounes",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "rtl",
+        "css",
+        "frontend"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "storybook-addon-rtl",
+      "type": "package",
+      "name": "storybook-addon-rtl",
+      "summary": {
+        "en": "A Storybook add-on to switch components between left-to-right and right-to-left.",
+        "ar": "إضافة لـ Storybook لتبديل اتجاه المكوّنات بين اليسار إلى اليمين واليمين إلى اليسار."
+      },
+      "url": "https://github.com/literalpie/storybook-addon-rtl",
+      "repo": "literalpie/storybook-addon-rtl",
+      "publisher": "literalpie",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "rtl",
+        "frontend",
+        "storybook"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    }
+  ]
+}

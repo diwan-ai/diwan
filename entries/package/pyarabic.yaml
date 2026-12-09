@@ -3,7 +3,7 @@ type: package
 name: "PyArabic"
 summary:
   en: "A Python library for basic Arabic text work: letters, diacritics, normalisation."
-  ar: ""
+  ar: "مكتبة بلغة Python للمعالجة الأساسية للنصوص العربية: الحروف، والتشكيل، وتوحيد صيغ الكتابة."
 url: https://github.com/linuxscout/pyarabic
 repo: linuxscout/pyarabic
 publisher: "linuxscout"

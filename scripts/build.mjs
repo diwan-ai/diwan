@@ -13,12 +13,12 @@ const check = process.argv.includes("--check");
 const TYPES = [
   ["model", "Models", "النماذج"],
   ["dataset", "Datasets", "مجموعات البيانات"],
-  ["benchmark", "Benchmarks and leaderboards", "المعايير ولوحات الصدارة"],
+  ["benchmark", "Benchmarks and leaderboards", "معايير التقييم ولوحات الصدارة"],
   ["package", "Packages and libraries", "الحزم والمكتبات"],
   ["skill", "Agent skills", "مهارات الوكلاء"],
   ["plugin", "Plugins", "الإضافات"],
   ["mcp-server", "MCP servers", "خوادم MCP"],
-  ["api", "Agent-ready APIs", "واجهات برمجية جاهزة للوكلاء"],
+  ["api", "Agent-ready APIs", "واجهات برمجة التطبيقات الجاهزة للوكلاء"],
   ["list", "Other lists", "قوائم أخرى"],
 ];
 

@@ -3,7 +3,7 @@ type: package
 name: "klaam"
 summary:
   en: "Arabic speech recognition, classification and text-to-speech."
-  ar: ""
+  ar: "التعرّف على الكلام العربي وتصنيفه، وتحويل النص إلى كلام."
 url: https://github.com/ARBML/klaam
 repo: ARBML/klaam
 publisher: "ARBML"

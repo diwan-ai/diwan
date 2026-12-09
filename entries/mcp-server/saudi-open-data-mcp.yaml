@@ -3,7 +3,7 @@ type: mcp-server
 name: "Saudi Open Data MCP"
 summary:
   en: "A community MCP server that gives AI agents access to curated Saudi official open data."
-  ar: ""
+  ar: "خادم MCP مجتمعي يتيح لوكلاء الذكاء الاصطناعي الوصول إلى بيانات سعودية رسمية مفتوحة ومنتقاة."
 url: https://github.com/raheb77/saudi-open-data-mcp
 repo: raheb77/saudi-open-data-mcp
 publisher: "raheb77"

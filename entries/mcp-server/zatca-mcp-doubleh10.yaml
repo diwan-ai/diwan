@@ -3,7 +3,7 @@ type: mcp-server
 name: "zatca-mcp"
 summary:
   en: "A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices."
-  ar: ""
+  ar: "خادم MCP مجتمعي للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية، يتيح لوكلاء الذكاء الاصطناعي إنشاء فواتير متوافقة معها."
 url: https://github.com/DoubleH10/zatca-mcp
 repo: DoubleH10/zatca-mcp
 publisher: "DoubleH10"

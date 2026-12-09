@@ -3,7 +3,7 @@ type: model
 name: "Jais model family"
 summary:
   en: "The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM."
-  ar: ""
+  ar: "عائلة نماذج Jais بالعربية والإنجليزية، تشمل إصدارات Jais-3 وJais-ASR، وينشرها IFM التابع لـ MBZUAI."
 url: https://huggingface.co/IFM
 publisher: "MBZUAI Institute of Foundation Models"
 official: true

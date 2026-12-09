@@ -3,7 +3,7 @@ type: list
 name: "Awesome-Arabic-AI"
 summary:
   en: "A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers."
-  ar: ""
+  ar: "قائمة بموارد الذكاء الاصطناعي للعربية: نماذج اللغة الكبيرة، وتحويل الكلام إلى نص والنص إلى كلام، واللهجات، ومجموعات البيانات، والباحثون."
 url: https://github.com/OmarSalah26/Awesome-Arabic-AI
 repo: OmarSalah26/Awesome-Arabic-AI
 publisher: "OmarSalah26"

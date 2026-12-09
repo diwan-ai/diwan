@@ -3,7 +3,7 @@ type: list
 name: "Awesome Arabic NLP"
 summary:
   en: "A rich list of Arabic NLP resources: organisations, leaderboards, LLMs, embeddings, OCR, speech and diacritics."
-  ar: ""
+  ar: "قائمة موسّعة بموارد معالجة اللغة العربية: المؤسسات، ولوحات الصدارة، ونماذج اللغة الكبيرة، والتمثيلات المتجهية، والتعرّف الضوئي على الحروف، والكلام، والتشكيل."
 url: https://github.com/h9-tec/Awesome_Arabic_NLP
 repo: h9-tec/Awesome_Arabic_NLP
 publisher: "h9-tec"

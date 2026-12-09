@@ -3,7 +3,7 @@ type: mcp-server
 name: "Paymob MCP server"
 summary:
   en: "Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in."
-  ar: ""
+  ar: "خادم MCP رسمي من Paymob لروابط الدفع، والمعاملات، والأرصدة، والفواتير، مع تسجيل الدخول عبر OAuth."
 url: https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp
 publisher: "Paymob"
 official: true

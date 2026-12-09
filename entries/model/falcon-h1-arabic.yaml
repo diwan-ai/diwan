@@ -3,7 +3,7 @@ type: model
 name: "Falcon-H1-Arabic"
 summary:
   en: "Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design."
-  ar: ""
+  ar: "نماذج عربية من TII بأحجام 3B و7B و34B، مبنية على بنية Falcon-H1 الهجينة."
 url: https://huggingface.co/blog/tiiuae/falcon-h1-arabic
 publisher: "TII"
 official: true

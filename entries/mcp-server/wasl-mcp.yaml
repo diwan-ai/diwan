@@ -3,7 +3,7 @@ type: mcp-server
 name: "wasl"
 summary:
   en: "A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects."
-  ar: ""
+  ar: "خادم MCP عربي مجتمعي لمواقيت الصلاة، والقرآن، والحديث، والترجمة، واللهجات."
 url: https://github.com/Moshe-ship/wasl
 repo: Moshe-ship/wasl
 publisher: "Moshe-ship"

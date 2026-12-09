@@ -3,7 +3,7 @@ type: mcp-server
 name: "NBrain ZATCA MCP"
 summary:
   en: "An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing."
-  ar: ""
+  ar: "خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات."
 url: https://github.com/NBrain-Studio/nbrain-zatca-mcp
 repo: NBrain-Studio/nbrain-zatca-mcp
 publisher: "NBrain"

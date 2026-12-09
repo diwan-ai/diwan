@@ -3,7 +3,7 @@ type: package
 name: "RTLCSS"
 summary:
   en: "Turns left-to-right CSS into right-to-left CSS."
-  ar: ""
+  ar: "يحوّل تنسيقات CSS من اليسار إلى اليمين إلى تنسيقات من اليمين إلى اليسار."
 url: https://github.com/MohammadYounes/rtlcss
 repo: MohammadYounes/rtlcss
 publisher: "MohammadYounes"

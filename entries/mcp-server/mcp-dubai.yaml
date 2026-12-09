@@ -3,7 +3,7 @@ type: mcp-server
 name: "MCP-Dubai"
 summary:
   en: "A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health."
-  ar: ""
+  ar: "خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة."
 url: https://github.com/mahdi-salmanzade/MCP-Dubai
 repo: mahdi-salmanzade/MCP-Dubai
 publisher: "mahdi-salmanzade"

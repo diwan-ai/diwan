@@ -3,7 +3,7 @@ type: benchmark
 name: "Arabic LLM Benchmarks"
 summary:
   en: "A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute."
-  ar: ""
+  ar: "قائمة بمعايير تقييم نماذج اللغة العربية الكبيرة، يشرف عليها Technology Innovation Institute."
 url: https://github.com/tiiuae/Arabic-LLM-Benchmarks
 repo: tiiuae/Arabic-LLM-Benchmarks
 publisher: "TII"

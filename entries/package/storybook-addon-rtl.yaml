@@ -3,7 +3,7 @@ type: package
 name: "storybook-addon-rtl"
 summary:
   en: "A Storybook add-on to switch components between left-to-right and right-to-left."
-  ar: ""
+  ar: "إضافة لـ Storybook لتبديل اتجاه المكوّنات بين اليسار إلى اليمين واليمين إلى اليسار."
 url: https://github.com/literalpie/storybook-addon-rtl
 repo: literalpie/storybook-addon-rtl
 publisher: "literalpie"
