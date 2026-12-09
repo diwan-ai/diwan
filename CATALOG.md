@@ -1,59 +1,63 @@
-# Diwan catalog
+<div dir="rtl">
 
-> Generated from `entries/`. Do not edit by hand. Entries: 24.
+# فهرس ديوان
 
-[العربية](CATALOG.ar.md)
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 24.
 
-## Models (3)
+[English](CATALOG.en.md)
 
-| Name | Summary | Publisher | Status | Region |
+## النماذج (3)
+
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | An Arabic-English instruction model first built by SDAIA and now published by HUMAIN. | HUMAIN (SDAIA) | ✅ Official | SA |
-| [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design. | TII | ✅ Official | AE |
-| [Jais model family](https://huggingface.co/IFM) | The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM. | MBZUAI Institute of Foundation Models | ✅ Official | AE |
+| [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | نموذج بالعربية والإنجليزية مدرّب على اتباع التعليمات، طوّرته SDAIA أولًا وتنشره HUMAIN حاليًا. | HUMAIN (SDAIA) | ✅ رسمي | SA |
+| [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | نماذج عربية من TII بأحجام 3B و7B و34B، مبنية على بنية Falcon-H1 الهجينة. | TII | ✅ رسمي | AE |
+| [Jais model family](https://huggingface.co/IFM) | عائلة نماذج Jais بالعربية والإنجليزية، تشمل إصدارات Jais-3 وJais-ASR، وينشرها IFM التابع لـ MBZUAI. | MBZUAI Institute of Foundation Models | ✅ رسمي | AE |
 
-## Datasets (1)
+## مجموعات البيانات (1)
 
-| Name | Summary | Publisher | Status | Region |
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [Masader](https://github.com/ARBML/masader) | The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes. | ARBML | ✅ Official | MENA |
+| [Masader](https://github.com/ARBML/masader) | أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية. | ARBML | ✅ رسمي | MENA |
 
-## Benchmarks and leaderboards (3)
+## معايير التقييم ولوحات الصدارة (3)
 
-| Name | Summary | Publisher | Status | Region |
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) | A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute. | TII | ✅ Official | AE, MENA |
-| [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | Stanford's holistic evaluation of language models on Arabic tasks. | Stanford CRFM | ✅ Official | MENA |
-| [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. | OALL | ✅ Official | MENA |
+| [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) | قائمة بمعايير تقييم نماذج اللغة العربية الكبيرة، يشرف عليها Technology Innovation Institute. | TII | ✅ رسمي | AE, MENA |
+| [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | تقييم شامل من Stanford لأداء نماذج اللغة في مهام باللغة العربية. | Stanford CRFM | ✅ رسمي | MENA |
+| [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | لوحة صدارة مفتوحة ترتّب نماذج اللغة الكبيرة ذات الأوزان المتاحة وفق معايير تقييم عربية. | OALL | ✅ رسمي | MENA |
 
-## Packages and libraries (6)
+## الحزم والمكتبات (6)
 
-| Name | Summary | Publisher | Status | Region |
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | A Python suite for Arabic NLP: morphology, dialect identification, named entities and more. | CAMeL Lab, NYU Abu Dhabi | ✅ Official | AE, MENA |
-| [charabia](https://github.com/meilisearch/charabia) | The tokenizer behind Meilisearch search. It includes Arabic normalisation. | Meilisearch | ✅ Official | GLOBAL |
-| [klaam](https://github.com/ARBML/klaam) | Arabic speech recognition, classification and text-to-speech. | ARBML | ✅ Official | MENA |
-| [PyArabic](https://github.com/linuxscout/pyarabic) | A Python library for basic Arabic text work: letters, diacritics, normalisation. | linuxscout | Community | MENA |
-| [RTLCSS](https://github.com/MohammadYounes/rtlcss) | Turns left-to-right CSS into right-to-left CSS. | MohammadYounes | Community | GLOBAL |
-| [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl) | A Storybook add-on to switch components between left-to-right and right-to-left. | literalpie | Community | GLOBAL |
+| [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | حزمة أدوات بلغة Python لمعالجة اللغة العربية: التحليل الصرفي، وتحديد اللهجات، والتعرّف على الكيانات المسماة، وغيرها. | CAMeL Lab, NYU Abu Dhabi | ✅ رسمي | AE, MENA |
+| [charabia](https://github.com/meilisearch/charabia) | أداة تقسيم النصوص التي يعتمد عليها البحث في Meilisearch، وتشمل توحيد صيغ الكتابة العربية. | Meilisearch | ✅ رسمي | GLOBAL |
+| [klaam](https://github.com/ARBML/klaam) | التعرّف على الكلام العربي وتصنيفه، وتحويل النص إلى كلام. | ARBML | ✅ رسمي | MENA |
+| [PyArabic](https://github.com/linuxscout/pyarabic) | مكتبة بلغة Python للمعالجة الأساسية للنصوص العربية: الحروف، والتشكيل، وتوحيد صيغ الكتابة. | linuxscout | مجتمعي | MENA |
+| [RTLCSS](https://github.com/MohammadYounes/rtlcss) | يحوّل تنسيقات CSS من اليسار إلى اليمين إلى تنسيقات من اليمين إلى اليسار. | MohammadYounes | مجتمعي | GLOBAL |
+| [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl) | إضافة لـ Storybook لتبديل اتجاه المكوّنات بين اليسار إلى اليمين واليمين إلى اليسار. | literalpie | مجتمعي | GLOBAL |
 
-## MCP servers (6)
+## خوادم MCP (6)
 
-| Name | Summary | Publisher | Status | Region |
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health. | mahdi-salmanzade | Community | AE |
-| [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing. | NBrain | Community | SA, AE |
-| [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in. | Paymob | ✅ Official | EG |
-| [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | A community MCP server that gives AI agents access to curated Saudi official open data. | raheb77 | Community | SA |
-| [wasl](https://github.com/Moshe-ship/wasl) | A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects. | Moshe-ship | Community | MENA |
-| [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices. | DoubleH10 | Community | SA |
+| [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة. | mahdi-salmanzade | مجتمعي | AE |
+| [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات. | NBrain | مجتمعي | SA, AE |
+| [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | خادم MCP رسمي من Paymob لروابط الدفع، والمعاملات، والأرصدة، والفواتير، مع تسجيل الدخول عبر OAuth. | Paymob | ✅ رسمي | EG |
+| [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | خادم MCP مجتمعي يتيح لوكلاء الذكاء الاصطناعي الوصول إلى بيانات سعودية رسمية مفتوحة ومنتقاة. | raheb77 | مجتمعي | SA |
+| [wasl](https://github.com/Moshe-ship/wasl) | خادم MCP عربي مجتمعي لمواقيت الصلاة، والقرآن، والحديث، والترجمة، واللهجات. | Moshe-ship | مجتمعي | MENA |
+| [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | خادم MCP مجتمعي للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية، يتيح لوكلاء الذكاء الاصطناعي إنشاء فواتير متوافقة معها. | DoubleH10 | مجتمعي | SA |
 
-## Other lists (5)
+## قوائم أخرى (5)
 
-| Name | Summary | Publisher | Status | Region |
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
-| [Awesome Arabic Claude Skills](https://github.com/EngDawood/awesome-arabic-claude-skills) | Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers. | EngDawood | Community | MENA |
-| [Awesome Arabic NLP](https://github.com/h9-tec/Awesome_Arabic_NLP) | A rich list of Arabic NLP resources: organisations, leaderboards, LLMs, embeddings, OCR, speech and diacritics. | h9-tec | Community | MENA |
-| [Awesome Arabic Speakers](https://github.com/sahaba-ai/awesome-arabic-speakers) | A community list of Arabic speakers who share talks and content in tech. | sahaba-ai | Community | MENA |
-| [awesome-arabic](https://github.com/01walid/awesome-arabic) | A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP. | 01walid | Community | MENA |
-| [Awesome-Arabic-AI](https://github.com/OmarSalah26/Awesome-Arabic-AI) | A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers. | OmarSalah26 | Community | MENA |
+| [Awesome Arabic Claude Skills](https://github.com/EngDawood/awesome-arabic-claude-skills) | مهارات عربية لـ Claude Code ووكلاء الذكاء الاصطناعي تشمل دعم الكتابة من اليمين إلى اليسار، والترجمة النصية للفيديو، وكتابة المحتوى، مع قسم لخوادم MCP العربية. | EngDawood | مجتمعي | MENA |
+| [Awesome Arabic NLP](https://github.com/h9-tec/Awesome_Arabic_NLP) | قائمة موسّعة بموارد معالجة اللغة العربية: المؤسسات، ولوحات الصدارة، ونماذج اللغة الكبيرة، والتمثيلات المتجهية، والتعرّف الضوئي على الحروف، والكلام، والتشكيل. | h9-tec | مجتمعي | MENA |
+| [Awesome Arabic Speakers](https://github.com/sahaba-ai/awesome-arabic-speakers) | قائمة مجتمعية بمتحدثين بالعربية يقدّمون محاضرات ومحتوى في التقنية. | sahaba-ai | مجتمعي | MENA |
+| [awesome-arabic](https://github.com/01walid/awesome-arabic) | قائمة منتقاة من المشاريع وموارد التطوير والتصميم للحوسبة العربية: الخطوط، ودعم الكتابة من اليمين إلى اليسار، ومعالجة اللغة الطبيعية. | 01walid | مجتمعي | MENA |
+| [Awesome-Arabic-AI](https://github.com/OmarSalah26/Awesome-Arabic-AI) | قائمة بموارد الذكاء الاصطناعي للعربية: نماذج اللغة الكبيرة، وتحويل الكلام إلى نص والنص إلى كلام، واللهجات، ومجموعات البيانات، والباحثون. | OmarSalah26 | مجتمعي | MENA |
+
+</div>

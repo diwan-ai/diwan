@@ -60,7 +60,7 @@ function catalog(lang) {
   out.push(ar
     ? `> هذا الملف يُولَّد تلقائيًّا من مجلد \`entries/\`، فلا تعدّله يدويًّا. عدد المدخلات: ${entries.length}.`
     : `> Generated from \`entries/\`. Do not edit by hand. Entries: ${entries.length}.`, "");
-  out.push(ar ? "[English](CATALOG.md)" : "[العربية](CATALOG.ar.md)", "");
+  out.push(ar ? "[English](CATALOG.en.md)" : "[العربية](CATALOG.md)", "");
   for (const [type, en, arTitle] of TYPES) {
     const rows = entries.filter((e) => e.type === type);
     if (!rows.length) continue;
@@ -90,8 +90,8 @@ function llms() {
 
 const files = {
   "index.json": JSON.stringify({ count: entries.length, entries }, null, 2) + "\n",
-  "CATALOG.md": catalog("en"),
-  "CATALOG.ar.md": catalog("ar"),
+  "CATALOG.en.md": catalog("en"),
+  "CATALOG.md": catalog("ar"),
   "llms.txt": llms(),
 };
 

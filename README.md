@@ -1,37 +1,41 @@
 <p align="center"><img src="assets/banner.jpg" alt="Diwan: a majlis at dusk with an open book turning into a network of light (AI-generated image)" width="100%"></p>
 
-# Diwan
+<div dir="rtl">
 
-[العربية](README.ar.md)
+# ديوان
 
-The open record of Arabic and MENA AI: models, datasets, benchmarks, packages, agent skills, plugins and MCP servers.
+[English](README.en.md)
 
-## Why Diwan
+السجلّ المفتوح للذكاء الاصطناعي بالعربية وفي منطقة الشرق الأوسط وشمال أفريقيا: نماذج، ومجموعات بيانات، ومعايير تقييم، وحزم، ومهارات وكلاء، وإضافات، وخوادم MCP.
 
-Arabic AI resources are scattered across many small lists, and most of them stop at research. Developers who build products and AI agents for the region need one place that is current, bilingual and honest about who stands behind each resource.
+## لماذا ديوان؟
 
-## What makes it different
+تتوزّع موارد الذكاء الاصطناعي العربية على قوائم صغيرة كثيرة، ومعظمها لا يتجاوز نطاق البحث. ويحتاج المطوّرون الذين يبنون منتجات ووكلاء ذكاء اصطناعي للمنطقة إلى مكان واحد يجمع هذه الموارد، ويواكب جديدها، ويعرضها بالعربية والإنجليزية، ويوضّح الجهة التي تقف وراء كل مورد.
 
-- **One record for everything.** From models to MCP servers, in Arabic and English.
-- **Official or community.** An entry is marked official only when its owner published it, with a link that proves it.
-- **Readable by agents.** Every entry is a YAML file. The build makes `index.json` and `llms.txt` so AI agents can read the whole record.
-- **Kept alive by machines.** Every pull request is checked against a schema, and a weekly job checks every link.
+## ما الذي يميّز ديوان؟
 
-## Browse
+- **سجلّ واحد لكل الموارد.** من النماذج إلى خوادم MCP، بالعربية والإنجليزية.
+- **رسمي أو مجتمعي.** لا يُصنَّف أي مُدخَل بأنه رسمي إلا إذا نشره صاحبه، مع رابط يثبت ذلك.
+- **يمكن للوكلاء قراءته.** كل مُدخَل عبارة عن ملف YAML. وتُنتج عملية البناء ملفَي `index.json` و`llms.txt` ليتمكّن وكلاء الذكاء الاصطناعي من قراءة السجلّ كاملًا.
+- **فحوص آلية مستمرة.** يُفحص كل طلب دمج (Pull Request) للتأكّد من مطابقته لمخطط البيانات، وتُفحص جميع الروابط آليًا كل أسبوع.
 
-- [Catalog in English](CATALOG.md)
-- [Catalog in Arabic](CATALOG.ar.md)
-- [index.json](index.json) for tools and agents
-- [llms.txt](llms.txt) for AI agents
+## تصفّح
 
-## Add a resource
+- [الدليل بالعربية](CATALOG.md)
+- [الدليل بالإنجليزية](CATALOG.en.md)
+- [index.json](index.json) للأدوات والوكلاء
+- [llms.txt](llms.txt) لوكلاء الذكاء الاصطناعي
 
-1. Copy any file in `entries/<type>/` and fill it in. The file name must match the `id`.
-2. Write the summary in both English and Arabic.
-3. Run `npm install` and `npm run build`, then open a pull request.
+## أضف موردًا
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules.
+1. انسخ أي ملف من `entries/<type>/` واملأ بياناته. يجب أن يطابق اسم الملف قيمة `id`.
+2. اكتب الملخّص بالعربية والإنجليزية.
+3. شغّل `npm install` ثم `npm run build`، ثم افتح طلب دمج (Pull Request).
 
-## Licence
+اقرأ [إرشادات المساهمة](CONTRIBUTING.md) للاطّلاع على القواعد كاملة.
 
-The data in `entries/` is CC0 (public domain). The code is MIT.
+## الترخيص
+
+البيانات في `entries/` متاحة بموجب CC0 (ضمن الملك العام). والشيفرة البرمجية مرخّصة بموجب MIT.
+
+</div>

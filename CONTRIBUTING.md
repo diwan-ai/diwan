@@ -1,36 +1,40 @@
-# Contributing to Diwan
+<div dir="rtl">
 
-[العربية](CONTRIBUTING.ar.md)
+# المساهمة في ديوان
 
-Thank you for helping. Every entry you add or check makes the record better for thousands of developers.
+[English](CONTRIBUTING.en.md)
 
-## What belongs in Diwan
+شكرًا لمساهمتك. كل مُدخَل تضيفه أو تراجعه يجعل السجلّ أفضل لآلاف المطوّرين.
 
-A resource belongs here when it is useful to people who build AI for Arabic or for the MENA region. Examples: Arabic or regional models, datasets, benchmarks, Arabic NLP and right-to-left packages, agent skills and plugins, and MCP servers or agent-ready APIs from regional companies and governments.
+## ما الموارد المناسبة لديوان؟
 
-## The quality bar
+نرحّب بكل مورد يفيد من يطوّرون الذكاء الاصطناعي للعربية أو لمنطقة الشرق الأوسط وشمال أفريقيا. من الأمثلة: النماذج ومجموعات البيانات ومعايير التقييم الخاصة بالعربية أو بالمنطقة، وحزم معالجة اللغة العربية ودعم الكتابة من اليمين إلى اليسار، ومهارات الوكلاء وإضافاتهم، وخوادم MCP أو واجهات برمجة التطبيقات (API) الجاهزة للوكلاء التي توفّرها شركات المنطقة وحكوماتها.
 
-- The link works and the resource is public.
-- It has a real use for Arabic or for the region.
-- It is at least 30 days old, or it comes from its official owner.
-- The summary is one sentence, in both English and Arabic, with no marketing words.
-- Paid-only resources say so in the summary.
+## معايير الجودة
 
-## Official or community
+- الرابط يعمل والمورد متاح للجميع.
+- للمورد فائدة فعلية للعربية أو للمنطقة.
+- مضى على نشره 30 يومًا على الأقل، أو نشرته الجهة المالكة له رسميًا.
+- الملخّص جملة واحدة بالإنجليزية وأخرى بالعربية، دون عبارات تسويقية.
+- إذا كان المورد مدفوعًا فقط، يُذكر ذلك في الملخّص.
 
-Set `official: true` only when the owner published the resource on its own domain or in its own GitHub or Hugging Face organisation. Put the link that proves it in `official_evidence`. Everything else is community, and community entries are welcome.
+## رسمي أم مجتمعي؟
 
-## How to add an entry
+اضبط `official: true` فقط إذا نشرت الجهة المالكة المورد على نطاقها الخاص أو ضمن حساب مؤسستها على GitHub أو Hugging Face. ضع الرابط الذي يثبت ذلك في `official_evidence`. وما عدا ذلك يُصنّف مجتمعيًا، ونرحّب بالمُدخَلات المجتمعية.
 
-1. Pick the type folder in `entries/` (model, dataset, benchmark, package, skill, plugin, mcp-server, api or list).
-2. Copy an existing file, rename it to your `id`, and fill in every field.
-3. Run `npm install` then `npm run build`. Fix any error it prints.
-4. Open one pull request per entry.
+## كيف تضيف مُدخَلًا؟
 
-## Review others
+1. اختر مجلد النوع المناسب داخل `entries/` (`model` أو `dataset` أو `benchmark` أو `package` أو `skill` أو `plugin` أو `mcp-server` أو `api` أو `list`).
+2. انسخ ملفًا موجودًا، وغيّر اسمه ليطابق قيمة `id` الخاصة بمُدخَلك، واملأ جميع الحقول.
+3. شغّل `npm install` ثم `npm run build`. أصلح أي خطأ يظهر.
+4. افتح طلب دمج (Pull Request) مستقلًا لكل مُدخَل.
 
-Please review at least one other open pull request when you open yours. Shared review keeps Diwan fast and fair.
+## راجع مساهمات الآخرين
 
-## Credit
+عند فتح طلب دمج (Pull Request)، يُرجى مراجعة طلب مفتوح آخر على الأقل. مشاركة الجميع في المراجعة تحافظ على سرعة العمل في ديوان وعدالته.
 
-Every merged entry and every review counts toward co-authorship of the yearly State of Arabic Agentic AI report.
+## تقدير المساهمات
+
+كل مُدخَل يُدمج وكل مراجعة تُحتسب ضمن مساهمتك في تأليف التقرير السنوي عن واقع الذكاء الاصطناعي القائم على الوكلاء باللغة العربية.
+
+</div>
