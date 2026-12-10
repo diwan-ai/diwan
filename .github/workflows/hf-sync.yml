@@ -1,10 +1,11 @@
 # Copy the directory to huggingface.co/datasets/diwan-ai/diwan after each change on main.
+# It also keeps the diwan-ai collection and the org card (space diwan-ai/README) up to date.
 # Needs the repo secret HF_TOKEN (a Hugging Face write token for the diwan-ai org).
 name: hf-sync
 on:
   push:
     branches: [main]
-    paths: ["entries/**", "hf/README.md"]
+    paths: ["entries/**", "hf/README.md", "hf-org/**", "scripts/hf-collection.py"]
   workflow_dispatch:
 jobs:
   sync:
@@ -23,3 +24,22 @@ jobs:
           if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN is not set; skipping."; exit 0; fi
           pip install --quiet "huggingface_hub[cli]"
           hf upload diwan-ai/diwan hf . --repo-type dataset --commit-message "Sync from github.com/diwan-ai/diwan@${GITHUB_SHA::7}"
+      - name: Update the Hugging Face collection
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN is not set; skipping."; exit 0; fi
+          python3 scripts/hf-collection.py
+      - name: Update the org card (space diwan-ai/README)
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN is not set; skipping."; exit 0; fi
+          python3 - <<'PY'
+          from huggingface_hub import HfApi
+          api = HfApi()
+          api.create_repo("diwan-ai/README", repo_type="space", space_sdk="static", exist_ok=True)
+          api.upload_folder(repo_id="diwan-ai/README", repo_type="space", folder_path="hf-org", commit_message="Sync from github.com/diwan-ai/diwan")
+          PY
