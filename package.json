@@ -8,7 +8,8 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check",
     "test:updates": "node --test scripts/updates/lib.test.mjs",
-    "test": "node --test scripts/updates/lib.test.mjs",
+    "test": "node --test scripts/updates/lib.test.mjs scripts/updates/translate.test.mjs",
+    "translate": "node scripts/updates/translate-local.mjs",
     "updates": "node scripts/updates/collect.mjs"
   },
   "dependencies": {

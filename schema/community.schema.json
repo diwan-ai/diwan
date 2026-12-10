@@ -20,6 +20,7 @@
     "activity_note": { "type": "string" },
     "origin": { "enum": ["seed", "robot"] },
     "source": { "type": "string" },
-    "checked": { "type": "string", "format": "date" }
+    "checked": { "type": "string", "format": "date" },
+    "ar_machine": { "type": "boolean", "description": "true = the Arabic text was written by a machine (scripts/updates/translate-local.mjs), not checked by a person" }
   }
 }

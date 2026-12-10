@@ -17,6 +17,7 @@
     "summary": { "$ref": "event.schema.json#/$defs/text" },
     "origin": { "enum": ["seed", "robot"] },
     "source": { "type": "string", "description": "the id of the source in updates/sources.yaml" },
-    "checked": { "type": "string", "format": "date" }
+    "checked": { "type": "string", "format": "date" },
+    "ar_machine": { "type": "boolean", "description": "true = the Arabic text was written by a machine (scripts/updates/translate-local.mjs), not checked by a person" }
   }
 }

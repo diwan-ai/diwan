@@ -32,6 +32,13 @@ A source is added only when it is the owner's own repo, organisation, feed or ca
 - Robot items start with English text only. The website shows the English text on Arabic pages with a small "in English" tag.
 - Run it yourself: `node scripts/updates/collect.mjs --dry-run` prints what it would add. Tests: `npm run test:updates`.
 
+## Machine Arabic
+
+- Once a week (on Saturday), a job on the founder's computer writes Arabic for robot items that have English only.
+- It uses the local Codex CLI and the Diwan word list (`tools/ar-glossary.json`), then checks each text: Arabic letters present, not longer than 2 times the English, and product, company and model names kept.
+- Each translated item gets `ar_machine: true`. A person has not checked this Arabic yet. You can fix it in a pull request.
+- Run it yourself: `node scripts/updates/translate-local.mjs --dry-run` prints what it would translate.
+
 ## How to report a problem
 
 Every item on the website has a "Report a problem" link. It opens a GitHub issue in diwan-ai/diwan with the item id.
