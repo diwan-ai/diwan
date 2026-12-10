@@ -1,0 +1,14 @@
+id: mbzuai-aracuisine
+kind: company-update
+title:
+  ar: MBZUAI تنشر AraCuisine لتقييم الاستدلال في الطهي بالعربية
+  en: MBZUAI publishes AraCuisine, an Arabic culinary reasoning benchmark
+date: 2026-11-24
+company: mbzuai
+url: https://huggingface.co/datasets/MBZUAI/AraCuisine
+summary:
+  ar: AraCuisine مجموعة بيانات تراعي السياق الثقافي، لضبط النماذج اللغوية الكبيرة على التعليمات وتقييم استدلالها في مجال الطهي بالعربية.
+  en: AraCuisine is a culturally grounded instruction-tuning and benchmarking dataset for Arabic culinary reasoning by LLMs.
+origin: seed
+source: hf-mbzuai
+checked: 2026-12-10

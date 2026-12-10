@@ -1,0 +1,18 @@
+id: vardial-2027-amiya
+title:
+  ar: VarDial 2027 — مهمة AMIYA المشتركة للنمذجة بالعربية بلهجتك
+  en: VarDial 2027 - AMIYA shared task (Arabic Modeling In Your Accent)
+kind: workshop
+starts: 2027-03-09
+ends: 2027-03-14
+attendance: hybrid
+city: Athens
+country: GR
+url: https://aclsigvar.org/vardial2027/shared-task
+organizer: VarDial workshop (ACL SIGVAR), co-located with EACL 2027
+summary:
+  ar: مهمة مشتركة للنماذج اللغوية الكبيرة المدرّبة أو المكيّفة للهجات العربية؛ يُغلق التسجيل في 15 ديسمبر 2026، وتُتاح مجموعة الاختبار في 1 يناير 2027، وآخر موعد للأوراق 15 يناير 2027؛ الورشة حضورية وعن بُعد.
+  en: Shared task on LLMs trained or adapted for dialectal Arabic; registration closes 15 Dec 2026, test set 1 Jan 2027, papers due 15 Jan 2027; workshop is hybrid.
+origin: seed
+source_url: https://www.aclweb.org/portal/node/14663
+checked: 2026-12-10

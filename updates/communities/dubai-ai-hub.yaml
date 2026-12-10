@@ -1,0 +1,21 @@
+id: dubai-ai-hub
+name:
+  ar: Dubai AI Hub
+  en: Dubai AI Hub
+kind: luma
+cities:
+  - Dubai
+countries:
+  - AE
+languages:
+  - en
+url: https://luma.com/dubai-ai-hub
+summary:
+  ar: مختبرات تطوير تشمل هاكاثونات لوكلاء الذكاء الاصطناعي وClaude Code، ومختبرات معرفة تناقش أحدث الأوراق البحثية، لمطوّري الذكاء الاصطناعي في دبي.
+  en: Builder Labs (agent hackathons, Claude Code) and Knowledge Labs (frontier papers) for Dubai AI builders.
+status: active
+activity_date: 2026-08-08
+activity_url: https://luma.com/i0iu10c6
+activity_note: "https://luma.com/i0iu10c6 (Knowledge Lab #3 on 2026-12-12; Voice Agents Hackathon 2026-08-08)"
+origin: seed
+checked: 2026-12-10

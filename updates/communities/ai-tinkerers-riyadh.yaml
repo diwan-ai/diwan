@@ -1,0 +1,22 @@
+id: ai-tinkerers-riyadh
+name:
+  ar: AI Tinkerers Riyadh
+  en: AI Tinkerers Riyadh
+kind: luma
+cities:
+  - Riyadh
+countries:
+  - SA
+languages:
+  - en
+  - ar
+url: https://riyadh.aitinkerers.org
+summary:
+  ar: لقاءات وورش تطبيقية لمطوّري الذكاء الاصطناعي في الرياض، منها ورش Claude Code.
+  en: Hands-on AI builder meetups and workshops in Riyadh, e.g. Claude Code workshops.
+status: active
+activity_date: 2026-08-15
+activity_url: https://luma.com/g41sq21u
+activity_note: https://luma.com/g41sq21u (Claude Code workshop on 2026-08-15)
+origin: seed
+checked: 2026-12-10

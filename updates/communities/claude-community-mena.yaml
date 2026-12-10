@@ -1,0 +1,26 @@
+id: claude-community-mena
+name:
+  ar: Claude Community Events (فروع منطقة الشرق الأوسط وشمال أفريقيا)
+  en: Claude Community Events (MENA chapters)
+kind: luma
+cities:
+  - Dubai
+  - Cairo
+  - Casablanca
+countries:
+  - AE
+  - EG
+  - MA
+languages:
+  - en
+  - ar
+url: https://luma.com/claudecommunity
+summary:
+  ar: لقاءات محلية وأيام تطوير يديرها متطوّعون حول Claude وClaude Code ووكلاء الذكاء الاصطناعي؛ تقويم عالمي يشمل فعاليات في الإمارات ومصر والمغرب.
+  en: Local volunteer-run meetups and build days about Claude, Claude Code and agents; global calendar with UAE, Egypt and Morocco events.
+status: active
+activity_date: 2026-11-27
+activity_url: https://luma.com/claude-ejvw
+activity_note: https://luma.com/claude-ejvw (Dubai, 2026-11-27); https://luma.com/claude-cairo-1 (Cairo, 2026-12-25)
+origin: seed
+checked: 2026-12-10

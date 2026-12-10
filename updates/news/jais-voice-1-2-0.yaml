@@ -1,0 +1,15 @@
+id: jais-voice-1-2-0
+kind: release
+title:
+  ar: "Jais Voice 1.2.0: إملاء صوتي ووكيل محلي لنظام macOS"
+  en: "Jais Voice 1.2.0: local voice dictation and agent for macOS"
+date: 2026-10-16
+company: mbzuai
+entry: jais
+url: https://github.com/ifm-ai/JaisVoice/releases/tag/v1.2.0
+summary:
+  ar: أطلق معهد IFM في MBZUAI الإصدار Jais Voice 1.2.0 للإملاء الصوتي ووكيل ذكاء اصطناعي مساعد يعملان محليًا على macOS، مع حزمة تطبيق أصغر وتعليمات نظام أقصر للمساعد.
+  en: MBZUAI IFM released Jais Voice 1.2.0, a local macOS voice dictation and assistant agent, with a smaller app bundle and a shorter assistant system prompt.
+origin: seed
+source: gh-ifm-ai-jaisvoice
+checked: 2026-12-10

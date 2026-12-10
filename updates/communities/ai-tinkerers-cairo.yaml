@@ -1,0 +1,22 @@
+id: ai-tinkerers-cairo
+name:
+  ar: AI Tinkerers Cairo
+  en: AI Tinkerers Cairo
+kind: other
+cities:
+  - Cairo
+countries:
+  - EG
+languages:
+  - en
+  - ar
+url: https://cairo.aitinkerers.org
+summary:
+  ar: لقاءات لعرض منتجات يبنيها مطوّرون في القاهرة باستخدام النماذج الأساسية والذكاء الاصطناعي التوليدي.
+  en: Demo meetups for people building foundation-model and generative-AI products in Cairo.
+status: active
+activity_date: 2026-07-01
+activity_url: https://cairo.aitinkerers.org/p/ai-tinkerers-cairo-inaugural-meetup
+activity_note: https://cairo.aitinkerers.org/p/ai-tinkerers-cairo-inaugural-meetup (inaugural meetup on 2026-07-01)
+origin: seed
+checked: 2026-12-10

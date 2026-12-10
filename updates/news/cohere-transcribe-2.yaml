@@ -1,0 +1,14 @@
+id: cohere-transcribe-2
+kind: release
+title:
+  ar: "Cohere Transcribe 2: نموذج تعرّف على الكلام بأوزان متاحة يدعم العربية"
+  en: Cohere Transcribe 2 open-weight speech model, with Arabic
+date: 2026-12-04
+company: cohere
+url: https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+summary:
+  ar: أطلقت Cohere Labs نموذج Cohere Transcribe 2 للتعرّف على الكلام بأوزان متاحة و2 مليار معلمة، يدعم 14 لغة منها العربية مع توقيت كل كلمة وتحديد اللغة، إلى جانب نسخة مصغّرة.
+  en: Cohere Labs released Cohere Transcribe 2, a 2B open-weight speech recognition model for 14 languages including Arabic, with word timestamps and language detection (plus a nano size).
+origin: seed
+source: hf-coherelabs
+checked: 2026-12-10

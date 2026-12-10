@@ -1,0 +1,21 @@
+id: global-ai-dubai
+name:
+  ar: Global AI Dubai
+  en: Global AI Dubai
+kind: meetup
+cities:
+  - Dubai
+countries:
+  - AE
+languages:
+  - en
+url: https://www.meetup.com/global-ai-dubai/
+summary:
+  ar: فرع Global AI Community ضمن منظومة Microsoft؛ ينظّم لقاءات لوكلاء الذكاء الاصطناعي وأيامًا على غرار AgentCon، إلى جانب فعاليات أوسع للذكاء الاصطناعي.
+  en: Global AI Community chapter (Microsoft ecosystem); runs AI agents meetups and AgentCon-style days among broader AI events.
+status: active
+activity_date: 2026-11-24
+activity_url: https://www.meetup.com/global-ai-dubai/events/317324723/
+activity_note: https://www.meetup.com/global-ai-dubai/events/317324723/ (2026-11-24); agent-focused event https://www.meetup.com/global-ai-dubai/events/312765490/ (2026-01-25)
+origin: seed
+checked: 2026-12-10

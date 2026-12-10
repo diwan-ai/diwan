@@ -1,0 +1,18 @@
+id: claude-code-build-day-casablanca-2026
+title:
+  ar: الدار البيضاء | يوم التطوير باستخدام Claude Code
+  en: Casablanca | Claude Code Build Day
+kind: hackathon
+starts: 2026-10-22
+attendance: offline
+city: Casablanca
+country: MA
+url: https://luma.com/claude-xxo8
+organizer: Claude Community Events (Morocco)
+community: claude-community-mena
+summary:
+  ar: "أول فعالية لمجتمع Claude في المغرب: يوم تطبيقي للمطوّرين الذين يستخدمون Claude Code أو واجهة برمجة التطبيقات (API) أو يبنون وكلاء الذكاء الاصطناعي."
+  en: "First Claude community event in Morocco: a hands-on build day for developers using Claude Code, the API, or building agents."
+origin: seed
+source_url: https://api.lu.ma/url?url=claude-xxo8
+checked: 2026-12-10

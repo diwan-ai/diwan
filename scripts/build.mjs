@@ -1,4 +1,4 @@
-// Builds every generated file from entries/**/*.yaml and companies/*.yaml.
+// Builds every generated file from entries/**/*.yaml, companies/*.yaml and updates/ (events, communities, news).
 // node scripts/build.mjs          -> validate and write the files
 // node scripts/build.mjs --check  -> validate and fail if a generated file is out of date
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
@@ -31,6 +31,14 @@ const ajv = new Ajv({ allErrors: true });
 addFormats(ajv);
 const validate = ajv.compile(JSON.parse(readFileSync(join(root, "schema/entry.schema.json"), "utf8")));
 const validateCompany = ajv.compile(JSON.parse(readFileSync(join(root, "schema/company.schema.json"), "utf8")));
+const readSchema = (name) => JSON.parse(readFileSync(join(root, `schema/${name}.schema.json`), "utf8"));
+const eventSchema = readSchema("event");
+ajv.addSchema(eventSchema);
+const validateUpdate = {
+  events: ajv.getSchema(eventSchema.$id),
+  communities: ajv.compile(readSchema("community")),
+  news: ajv.compile(readSchema("news")),
+};
 
 // The fixed lists. Every audience, industry, task and tool id must be in taxonomy.json.
 const taxonomy = JSON.parse(readFileSync(join(root, "taxonomy.json"), "utf8"));
@@ -70,6 +78,44 @@ const entries = walk(join(root, "entries")).map((file) => {
   seen.add(e.id);
   return e;
 });
+// Updates: events, communities and news (releases and company updates). See updates/README.en.md.
+const updatesDir = join(root, "updates");
+const sourceIds = new Set();
+if (existsSync(join(updatesDir, "sources.yaml"))) {
+  const src = YAML.parse(readFileSync(join(updatesDir, "sources.yaml"), "utf8"));
+  for (const s of src.sources || []) {
+    if (sourceIds.has(s.id)) errors.push(`updates/sources.yaml: duplicate source id ${s.id}`);
+    sourceIds.add(s.id);
+  }
+}
+const updates = {};
+const updateIds = new Set();
+for (const kind of ["communities", "events", "news"]) {
+  const dir = join(updatesDir, kind);
+  updates[kind] = (existsSync(dir) ? walk(dir) : []).map((file) => {
+    const rel = file.slice(root.length);
+    const u = YAML.parse(readFileSync(file, "utf8"));
+    if (!validateUpdate[kind](u)) errors.push(`${rel}: ${ajv.errorsText(validateUpdate[kind].errors)}`);
+    if (u.id !== basename(file, ".yaml")) errors.push(`${rel}: id must match the file name`);
+    if (updateIds.has(`${kind}/${u.id}`)) errors.push(`${rel}: duplicate id ${u.id}`);
+    updateIds.add(`${kind}/${u.id}`);
+    const text = u.title || u.name;
+    if (u.origin === "seed" && (!text?.ar || !u.summary?.ar)) errors.push(`${rel}: seed items need the Arabic text (title/name.ar and summary.ar)`);
+    if (u.origin === "robot" && !u.source) errors.push(`${rel}: robot items need a source`);
+    if (u.source && !sourceIds.has(u.source)) errors.push(`${rel}: source "${u.source}" is not in updates/sources.yaml`);
+    if (u.company && !companyIds.has(u.company)) errors.push(`${rel}: company "${u.company}" has no file companies/${u.company}.yaml`);
+    if (u.entry && !seen.has(u.entry)) errors.push(`${rel}: entry "${u.entry}" is not in entries/`);
+    if (u.ends && u.starts && u.ends < u.starts) errors.push(`${rel}: ends is before starts`);
+    return u;
+  });
+}
+for (const ev of updates.events) {
+  if (ev.community && !updateIds.has(`communities/${ev.community}`)) errors.push(`updates/events/${ev.id}.yaml: community "${ev.community}" has no file updates/communities/${ev.community}.yaml`);
+}
+updates.events.sort((a, b) => a.starts.localeCompare(b.starts) || a.id.localeCompare(b.id));
+updates.communities.sort((a, b) => a.name.en.localeCompare(b.name.en));
+updates.news.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -121,6 +167,16 @@ function llms() {
     }
     out.push("");
   }
+  // Updates: the newest news, the events and the communities. Only titles in English (the site has both languages).
+  if (updates.news.length || updates.events.length || updates.communities.length) {
+    out.push("## Updates: releases and company news", "");
+    for (const n of updates.news.slice(0, 30)) out.push(`- ${n.date}: [${n.title.en}](${n.url})`);
+    out.push("", "## Events", "");
+    for (const ev of updates.events) out.push(`- ${ev.starts}${ev.ends ? ` to ${ev.ends}` : ""}: [${ev.title.en}](${ev.url}) (${[ev.city, ev.country, ev.attendance].filter(Boolean).join(", ")})`);
+    out.push("", "## Communities", "");
+    for (const c of updates.communities) out.push(`- [${c.name.en}](${c.url}): ${c.summary.en}`);
+    out.push("");
+  }
   return out.join("\n");
 }
 
@@ -130,6 +186,7 @@ const files = {
     entries,
     companies,
     taxonomy: Object.fromEntries(LISTS.map((k) => [k, taxonomy[k]])),
+    updates: { events: updates.events, communities: updates.communities, news: updates.news },
   }, null, 2) + "\n",
   "CATALOG.en.md": catalog("en"),
   "CATALOG.md": catalog("ar"),
@@ -144,4 +201,4 @@ for (const [name, body] of Object.entries(files)) {
   if (!check && !same) writeFileSync(path, body);
 }
 if (stale) process.exit(1);
-console.log(`${entries.length} entries and ${companies.length} companies OK${check ? "" : ", files written"}`);
+console.log(`${entries.length} entries, ${companies.length} companies, ${updates.events.length} events, ${updates.communities.length} communities and ${updates.news.length} news items OK${check ? "" : ", files written"}`);

@@ -1,0 +1,34 @@
+{
+  "_about": "Filters for the updates robot (scripts/updates/collect.mjs). Words match case-insensitive and on word edges. Arabic text is normalised first (no tashkeel or tatweel; alef forms become ا; ة becomes ه).",
+  "max_age_days": 90,
+  "per_source_days": 7,
+  "max_new_per_run": 15,
+  "inactive_after_days": 183,
+  "drop": {
+    "prerelease": ["-rc", "-alpha", "-beta", "-dev", "-pre", "nightly", "canary", "internal"],
+    "_prerelease_note": "Python style versions such as 0.4.0a1, 1.0b2 or 2.0rc1 are also pre-releases.",
+    "chore": ["chore", "deps", "bump", "ci", "typo", "docs only", "readme"],
+    "format_copy_suffix": ["-GGUF", "-FP8", "-NVFP4", "-AWQ", "-GPTQ", "-bnb-4bit", "-vllm", "-mlx", "-4bit", "-8bit"],
+    "off_topic": ["crypto", "token sale", "nft", "airdrop", "casino", "betting", "forex signals"],
+    "marketing_title_start": ["how to", "why", "top", "guide", "mastering", "the ultimate", "webinar", "join us"],
+    "launch_words": ["launch", "launches", "introducing", "now available", "released", "releases", "يطلق", "تطلق", "اطلاق", "متاح الان"],
+    "people_news": ["hiring", "we are hiring", "funding round", "raises", "award", "wins"]
+  },
+  "region": {
+    "en": ["arabic", "arab", "mena", "gcc", "gulf", "saudi", "ksa", "uae", "emirati", "dubai", "abu dhabi", "qatar", "doha", "kuwait", "bahrain", "oman", "egypt", "cairo", "jordan", "morocco", "darija", "levantine", "quran", "hadith", "islamic", "zatca", "fatoora", "sdaia", "pdpl", "riyadh", "jeddah"],
+    "ar": ["عربي", "العربيه", "العربي", "السعوديه", "الامارات", "الخليج", "قطر", "الكويت", "مصر", "المغرب", "قران", "حديث", "فاتوره", "الزكاه", "الرياض", "دبي"],
+    "lang_tags": ["ar", "arz", "ary", "apc", "acm", "afb"]
+  },
+  "agentic": {
+    "en": ["agent", "agents", "agentic", "mcp", "model context protocol", "llm", "llms", "large language model", "language model", "slm", "foundation model", "open-weight", "open weights", "instruct", "chat model", "reasoning model", "rag", "retrieval", "embedding", "embeddings", "tool calling", "function calling", "tool use", "skill", "skills", "skill.md", "claude", "claude code", "codex", "cursor", "copilot", "gpt", "gemini", "llama", "qwen", "mistral", "jais", "fanar", "allam", "falcon", "silma", "k2", "prompt", "benchmark", "leaderboard", "speech recognition", "asr", "tts", "speechllm", "vllm", "a2a", "webmcp", "llms.txt"],
+    "ar": ["وكيل", "وكلاء", "ذكاء اصطناعي توليدي", "نموذج لغوي", "نماذج لغويه", "النماذج اللغويه الكبيره", "مساعد ذكي", "بروتوكول سياق النموذج", "استرجاع معزز", "تضمين", "مهاره", "معيار تقييم", "تفريغ صوتي", "تحويل الكلام"]
+  },
+  "strong": {
+    "_about": "Big mixed sources need one of these words too.",
+    "sources": ["rss-hbku", "rss-ksaa-ar"],
+    "words": ["llm", "نموذج لغوي", "fanar", "agent", "وكيل", "benchmark", "بلسم", "balsam"]
+  },
+  "region_required_sources": ["rss-meilisearch-blog"],
+  "hf_skip_words": ["test", "tmp", "debug", "sample", "samples", "discarded", "requests", "results", "private", "backup", "demo"],
+  "hf_pipeline_tags": ["text-generation", "image-text-to-text", "automatic-speech-recognition", "text-to-speech", "feature-extraction", "sentence-similarity"]
+}

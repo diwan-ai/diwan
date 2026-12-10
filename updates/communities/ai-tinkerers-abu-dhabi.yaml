@@ -1,0 +1,21 @@
+id: ai-tinkerers-abu-dhabi
+name:
+  ar: AI Tinkerers Abu Dhabi
+  en: AI Tinkerers Abu Dhabi
+kind: other
+cities:
+  - Abu Dhabi
+countries:
+  - AE
+languages:
+  - en
+url: https://abu-dhabi.aitinkerers.org
+summary:
+  ar: لقاءات تقنية وهاكاثونات لمطوّري الذكاء الاصطناعي التوليدي ووكلاء الذكاء الاصطناعي في أبوظبي.
+  en: Technical meetups and hackathons for generative-AI and agent builders in Abu Dhabi.
+status: active
+activity_date: 2026-09-12
+activity_url: https://abu-dhabi.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon
+activity_note: https://abu-dhabi.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon (agent hackathon on 2026-09-12)
+origin: seed
+checked: 2026-12-10

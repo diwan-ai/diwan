@@ -1,0 +1,14 @@
+id: omran-saudi-real-estate-mcp-registry
+kind: release
+title:
+  ar: خادم MCP للعقارات السعودية من Omran Intelligence في السجل الرسمي
+  en: Omran Intelligence Saudi real-estate MCP server in the official registry
+date: 2026-12-09
+entry: omran-saudi-property-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/com.omranintelligence%2Fsaudi-real-estate/versions
+summary:
+  ar: نشرت Omran Intelligence الإصدار com.omranintelligence/saudi-real-estate 1.0.0، ويتيح أسعار الصفقات العقارية المسجلة في الصكوك والإيجارات والمشاريع والمعروض حسب الحي في السعودية، مع مصدر كل معلومة.
+  en: "Omran Intelligence published com.omranintelligence/saudi-real-estate 1.0.0: Saudi deed prices, rents, projects and supply by district, each with its source."
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

@@ -1,0 +1,15 @@
+id: nbrain-zatca-mcp-1-1-0
+kind: release
+title:
+  ar: خادم MCP من NBrain ZATCA بإصدار v1.1.0
+  en: NBrain ZATCA MCP server v1.1.0
+date: 2026-12-05
+company: nbrain
+entry: nbrain-zatca-mcp
+url: https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0
+summary:
+  ar: يضيف الإصدار v1.1.0 أداة للرقم الضريبي TRN وفق PINT-AE في الإمارات، وتوصيفات لأدوات MCP في Claude، وصورة Docker على GHCR، ونشرًا سحابيًا بنقرة واحدة، بعد ساعات قليلة من v1.0.0.
+  en: v1.1.0 adds a UAE PINT-AE TRN tool, Claude MCP tool annotations, a GHCR Docker image and one-click cloud deploy, a few hours after v1.0.0.
+origin: seed
+source: gh-nbrain-studio-nbrain-zatca-mcp
+checked: 2026-12-10

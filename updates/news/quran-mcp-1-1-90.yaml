@@ -1,0 +1,15 @@
+id: quran-mcp-1-1-90
+kind: release
+title:
+  ar: خادم MCP من Quran.com بإصدار 1.1.90
+  en: Quran.com MCP server 1.1.90
+date: 2026-12-09
+company: quran-foundation
+entry: quran-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions
+summary:
+  ar: نشرت Quran Foundation الإصدار 1.1.90 من خادم MCP الرسمي لنص القرآن وترجمته وتفسيره وإعرابه، باسم ai.quran/mcp في سجل MCP.
+  en: Quran Foundation published version 1.1.90 of its official MCP server (Quran text, translation, tafsir, grammar) as ai.quran/mcp in the MCP Registry.
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

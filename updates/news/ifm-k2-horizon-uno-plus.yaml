@@ -1,0 +1,14 @@
+id: ifm-k2-horizon-uno-plus
+kind: release
+title:
+  ar: معهد IFM في MBZUAI يطلق محوّلات Uno-Plus لتسريع K2-Horizon
+  en: MBZUAI IFM releases Uno-Plus speed-up adapters for K2-Horizon
+date: 2026-12-05
+company: mbzuai
+url: https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus
+summary:
+  ar: نشر معهد النماذج الأساسية في MBZUAI محوّلات Uno-Plus لفك الترميز التخميني لنماذج K2-Horizon، من 0.9B إلى 375B-A23B، وهي عائلته المفتوحة من النماذج اللغوية الكبيرة لوكلاء الذكاء الاصطناعي.
+  en: MBZUAI's Institute of Foundation Models published Uno-Plus speculative-decoding adapters for the K2-Horizon models (0.9B to 375B-A23B), its open agentic LLM family.
+origin: seed
+source: hf-ifm
+checked: 2026-12-10

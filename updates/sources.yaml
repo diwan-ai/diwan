@@ -1,0 +1,499 @@
+# Diwan updates robot: the allow-list of trusted sources.
+# The robot (scripts/updates/collect.mjs) may ONLY publish items that come from a source in this file.
+# Every source was fetched live on 2026-12-10. last_item = the newest item seen that day.
+#
+# Kinds:
+#   github_releases  GitHub releases of a repo (mode: tags = read tags when the repo has no releases).
+#   huggingface_org  new models and datasets of a Hugging Face org (sorted by createdAt).
+#   mcp_registry     the official MCP Registry; only the exact names in mcp_registry_watch.
+#   rss              an RSS or Atom feed; the filters in filters.json apply.
+#   ics              an iCal calendar of events (Luma).
+# Fields: entry / company / community = the Diwan id the source belongs to.
+#   prereleases: true = also publish versions such as -beta (only for repos that publish nothing else).
+#   launch_only: true = an RSS feed that is mostly marketing: publish only launch posts.
+#   countries / geo_required (ics): the event must be in one of these countries.
+# Rules: add a source only when it is the owner's own repo, org, feed or calendar. To remove one, delete its block.
+# Not robot sources on purpose (agentic only): rtlcss, python-bidi, arabic-reshaper, tailwindcss-rtl.
+# They stay in the directory as building blocks.
+
+sources:
+  - id: gh-mohsinmshabbir-datasaudi-mcp
+    kind: github_releases
+    repo: mohsinmshabbir/datasaudi-mcp
+    url: https://github.com/mohsinmshabbir/datasaudi-mcp/releases.atom
+    mode: releases
+    entry: datasaudi-mcp
+    checked: 2026-12-10
+    last_item: 2026-07-09
+    last_item_title: v0.1.1 — silent-mislead bug fixes
+  - id: gh-ibnsaleem29-dorar-hadith-mcp
+    kind: github_releases
+    repo: ibnsaleem29/dorar-hadith-mcp
+    url: https://github.com/ibnsaleem29/dorar-hadith-mcp/releases.atom
+    mode: releases
+    entry: dorar-hadith-mcp
+    checked: 2026-12-10
+    last_item: 2026-08-21
+    last_item_title: Hadith Checker — Research & Analyse Hadith in Claude
+  - id: gh-mahdi-salmanzade-mcp-dubai
+    kind: github_releases
+    repo: mahdi-salmanzade/MCP-Dubai
+    url: https://github.com/mahdi-salmanzade/MCP-Dubai/releases.atom
+    mode: releases
+    entry: mcp-dubai
+    checked: 2026-12-10
+    last_item: 2026-10-20
+    last_item_title: "v0.4.0: 29 new tools, corrected UAE rules, security fixes"
+  - id: gh-nbrain-studio-nbrain-zatca-mcp
+    kind: github_releases
+    repo: NBrain-Studio/nbrain-zatca-mcp
+    url: https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases.atom
+    mode: releases
+    entry: nbrain-zatca-mcp
+    company: nbrain
+    checked: 2026-12-10
+    last_item: 2026-12-05
+    last_item_title: v1.1.0 - UAE PINT-AE TRN Tool, Claude MCP Annotations, GHCR Docker & 1-Click
+  - id: gh-quran-quran-mcp
+    kind: github_releases
+    repo: quran/quran-mcp
+    url: https://github.com/quran/quran-mcp/releases.atom
+    mode: releases
+    entry: quran-mcp
+    company: quran-foundation
+    checked: 2026-12-10
+    last_item: 2026-04-02
+    last_item_title: v0.1.1
+  - id: gh-raheb77-saudi-open-data-mcp
+    kind: github_releases
+    repo: raheb77/saudi-open-data-mcp
+    url: https://github.com/raheb77/saudi-open-data-mcp/releases.atom
+    mode: tags
+    entry: saudi-open-data-mcp
+    checked: 2026-12-10
+    last_item: 2026-04-27
+    last_item_title: v0.4.0a1
+    prereleases: true
+  - id: gh-mirzaabubakr-uae-einvoice-mcp
+    kind: github_releases
+    repo: mirzaabubakr/uae-einvoice-mcp
+    url: https://github.com/mirzaabubakr/uae-einvoice-mcp/releases.atom
+    mode: tags
+    entry: uae-einvoice-mcp
+    checked: 2026-12-10
+    last_item: 2026-10-24
+    last_item_title: v0.2.2
+  - id: gh-alfanous-team-alfanous
+    kind: github_releases
+    repo: Alfanous-team/alfanous
+    url: https://github.com/Alfanous-team/alfanous/releases.atom
+    mode: releases
+    entry: alfanous
+    checked: 2026-12-10
+    last_item: 2026-06-14
+    last_item_title: v1.9.4
+  - id: gh-khaled-alshamaa-ar-php
+    kind: github_releases
+    repo: khaled-alshamaa/ar-php
+    url: https://github.com/khaled-alshamaa/ar-php/releases.atom
+    mode: releases
+    entry: ar-php
+    checked: 2026-12-10
+    last_item: 2025-03-07
+    last_item_title: Ar-PHP Version 7.0.0
+  - id: gh-camel-lab-camel-tools
+    kind: github_releases
+    repo: CAMeL-Lab/camel_tools
+    url: https://github.com/CAMeL-Lab/camel_tools/releases.atom
+    mode: releases
+    entry: camel-tools
+    company: camel-lab
+    checked: 2026-12-10
+    last_item: 2026-06-08
+    last_item_title: camel-tools v1.6.0
+  - id: gh-abjadai-catt
+    kind: github_releases
+    repo: abjadai/catt
+    url: https://github.com/abjadai/catt/releases.atom
+    mode: releases
+    entry: catt
+    company: abjad
+    checked: 2026-12-10
+    last_item: 2025-07-18
+    last_item_title: CATT Models
+  - id: gh-meilisearch-charabia
+    kind: github_releases
+    repo: meilisearch/charabia
+    url: https://github.com/meilisearch/charabia/releases.atom
+    mode: releases
+    entry: charabia
+    company: meilisearch
+    checked: 2026-12-10
+    last_item: 2026-08-13
+    last_item_title: Charabia v0.10.0
+  - id: gh-magedsaeed-farasapy
+    kind: github_releases
+    repo: MagedSaeed/farasapy
+    url: https://github.com/MagedSaeed/farasapy/releases.atom
+    mode: releases
+    entry: farasapy
+    checked: 2026-12-10
+    last_item: 2020-08-03
+    last_item_title: toolkit-bins-released
+  - id: gh-troboto-maha
+    kind: github_releases
+    repo: TRoboto/Maha
+    url: https://github.com/TRoboto/Maha/releases.atom
+    mode: releases
+    entry: maha
+    checked: 2026-12-10
+    last_item: 2022-04-04
+    last_item_title: v0.3.0
+  - id: gh-linuxscout-mishkal
+    kind: github_releases
+    repo: linuxscout/mishkal
+    url: https://github.com/linuxscout/mishkal/releases.atom
+    mode: tags
+    entry: mishkal
+    checked: 2026-12-10
+    last_item: 2015-11-06
+    last_item_title: "1.10"
+  - id: gh-linuxscout-pyarabic
+    kind: github_releases
+    repo: linuxscout/pyarabic
+    url: https://github.com/linuxscout/pyarabic/releases.atom
+    mode: releases
+    entry: pyarabic
+    checked: 2026-12-10
+    last_item: 2023-04-16
+    last_item_title: version 0.6.16
+  - id: gh-linuxscout-qalsadi
+    kind: github_releases
+    repo: linuxscout/qalsadi
+    url: https://github.com/linuxscout/qalsadi/releases.atom
+    mode: tags
+    entry: qalsadi
+    checked: 2026-12-10
+    last_item: 2025-07-25
+    last_item_title: v0.5.1
+  - id: gh-literalpie-storybook-addon-rtl
+    kind: github_releases
+    repo: literalpie/storybook-addon-rtl
+    url: https://github.com/literalpie/storybook-addon-rtl/releases.atom
+    mode: releases
+    entry: storybook-addon-rtl
+    checked: 2026-12-10
+    last_item: 2026-05-16
+    last_item_title: v3.0.2
+  - id: gh-salmankhan957-zatca-toolkit
+    kind: github_releases
+    repo: SalmanKhan957/zatca-toolkit
+    url: https://github.com/SalmanKhan957/zatca-toolkit/releases.atom
+    mode: releases
+    entry: zatca-toolkit
+    checked: 2026-12-10
+    last_item: 2026-11-11
+    last_item_title: "v0.1.0: first release"
+  - id: gh-al-mudather-arabic-copywriting
+    kind: github_releases
+    repo: Al-mudather/arabic-copywriting
+    url: https://github.com/Al-mudather/arabic-copywriting/releases.atom
+    mode: tags
+    entry: arabic-copywriting-clarity
+    checked: 2026-12-10
+    last_item: 2026-11-09
+    last_item_title: v1.0.0
+  - id: gh-muhmoosa-claude-arabic-docs
+    kind: github_releases
+    repo: muhmoosa/claude-arabic-docs
+    url: https://github.com/muhmoosa/claude-arabic-docs/releases.atom
+    mode: releases
+    entry: claude-arabic-docs
+    checked: 2026-12-10
+    last_item: 2026-11-25
+    last_item_title: "v2.0.0: Word, Google Docs and PDF"
+  - id: gh-zidsa-ai-studio-downloads
+    kind: github_releases
+    repo: zidsa/ai-studio-downloads
+    url: https://github.com/zidsa/ai-studio-downloads/releases.atom
+    mode: releases
+    company: zid
+    checked: 2026-12-10
+    last_item: 2026-11-22
+    last_item_title: Zid AI Studio 0.1.22
+  - id: gh-qcri-codebadger
+    kind: github_releases
+    repo: qcri/codebadger
+    url: https://github.com/qcri/codebadger/releases.atom
+    mode: releases
+    company: qcri
+    checked: 2026-12-10
+    last_item: 2026-11-26
+    last_item_title: v0.9.1-beta
+    prereleases: true
+  - id: gh-nbrain-studio-nbrain-arabic-deterministic-rag
+    kind: github_releases
+    repo: NBrain-Studio/nbrain-arabic-deterministic-rag
+    url: https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases.atom
+    mode: releases
+    company: nbrain
+    checked: 2026-12-10
+    last_item: 2026-12-06
+    last_item_title: v1.1.0
+  - id: gh-ifm-ai-jaisvoice
+    kind: github_releases
+    repo: ifm-ai/JaisVoice
+    url: https://github.com/ifm-ai/JaisVoice/releases.atom
+    mode: releases
+    company: mbzuai
+    checked: 2026-12-10
+    last_item: 2026-10-16
+    last_item_title: Jais Voice 1.2.0
+  - id: hf-qcri
+    kind: huggingface_org
+    org: QCRI
+    url: https://huggingface.co/api/models?author=QCRI&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=QCRI&sort=createdAt&direction=-1&limit=20
+    company: qcri
+    checked: 2026-12-10
+    last_item: 2026-08-13
+    note: model QCRI/ProBel-MTL; dataset QCRI/verivul-dataset 2026-11-06
+  - id: hf-humain-ai
+    kind: huggingface_org
+    org: humain-ai
+    url: https://huggingface.co/api/models?author=humain-ai&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=humain-ai&sort=createdAt&direction=-1&limit=20
+    company: humain
+    checked: 2026-12-10
+    last_item: 2025-02-13
+    note: "only model: humain-ai/ALLaM-7B-Instruct-preview (quiet org)"
+  - id: hf-mbzuai
+    kind: huggingface_org
+    org: MBZUAI
+    url: https://huggingface.co/api/models?author=MBZUAI&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=MBZUAI&sort=createdAt&direction=-1&limit=20
+    company: mbzuai
+    checked: 2026-12-10
+    last_item: 2026-11-09
+    note: model MBZUAI/MedChain-R1; dataset MBZUAI/AraCuisine 2026-11-24
+  - id: hf-ifm
+    kind: huggingface_org
+    org: IFM
+    url: https://huggingface.co/api/models?author=IFM&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=IFM&sort=createdAt&direction=-1&limit=20
+    company: mbzuai
+    checked: 2026-12-10
+    last_item: 2026-12-05
+    note: IFM/K2-Horizon-*-Uno-Plus adapters (IFM = MBZUAI Institute of Foundation Models; Jais entry points here)
+  - id: hf-mbzuai-paris
+    kind: huggingface_org
+    org: MBZUAI-Paris
+    url: https://huggingface.co/api/models?author=MBZUAI-Paris&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=MBZUAI-Paris&sort=createdAt&direction=-1&limit=20
+    company: mbzuai
+    checked: 2026-12-10
+    last_item: 2025-11-24
+    note: MBZUAI-Paris/Frugal-Thinking-30B-A3B (quiet)
+  - id: hf-tiiuae
+    kind: huggingface_org
+    org: tiiuae
+    url: https://huggingface.co/api/models?author=tiiuae&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=tiiuae&sort=createdAt&direction=-1&limit=20
+    company: tii
+    checked: 2026-12-10
+    last_item: 2026-04-30
+    note: tiiuae/Falcon3-10B-Base-1.58bit-prequantized (newest created); Falcon-OCR modified 2026-10-26
+  - id: hf-silma-ai
+    kind: huggingface_org
+    org: silma-ai
+    url: https://huggingface.co/api/models?author=silma-ai&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=silma-ai&sort=createdAt&direction=-1&limit=20
+    company: silma-ai
+    checked: 2026-12-10
+    last_item: 2026-03-13
+    note: silma-ai/silma-tts
+  - id: hf-coherelabs
+    kind: huggingface_org
+    org: CohereLabs
+    url: https://huggingface.co/api/models?author=CohereLabs&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=CohereLabs&sort=createdAt&direction=-1&limit=20
+    company: cohere
+    checked: 2026-12-10
+    last_item: 2026-12-04
+    note: CohereLabs/cohere-transcribe-2.0 (+nano, vllm)
+  - id: hf-camel-lab
+    kind: huggingface_org
+    org: CAMeL-Lab
+    url: https://huggingface.co/api/models?author=CAMeL-Lab&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=CAMeL-Lab&sort=createdAt&direction=-1&limit=20
+    company: camel-lab
+    checked: 2026-12-10
+    last_item: 2026-10-19
+    note: CAMeL-Lab/camelparser-barectb-*
+  - id: hf-arbml
+    kind: huggingface_org
+    org: arbml
+    url: https://huggingface.co/api/models?author=arbml&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=arbml&sort=createdAt&direction=-1&limit=20
+    company: arbml
+    checked: 2026-12-10
+    last_item: 2022-12-18
+    note: whisper Arabic models (quiet org)
+  - id: mcp-registry-official
+    kind: mcp_registry
+    url: https://registry.modelcontextprotocol.io/v0.1/servers?updated_since={since}&limit=100
+    versions_url: https://registry.modelcontextprotocol.io/v0.1/servers/{url-encoded name}/versions
+    checked: 2026-12-10
+    last_item: 2026-12-10
+    note: "Verified: updated_since returns only servers updated after the time; search is a substring match on the name (so 'zid' also matches 'hanzidrill'). Match on exact names in mcp_registry_watch, never on search hits alone."
+  - id: rss-salla-dev
+    kind: rss
+    url: https://salla.dev/feed/
+    company: salla
+    checked: 2026-12-10
+    last_item: 2026-11-15
+    note: Salla Developers blog (WordPress). Mostly themes/apps; agentic posts are rare -> filter.
+  - id: rss-meilisearch-blog
+    kind: rss
+    url: https://www.meilisearch.com/feed.xml
+    company: meilisearch
+    checked: 2026-12-10
+    last_item: 2026-12-08
+    note: Has MCP/RAG/agent posts, but global, not MENA -> needs agentic AND (MENA or listed entry) per filters.md.
+  - id: rss-unifonic-resources
+    kind: rss
+    url: https://www.unifonic.com/en/resources/rss.xml
+    company: unifonic
+    launch_only: true
+    checked: 2026-12-10
+    last_item: 2026-10-12
+    note: Mostly marketing articles about AI agents. Publish only launch/product items; drop thought-leadership (see filters.md).
+  - id: rss-nbrain
+    kind: rss
+    url: https://nbra.in/feed.xml
+    company: nbrain
+    checked: 2026-12-10
+    last_item: 2026-12-05
+    note: NBrain podcast feed (also at /podcast/feed.xml). Episodes about MCP/ZATCA. Low priority.
+  - id: rss-stanford-crfm
+    kind: rss
+    url: https://crfm.stanford.edu/feed.xml
+    company: stanford-crfm
+    checked: 2026-12-10
+    last_item: 2026-05-26
+    note: Low volume. Publishes HELM Arabic posts. Keep only Arabic items.
+  - id: rss-ksaa-ar
+    kind: rss
+    url: https://ksaa.gov.sa/ar/rss.xml
+    company: ksaa
+    checked: 2026-12-10
+    last_item: 2026-12-05
+    note: Arabic news of KSAA (en feed has the same Arabic items). Mostly non-AI; keep only AI/LLM items (e.g. Balsam index).
+  - id: rss-hbku
+    kind: rss
+    url: https://www.hbku.edu.qa/rss.xml
+    company: qcri
+    checked: 2026-12-10
+    last_item: 2026-12-02
+    note: Whole HBKU site, not only QCRI. Very noisy; keep only items with QCRI/Fanar AND agentic keywords.
+  - id: luma-dubai-ai-hub
+    kind: ics
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-RRPLn3ujCAUC4vN
+    community: dubai-ai-hub
+    countries:
+      - AE
+    checked: 2026-12-10
+    note: agent hackathons, Claude Code labs
+  - id: luma-ai-tinkerers-riyadh
+    kind: ics
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-SaNjXr3hNmuEIRZ
+    community: ai-tinkerers-riyadh
+    countries:
+      - SA
+    checked: 2026-12-10
+    note: low volume
+  - id: luma-tabby-engineering
+    kind: ics
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-yK5zCRgpqKmsrCE
+    company: tabby
+    countries:
+      - SA
+      - AE
+    checked: 2026-12-10
+    note: "mixed topics: the agentic filter must pass"
+  - id: luma-claude-community
+    kind: ics
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu
+    community: claude-community-mena
+    countries:
+      - AE
+      - SA
+      - QA
+      - KW
+      - BH
+      - OM
+      - EG
+      - JO
+      - LB
+      - MA
+      - TN
+      - DZ
+    geo_required: true
+    checked: 2026-12-10
+    note: "global calendar (300+ events): keep only events whose location is in one of the countries"
+mcp_registry_watch:
+  - name: dev.salla/merchant
+    company: salla
+    entry: salla-merchant-mcp
+    last_item: 2026-11-08
+  - name: ai.quran/mcp
+    company: quran-foundation
+    entry: quran-mcp
+    last_item: 2026-12-09
+  - name: io.github.quran/quran-mcp
+    company: quran-foundation
+    entry: quran-mcp
+    last_item: 2026-12-09
+  - name: io.github.NBrain-Studio/nbrain-zatca-mcp
+    company: nbrain
+    entry: nbrain-zatca-mcp
+    last_item: 2026-12-05
+  - name: io.github.NBrain-Studio/*
+    company: nbrain
+    last_item: 2026-12-06
+  - name: io.github.mahdi-salmanzade/mcp-dubai
+    entry: mcp-dubai
+    last_item: 2026-10-20
+  - name: io.github.mirzaabubakr/uae-einvoice-mcp
+    entry: uae-einvoice-mcp
+    last_item: 2026-10-24
+  - name: io.github.TheCompanyAtlas/uae-company
+    entry: uae-company-registry-mcp
+    last_item: 2026-11-10
+  - name: io.github.mohsinmshabbir/datasaudi-mcp
+    entry: datasaudi-mcp
+    last_item: 2026-07-09
+  - name: io.github.kuwaitdevs/myfatoorah-mcp
+    entry: myfatoorah-mcp
+    last_item: 2026-08-27
+  - name: io.github.SalmanKhan957/zatca-toolkit
+    entry: zatca-toolkit
+    last_item: 2026-11-14
+  - name: com.omranintelligence/saudi-real-estate
+    entry: omran-saudi-property-mcp
+    last_item: 2026-12-09
+  - name: com.arabybot/arabybot
+    entry: arabybot-mcp
+    last_item: 2026-12-04
+  - name: com.qurangallery/mcp
+    entry: qurangallery-shamela-mcp
+    last_item: 2026-10-16
+  - name: com.rtlpdf/arabic-pdf
+    entry: rtlpdf-arabic-pdf-mcp
+    last_item: 2026-11-20
+  - name: app.awsel/qoyod
+    entry: awsel-qoyod-connector
+    last_item: 2026-11-15
+  - name: io.usefulapi/*
+    entry: usefulapi-daftra-mcp
+    last_item: 2026-12-04

@@ -1,0 +1,14 @@
+id: rtlpdf-arabic-pdf-mcp-1-0-1
+kind: release
+title:
+  ar: خادم MCP من RTLPDF لملفات PDF العربية بإصدار 1.0.1
+  en: RTLPDF Arabic PDF MCP server 1.0.1
+date: 2026-11-20
+entry: rtlpdf-arabic-pdf-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions
+summary:
+  ar: نشرت RTLPDF خادم MCP لإنشاء ملفات PDF من اليمين إلى اليسار بحروف متصلة على نحو صحيح بالعربية والأردية والفارسية؛ صدر 1.0.0 في 2026-11-19، وتبعه 1.0.1 في اليوم التالي.
+  en: RTLPDF published its MCP server for correctly shaped right-to-left PDFs (Arabic, Urdu, Persian); 1.0.0 on 2026-11-19, 1.0.1 a day later.
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

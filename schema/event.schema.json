@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/diwan-ai/diwan/schema/event.schema.json",
+  "title": "Diwan event (updates/events/<id>.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "kind", "starts", "attendance", "country", "url", "organizer", "summary", "origin", "checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,95}$" },
+    "title": { "$ref": "#/$defs/text" },
+    "kind": { "enum": ["conference", "summit", "workshop", "meetup", "hackathon", "webinar", "shared-task", "other"] },
+    "starts": { "type": "string", "format": "date" },
+    "ends": { "type": "string", "format": "date", "description": "last day; leave out for a one-day event" },
+    "attendance": { "enum": ["offline", "online", "hybrid"] },
+    "city": { "type": "string" },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO country code of the venue (or of the host for online events)" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://", "description": "the official event page" },
+    "organizer": { "type": "string", "minLength": 2 },
+    "company": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$", "description": "optional: a companies/ id" },
+    "community": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,95}$", "description": "optional: an updates/communities/ id" },
+    "summary": { "$ref": "#/$defs/text" },
+    "origin": { "enum": ["seed", "robot"], "description": "seed = added and checked by a person; robot = added by scripts/updates/collect.mjs" },
+    "source": { "type": "string", "description": "the id of the source in updates/sources.yaml (required for robot items)" },
+    "source_url": { "type": "string", "format": "uri", "pattern": "^https://", "description": "where the facts were checked" },
+    "checked": { "type": "string", "format": "date" }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ar", "en"],
+      "properties": {
+        "ar": { "type": "string", "maxLength": 400, "description": "empty for robot items until translated" },
+        "en": { "type": "string", "minLength": 3, "maxLength": 400 }
+      }
+    }
+  }
+}

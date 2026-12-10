@@ -1,0 +1,20 @@
+id: arbml
+name:
+  ar: ARBML
+  en: ARBML
+kind: github
+cities: []
+countries: []
+languages:
+  - ar
+  - en
+url: https://github.com/ARBML
+summary:
+  ar: مجتمع لمعالجة اللغة العربية بمشاريع مفتوحة المصدر، منها فهرس مجموعات البيانات Masader، وبيانات CIDAR لضبط النماذج على التعليمات العربية، وأدوات أخرى.
+  en: "Open-source Arabic NLP community: Masader dataset catalogue, CIDAR Arabic instruction-tuning data, tools."
+status: active
+activity_date: 2026-12-09
+activity_url: https://github.com/ARBML/masader
+activity_note: "https://github.com/ARBML/masader (repo pushed 2026-12-09; PR #741 merged 2026-10-05)"
+origin: seed
+checked: 2026-12-10

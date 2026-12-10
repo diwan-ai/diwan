@@ -1,0 +1,19 @@
+id: arabicnlp-2026
+title:
+  ar: ArabicNLP 2026 — المؤتمر الرابع لمعالجة اللغة العربية
+  en: ArabicNLP 2026 (Fourth Arabic NLP Conference)
+kind: conference
+starts: 2026-10-24
+ends: 2026-10-29
+attendance: offline
+city: Budapest
+country: HU
+url: https://arabicnlp2026.sigarab.org/
+organizer: SIGARAB (ACL Special Interest Group on Arabic NLP)
+community: sigarab
+summary:
+  ar: مؤتمر لمعالجة اللغة العربية يُقام بالتزامن وفي موقع EMNLP 2026؛ يشمل النماذج اللغوية العربية الكبيرة و15 مهمة مشتركة، منها AISA-ArabicFC لاستدعاء الدوال بالعربية لوكلاء الذكاء الاصطناعي، وHalluScoring لتقييم هلوسة النماذج في الإجابة عن الأسئلة بالعربية.
+  en: Arabic NLP conference co-located with EMNLP 2026; topics include Arabic LLMs, and 15 shared tasks include AISA-ArabicFC (Arabic function calling for agentic AI) and HalluScoring (LLM hallucination in Arabic QA).
+origin: seed
+source_url: https://arabicnlp2026.sigarab.org/shared-tasks
+checked: 2026-12-10

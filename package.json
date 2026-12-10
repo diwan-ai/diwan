@@ -6,7 +6,10 @@
   "license": "MIT",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check"
+    "check": "node scripts/build.mjs --check",
+    "test:updates": "node --test scripts/updates/lib.test.mjs",
+    "test": "node --test scripts/updates/lib.test.mjs",
+    "updates": "node scripts/updates/collect.mjs"
   },
   "dependencies": {
     "ajv": "^8.17.1",

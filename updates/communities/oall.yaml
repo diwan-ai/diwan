@@ -1,0 +1,20 @@
+id: oall
+name:
+  ar: Open Arabic LLM Leaderboard (OALL)
+  en: Open Arabic LLM Leaderboard (OALL)
+kind: huggingface
+cities: []
+countries: []
+languages:
+  - ar
+  - en
+url: https://huggingface.co/OALL
+summary:
+  ar: لوحة صدارة مجتمعية لتقييم النماذج اللغوية العربية الكبيرة، تتيح للجميع تقديم نماذجهم.
+  en: Community leaderboard that evaluates Arabic LLMs; takes public model submissions.
+status: active
+activity_date: 2026-11-03
+activity_url: https://huggingface.co/datasets/OALL/requests_v2
+activity_note: https://huggingface.co/datasets/OALL/requests_v2 (last modified 2026-11-03)
+origin: seed
+checked: 2026-12-10

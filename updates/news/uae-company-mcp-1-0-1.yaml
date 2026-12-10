@@ -1,0 +1,14 @@
+id: uae-company-mcp-1-0-1
+kind: release
+title:
+  ar: خادم MCP لسجل الشركات الإماراتية بإصدار 1.0.1
+  en: UAE company registry MCP server 1.0.1
+date: 2026-11-10
+entry: uae-company-registry-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.TheCompanyAtlas%2Fuae-company/versions
+summary:
+  ar: الإصدار 1.0.1 من خادم MCP للبحث عن الشركات في الرخص التجارية الإماراتية، بالاسم العربي أو الإنجليزي أو الإمارة أو الشكل القانوني أو تاريخ التسجيل.
+  en: Version 1.0.1 of the UAE trade-licence company search MCP server (search by English or Arabic name, emirate, legal type, registration date).
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

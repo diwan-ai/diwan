@@ -1,0 +1,21 @@
+id: ai-tinkerers-dubai
+name:
+  ar: AI Tinkerers Dubai
+  en: AI Tinkerers Dubai
+kind: other
+cities:
+  - Dubai
+countries:
+  - AE
+languages:
+  - en
+url: https://dubai.aitinkerers.org
+summary:
+  ar: لقاءات عروض مباشرة للمطوّرين فقط حول تطبيقات النماذج اللغوية الكبيرة ووكلاء الذكاء الاصطناعي؛ يُشترط للحضور وجود نشاط على GitHub.
+  en: Builder-only live-demo meetups on LLM apps and agents; GitHub activity required to attend.
+status: active
+activity_date: 2026-12-13
+activity_url: https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day
+activity_note: https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day (event on 2026-12-13)
+origin: seed
+checked: 2026-12-10
