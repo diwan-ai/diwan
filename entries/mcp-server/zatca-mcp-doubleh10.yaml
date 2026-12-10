@@ -10,5 +10,12 @@ publisher: "DoubleH10"
 official: false
 regions: [SA]
 tags: [e-invoicing, zatca, tax]
+audience: [business, developer]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [any-mcp-client, claude]
+summary_plain:
+  en: "Lets your AI assistant create Saudi e-invoices that follow ZATCA rules."
+  ar: "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية سعودية متوافقة مع متطلبات ZATCA."
 added: 2026-12-10
 last_checked: 2026-12-10

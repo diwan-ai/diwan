@@ -10,5 +10,13 @@ official: true
 official_evidence: https://docs.streampay.sa/docs/guides/mcp-server
 regions: [SA]
 tags: [payments, fintech, official-mcp]
+audience: [business, developer]
+industries: [payments]
+tasks: [take-payments]
+works_with: [any-mcp-client]
+company: stream
+summary_plain:
+  en: "Lets your AI assistant create payment links, invoices and refunds in your Stream payments account."
+  ar: "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع وفواتير وإجراء عمليات استرداد في حسابك لدى Stream للمدفوعات."
 added: 2026-12-10
 last_checked: 2026-12-10

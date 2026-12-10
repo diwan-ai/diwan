@@ -1,0 +1,8 @@
+id: cohere
+name:
+  en: "Cohere"
+  ar: "Cohere"
+website: https://cohere.com/
+country: GLOBAL
+huggingface: CohereLabs
+sector: general

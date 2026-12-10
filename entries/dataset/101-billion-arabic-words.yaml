@@ -11,5 +11,9 @@ official_evidence: https://huggingface.co/ClusterlabAi
 license: Apache-2.0
 regions: [MENA]
 tags: [pretraining, corpus, llm]
+audience: [researcher]
+industries: [language-tech]
+tasks: [train-models]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

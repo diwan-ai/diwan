@@ -11,5 +11,10 @@ official: true
 official_evidence: https://github.com/SallaApp/salla-partners-agent-kit
 regions: [SA]
 tags: [e-commerce, claude-code, developer-tools]
+audience: [developer]
+industries: [ecommerce]
+tasks: [run-online-store]
+works_with: [claude, cursor, gemini]
+company: salla
 added: 2026-12-10
 last_checked: 2026-12-10

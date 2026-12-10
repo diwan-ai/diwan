@@ -10,5 +10,8 @@ publisher: "h9-tec"
 official: false
 regions: [MENA]
 tags: [nlp, llm, embeddings, ocr, speech]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [find-resources]
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -12,5 +12,10 @@ official_evidence: https://github.com/abjadai
 license: Apache-2.0
 regions: [SA, MENA]
 tags: [nlp, python, diacritization, tashkeel]
+audience: [developer]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
+company: abjad
 added: 2026-12-10
 last_checked: 2026-12-10

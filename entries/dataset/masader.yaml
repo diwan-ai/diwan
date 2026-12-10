@@ -12,5 +12,9 @@ official_evidence: https://github.com/ARBML/masader
 license: GPL-3.0
 regions: [MENA]
 tags: [datasets, catalogue, speech, nlp]
+audience: [researcher]
+industries: [language-tech]
+tasks: [find-resources, train-models]
+company: arbml
 added: 2026-12-10
 last_checked: 2026-12-10

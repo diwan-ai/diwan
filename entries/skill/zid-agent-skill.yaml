@@ -12,5 +12,10 @@ official_evidence: https://docs.zid.sa/zid-agent-skill.md
 license: MIT
 regions: [SA]
 tags: [e-commerce, developer-tools, oauth]
+audience: [developer]
+industries: [ecommerce]
+tasks: [run-online-store]
+works_with: [claude]
+company: zid
 added: 2026-12-10
 last_checked: 2026-12-10

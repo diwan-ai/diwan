@@ -10,5 +10,10 @@ official: true
 official_evidence: https://api-docs.quran.foundation
 regions: [MENA]
 tags: [quran, islamic, tafsir, rest-api]
+audience: [developer]
+industries: [islamic]
+tasks: [islamic-references, search-arabic-text]
+works_with: [code]
+company: quran-foundation
 added: 2026-12-10
 last_checked: 2026-12-10

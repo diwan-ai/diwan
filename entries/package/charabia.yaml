@@ -12,5 +12,10 @@ official_evidence: https://github.com/meilisearch
 license: MIT
 regions: [GLOBAL]
 tags: [search, tokenizer, normalization]
+audience: [developer]
+industries: [general]
+tasks: [search-arabic-text]
+works_with: [code]
+company: meilisearch
 added: 2026-12-10
 last_checked: 2026-12-10

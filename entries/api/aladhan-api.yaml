@@ -10,5 +10,10 @@ official: true
 official_evidence: https://aladhan.com/prayer-times-api
 regions: [MENA]
 tags: [prayer-times, islamic, hijri, rest-api]
+audience: [developer]
+industries: [islamic]
+tasks: [islamic-references]
+works_with: [code]
+company: islamic-network
 added: 2026-12-10
 last_checked: 2026-12-10

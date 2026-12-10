@@ -11,5 +11,9 @@ official_evidence: https://huggingface.co/elmresearchcenter
 license: Apache-2.0
 regions: [SA, MENA]
 tags: [leaderboard, speech, asr, evaluation]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models, speech]
+company: elm
 added: 2026-12-10
 last_checked: 2026-12-10

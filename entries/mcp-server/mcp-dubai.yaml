@@ -11,5 +11,12 @@ official: false
 license: MIT
 regions: [AE]
 tags: [government, open-data, real-estate, transport]
+audience: [business, developer]
+industries: [government]
+tasks: [open-data]
+works_with: [any-mcp-client, claude, cursor]
+summary_plain:
+  en: "Lets your AI assistant look up Dubai and UAE public data, such as property, transport and statistics."
+  ar: "يتيح لمساعد الذكاء الاصطناعي الاطلاع على البيانات العامة لدبي والإمارات، مثل بيانات العقارات والنقل والإحصاءات."
 added: 2026-12-10
 last_checked: 2026-12-10

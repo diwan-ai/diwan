@@ -11,5 +11,9 @@ official_evidence: https://huggingface.co/Omartificial-Intelligence-Space
 license: Apache-2.0
 regions: [MENA]
 tags: [embeddings, open-weights, search]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [search-arabic-text]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

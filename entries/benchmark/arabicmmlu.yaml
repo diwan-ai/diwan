@@ -12,5 +12,10 @@ official_evidence: https://huggingface.co/MBZUAI
 license: CC-BY-NC-4.0
 regions: [MENA]
 tags: [evaluation, llm]
+audience: [researcher]
+industries: [language-tech, education]
+tasks: [evaluate-models]
+works_with: [code]
+company: mbzuai
 added: 2026-12-10
 last_checked: 2026-12-10

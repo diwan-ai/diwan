@@ -12,5 +12,10 @@ official_evidence: https://github.com/CAMeL-Lab
 license: MIT
 regions: [AE, MENA]
 tags: [nlp, python, morphology, dialects]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
+company: camel-lab
 added: 2026-12-10
 last_checked: 2026-12-10

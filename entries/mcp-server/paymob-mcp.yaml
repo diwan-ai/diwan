@@ -10,5 +10,13 @@ official: true
 official_evidence: https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp
 regions: [EG]
 tags: [payments, fintech, official-mcp]
+audience: [business, developer]
+industries: [payments]
+tasks: [take-payments]
+works_with: [any-mcp-client, claude, chatgpt, cursor]
+company: paymob
+summary_plain:
+  en: "Lets your AI assistant create payment links and check transactions, balances and invoices in your Paymob account."
+  ar: "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع ومراجعة العمليات والأرصدة والفواتير في حسابك لدى Paymob."
 added: 2026-12-10
 last_checked: 2026-12-10

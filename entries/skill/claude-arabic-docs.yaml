@@ -11,5 +11,12 @@ official: false
 license: MIT
 regions: [GLOBAL]
 tags: [rtl, documents, docx, pdf]
+audience: [business]
+industries: [general]
+tasks: [arabic-documents]
+works_with: [claude]
+summary_plain:
+  en: "Fixes Arabic Word and PDF files made with Claude so the text reads right to left."
+  ar: "يصحّح اتجاه النص في ملفات Word وPDF العربية التي ينشئها Claude، ليظهر من اليمين إلى اليسار."
 added: 2026-12-10
 last_checked: 2026-12-10

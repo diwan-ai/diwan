@@ -10,5 +10,9 @@ official: true
 official_evidence: https://benchmarks.ksaa.gov.sa/b/balsam
 regions: [SA, MENA]
 tags: [leaderboard, llm, evaluation]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+company: ksaa
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -10,5 +10,9 @@ official: true
 official_evidence: https://crfm.stanford.edu/2025/12/18/helm-arabic.html
 regions: [MENA]
 tags: [leaderboard, llm, evaluation]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+company: stanford-crfm
 added: 2026-12-10
 last_checked: 2026-12-10

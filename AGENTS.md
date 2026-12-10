@@ -18,9 +18,11 @@ This repo holds the directory. Each resource is one YAML file. A build script tu
 |---|---|
 | `entries/<type>/<id>.yaml` | The data. One file per resource. Types: `model`, `dataset`, `benchmark`, `package`, `skill`, `plugin`, `mcp-server`, `api`, `list`. |
 | `schema/entry.schema.json` | The JSON Schema every entry must pass. |
+| `companies/<id>.yaml` | One file per company, lab, university or public body that publishes entries or is in the Agent-Ready Index. Follows `schema/company.schema.json`. |
+| `taxonomy.json` | The fixed lists of ids for `audience`, `industries`, `tasks` and `works_with`. Change by pull request only. |
 | `scripts/build.mjs` | Checks every entry and writes the generated files. |
 | `CATALOG.md`, `CATALOG.en.md` | Generated catalog (Arabic, English). |
-| `index.json` | Generated. All entries as JSON, for tools and agents. |
+| `index.json` | Generated. All entries, all companies and the taxonomy lists as JSON, for tools and agents. |
 | `llms.txt` | Generated. A short list for AI agents. |
 | `mcp/` | The MCP server (`search_resources`, `get_resource`). Read-only. |
 | `README.md`, `CONTRIBUTING.md` | Arabic docs. The `.en.md` files are the English versions. |
@@ -51,3 +53,5 @@ node src/index.js  # run the MCP server (stdio)
 6. **One entry, one file.** The file name must match the `id`, and the file must live in `entries/<type>/`.
 7. **Keep the quality bar** in [CONTRIBUTING.en.md](CONTRIBUTING.en.md): the link works, the resource is public, it is useful for Arabic or the region, and paid-only resources say so.
 8. **Run `npm run check` before you commit.** It must pass.
+9. **Fill the audience fields.** Every entry needs `audience`, `industries` and `tasks` (one to four), with ids from `taxonomy.json` only. Never invent a new id: the build fails. `works_with` is optional: name a tool only when the entry's own docs name it (an MCP server is `any-mcp-client`; a Python package is `code`). Set `company` to the publisher's id in `companies/` when the publisher is an organisation (never a single person). Entries with audience `business` also need `summary_plain` (`en` and `ar`, 20 to 160 characters): one plain sentence a non-developer understands.
+10. **Company records need proof too.** Add `website` only after you checked that it loads. Use the Arabic name only when the company uses one in public; else repeat the Latin name in `ar`.

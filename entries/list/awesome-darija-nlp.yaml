@@ -11,5 +11,9 @@ official: false
 license: MIT
 regions: [MA]
 tags: [nlp, darija, dialects, datasets]
+audience: [researcher]
+industries: [language-tech]
+tasks: [find-resources]
+company: um6p-emines
 added: 2026-12-10
 last_checked: 2026-12-10

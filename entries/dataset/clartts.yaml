@@ -11,5 +11,10 @@ official_evidence: https://huggingface.co/MBZUAI
 license: CC-BY-4.0
 regions: [AE]
 tags: [speech, tts]
+audience: [researcher]
+industries: [language-tech]
+tasks: [train-models, speech]
+works_with: [code]
+company: mbzuai
 added: 2026-12-10
 last_checked: 2026-12-10

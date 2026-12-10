@@ -11,5 +11,12 @@ official: false
 license: MIT
 regions: [MENA]
 tags: [skills, claude-code, mcp]
+audience: [business, developer]
+industries: [general]
+tasks: [find-resources, write-arabic-content, rtl-interfaces]
+works_with: [claude]
+summary_plain:
+  en: "A list of ready Arabic add-ons for Claude and other AI assistants, for writing, subtitles and right-to-left text."
+  ar: "قائمة إضافات عربية جاهزة لـ Claude وغيره من مساعدي الذكاء الاصطناعي، للكتابة وترجمات الفيديو والنصوص من اليمين إلى اليسار."
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -4,7 +4,7 @@
   "title": "Diwan entry",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "name", "summary", "url", "publisher", "official", "regions", "tags", "added", "last_checked"],
+  "required": ["id", "type", "name", "summary", "url", "publisher", "official", "regions", "tags", "added", "last_checked", "audience", "industries", "tasks"],
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
     "type": { "enum": ["model", "dataset", "benchmark", "package", "skill", "plugin", "mcp-server", "api", "list"] },
@@ -27,9 +27,26 @@
     "logo": { "type": "string", "format": "uri", "pattern": "^https://", "description": "optional: a direct https link to the publisher's logo image; the site finds one itself when this is missing" },
     "regions": { "type": "array", "minItems": 1, "items": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD"] } },
     "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "maxItems": 8 },
+    "audience": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "who it is for: ids from taxonomy.json audiences (the build checks them)" },
+    "industries": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "ids from taxonomy.json industries; use general when it is not for one industry" },
+    "tasks": { "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "what it helps you do: ids from taxonomy.json tasks" },
+    "works_with": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "optional: ids from taxonomy.json works_with; only tools the entry's own docs name" },
+    "company": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$", "description": "optional: the id of a file in companies/" },
+    "summary_plain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "ar"],
+      "description": "one plain sentence a non-developer understands: what it does for you; required when audience has business",
+      "properties": {
+        "en": { "type": "string", "minLength": 20, "maxLength": 160 },
+        "ar": { "type": "string", "minLength": 20, "maxLength": 160 }
+      }
+    },
     "added": { "type": "string", "format": "date" },
     "last_checked": { "type": "string", "format": "date" }
   },
-  "if": { "properties": { "official": { "const": true } } },
-  "then": { "required": ["official_evidence"] }
+  "allOf": [
+    { "if": { "properties": { "official": { "const": true } } }, "then": { "required": ["official_evidence"] } },
+    { "if": { "required": ["audience"], "properties": { "audience": { "type": "array", "contains": { "const": "business" } } } }, "then": { "required": ["summary_plain"] } }
+  ]
 }

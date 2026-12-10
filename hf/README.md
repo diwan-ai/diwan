@@ -34,7 +34,7 @@ configs:
 
 Diwan (ديوان) is an open-source community project: the open record of Arabic and MENA AI (models, datasets, benchmarks, packages, agent skills, plugins and MCP servers), plus the Agent-Ready Index, a monthly public score of how ready MENA companies and governments are for AI agents. Data is CC0, code is MIT.
 
-This dataset is a copy of the directory. One row = one resource. Each row has `id`, `type`, `name`, `summary` (`ar` and `en`), `url`, `publisher`, `official` (true only with proof from the owner's own domain or org, in `official_evidence`), `regions`, `tags`, `license`, `added`, `last_checked`.
+This dataset is a copy of the directory. One row = one resource. Each row has `id`, `type`, `name`, `summary` (`ar` and `en`), `url`, `publisher`, `official` (true only with proof from the owner's own domain or org, in `official_evidence`), `regions`, `tags`, `audience`, `industries`, `tasks`, `works_with`, `company`, `summary_plain` (`ar` and `en`, a plain sentence for non-developers), `license`, `added`, `last_checked`. The ids in `audience`, `industries`, `tasks` and `works_with` come from [taxonomy.json](https://github.com/diwan-ai/diwan/blob/main/taxonomy.json). `company` is the id of a company record in the [companies folder](https://github.com/diwan-ai/diwan/tree/main/companies).
 
 - Source of truth and how to add a resource: [github.com/diwan-ai/diwan](https://github.com/diwan-ai/diwan)
 - Website: [diwan-ai.github.io](https://diwan-ai.github.io)

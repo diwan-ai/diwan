@@ -10,5 +10,8 @@ publisher: "01walid"
 official: false
 regions: [MENA]
 tags: [dev, design, rtl, fonts]
+audience: [developer]
+industries: [language-tech]
+tasks: [find-resources, rtl-interfaces]
 added: 2026-12-10
 last_checked: 2026-12-10

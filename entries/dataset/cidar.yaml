@@ -12,5 +12,10 @@ official_evidence: https://huggingface.co/arbml
 license: Apache-2.0
 regions: [MENA]
 tags: [instruction-tuning, llm]
+audience: [researcher]
+industries: [language-tech]
+tasks: [train-models, chat-assistant]
+works_with: [code]
+company: arbml
 added: 2026-12-10
 last_checked: 2026-12-10

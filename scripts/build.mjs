@@ -1,4 +1,4 @@
-// Builds every generated file from entries/**/*.yaml.
+// Builds every generated file from entries/**/*.yaml and companies/*.yaml.
 // node scripts/build.mjs          -> validate and write the files
 // node scripts/build.mjs --check  -> validate and fail if a generated file is out of date
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
@@ -30,8 +30,29 @@ function walk(dir) {
 const ajv = new Ajv({ allErrors: true });
 addFormats(ajv);
 const validate = ajv.compile(JSON.parse(readFileSync(join(root, "schema/entry.schema.json"), "utf8")));
+const validateCompany = ajv.compile(JSON.parse(readFileSync(join(root, "schema/company.schema.json"), "utf8")));
+
+// The fixed lists. Every audience, industry, task and tool id must be in taxonomy.json.
+const taxonomy = JSON.parse(readFileSync(join(root, "taxonomy.json"), "utf8"));
+const LISTS = ["audiences", "industries", "tasks", "works_with"];
+const known = Object.fromEntries(LISTS.map((k) => [k, new Set(taxonomy[k].map((x) => x.id))]));
+const FIELDS = [["audience", "audiences"], ["industries", "industries"], ["tasks", "tasks"], ["works_with", "works_with"]];
 
 const errors = [];
+
+// Companies: one file per company in companies/.
+const companyIds = new Set();
+const companies = walk(join(root, "companies")).map((file) => {
+  const rel = file.slice(root.length);
+  const c = YAML.parse(readFileSync(file, "utf8"));
+  if (!validateCompany(c)) errors.push(`${rel}: ${ajv.errorsText(validateCompany.errors)}`);
+  if (c.id !== basename(file, ".yaml")) errors.push(`${rel}: id must match the file name`);
+  if (companyIds.has(c.id)) errors.push(`${rel}: duplicate company id ${c.id}`);
+  if (c.sector && !known.industries.has(c.sector)) errors.push(`${rel}: sector "${c.sector}" is not an industry id in taxonomy.json`);
+  companyIds.add(c.id);
+  return c;
+}).sort((a, b) => a.id.localeCompare(b.id));
+
 const seen = new Set();
 const entries = walk(join(root, "entries")).map((file) => {
   const rel = file.slice(root.length);
@@ -40,6 +61,12 @@ const entries = walk(join(root, "entries")).map((file) => {
   if (e.id !== basename(file, ".yaml")) errors.push(`${rel}: id must match the file name`);
   if (!rel.startsWith(`entries/${e.type}/`)) errors.push(`${rel}: must live in entries/${e.type}/`);
   if (seen.has(e.id)) errors.push(`${rel}: duplicate id ${e.id}`);
+  for (const [field, list] of FIELDS) {
+    for (const id of e[field] || []) {
+      if (!known[list].has(id)) errors.push(`${rel}: ${field} "${id}" is not in taxonomy.json ${list}. Use one of: ${[...known[list]].join(", ")}`);
+    }
+  }
+  if (e.company && !companyIds.has(e.company)) errors.push(`${rel}: company "${e.company}" has no file companies/${e.company}.yaml`);
   seen.add(e.id);
   return e;
 });
@@ -85,11 +112,25 @@ function llms() {
     for (const e of rows) out.push(`- [${e.name}](${e.url}): ${e.summary.en}${e.official ? " (official)" : ""}`);
     out.push("");
   }
+  // Short lists by audience and by industry: names only.
+  for (const [title, field, list] of [["By audience", "audience", "audiences"], ["By industry", "industries", "industries"]]) {
+    out.push(`## ${title}`, "");
+    for (const t of taxonomy[list]) {
+      const names = entries.filter((e) => (e[field] || []).includes(t.id)).map((e) => e.name);
+      if (names.length) out.push(`- ${t.en}: ${names.join(", ")}`);
+    }
+    out.push("");
+  }
   return out.join("\n");
 }
 
 const files = {
-  "index.json": JSON.stringify({ count: entries.length, entries }, null, 2) + "\n",
+  "index.json": JSON.stringify({
+    count: entries.length,
+    entries,
+    companies,
+    taxonomy: Object.fromEntries(LISTS.map((k) => [k, taxonomy[k]])),
+  }, null, 2) + "\n",
   "CATALOG.en.md": catalog("en"),
   "CATALOG.md": catalog("ar"),
   "llms.txt": llms(),
@@ -103,4 +144,4 @@ for (const [name, body] of Object.entries(files)) {
   if (!check && !same) writeFileSync(path, body);
 }
 if (stale) process.exit(1);
-console.log(`${entries.length} entries OK${check ? "" : ", files written"}`);
+console.log(`${entries.length} entries and ${companies.length} companies OK${check ? "" : ", files written"}`);

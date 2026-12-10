@@ -11,5 +11,9 @@ official: false
 license: MIT
 regions: [MENA]
 tags: [python, text-rendering, reshaping, rtl]
+audience: [developer]
+industries: [language-tech]
+tasks: [arabic-documents, rtl-interfaces]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

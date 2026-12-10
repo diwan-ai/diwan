@@ -11,5 +11,13 @@ official: false
 license: MIT
 regions: [SA, AE]
 tags: [e-invoicing, zatca, tax]
+audience: [business, developer]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [any-mcp-client, claude, cursor]
+company: nbrain
+summary_plain:
+  en: "Lets your AI assistant create e-invoices that follow Saudi ZATCA rules and UAE rules."
+  ar: "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية متوافقة مع متطلبات ZATCA في السعودية ومتطلبات الإمارات."
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -86,3 +86,21 @@
 - [Awesome Darija Arabic NLP Resources](https://github.com/UM6P-EMINES/Awesome-Darija-Arabic-NLP-Resources): A curated list of datasets, models and tools for NLP and speech in Moroccan Darija Arabic.
 - [awesome-arabic](https://github.com/01walid/awesome-arabic): A curated list of projects and dev/design resources for Arabic computing: fonts, RTL, NLP.
 - [Awesome-Arabic-AI](https://github.com/OmarSalah26/Awesome-Arabic-AI): A list of Arabic AI resources: LLMs, speech-to-text, text-to-speech, dialects, datasets and researchers.
+
+## By audience
+
+- Use AI in my work: Awesome Arabic Claude Skills, Dorar Hadith MCP, MCP-Dubai, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Saudi Open Data MCP, Stream MCP Server, wasl, zatca-mcp, arabic-ready, claude-arabic-docs, claude-arabic-writing
+- Build software: AlAdhan Prayer Times API, Quran Foundation API, Awesome Arabic Claude Skills, Awesome Arabic NLP, Awesome Arabic Speakers, awesome-arabic, Awesome-Arabic-AI, Dorar Hadith MCP, MCP-Dubai, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Salla Partners MCP, Saudi Open Data MCP, Stream MCP Server, wasl, zatca-mcp, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), charabia, farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, arabic-ready, Salla Partners Agent Kit, Zid AI Agent Skill
+- Build or test models: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, Awesome-Arabic-AI, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, CAMeL Tools, klaam
+
+## By industry
+
+- E-commerce: Salla Partners MCP, Salla Partners Agent Kit, Zid AI Agent Skill
+- Payments and fintech: Paymob MCP server, Stream MCP Server
+- Government and public services: MCP-Dubai, Saudi Open Data MCP
+- Education: ArabicMMLU
+- Media and content: claude-arabic-writing
+- Islamic content: AlAdhan Prayer Times API, Quran Foundation API, Dorar Hadith MCP, Quran MCP (quran.ai), wasl, Alfanous
+- Business software and accounting: NBrain ZATCA MCP, zatca-mcp
+- Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, wasl, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
+- All industries: Awesome Arabic Claude Skills, Awesome Arabic Speakers, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, arabic-ready, claude-arabic-docs, claude-arabic-writing

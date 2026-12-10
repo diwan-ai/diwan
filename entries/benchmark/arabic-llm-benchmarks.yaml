@@ -11,5 +11,9 @@ official: true
 official_evidence: https://github.com/tiiuae/Arabic-LLM-Benchmarks
 regions: [AE, MENA]
 tags: [benchmarks, llm]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models, find-resources]
+company: tii
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -11,5 +11,10 @@ official_evidence: https://huggingface.co/silma-ai
 license: Apache-2.0
 regions: [SA]
 tags: [embeddings, open-weights, search]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [search-arabic-text]
+works_with: [code]
+company: silma-ai
 added: 2026-12-10
 last_checked: 2026-12-10

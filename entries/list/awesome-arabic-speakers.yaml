@@ -11,5 +11,8 @@ official: false
 license: MIT
 regions: [MENA]
 tags: [community, people]
+audience: [developer]
+industries: [general]
+tasks: [find-resources]
 added: 2026-12-10
 last_checked: 2026-12-10

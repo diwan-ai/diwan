@@ -11,5 +11,12 @@ official: false
 license: Apache-2.0
 regions: [SA]
 tags: [government, open-data]
+audience: [business, developer]
+industries: [government]
+tasks: [open-data]
+works_with: [any-mcp-client, claude]
+summary_plain:
+  en: "Lets your AI assistant find and read official Saudi open government data."
+  ar: "يتيح لمساعد الذكاء الاصطناعي العثور على البيانات الحكومية السعودية المفتوحة والرسمية والاطلاع عليها."
 added: 2026-12-10
 last_checked: 2026-12-10

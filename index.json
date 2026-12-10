@@ -22,6 +22,19 @@
         "hijri",
         "rest-api"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "islamic-network",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -46,6 +59,20 @@
         "tafsir",
         "rest-api"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "quran-foundation",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -69,6 +96,16 @@
         "llm",
         "evaluation"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "company": "silma-ai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -93,6 +130,17 @@
         "benchmarks",
         "llm"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models",
+        "find-resources"
+      ],
+      "company": "tii",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -117,6 +165,20 @@
         "evaluation",
         "llm"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech",
+        "education"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "mbzuai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -141,6 +203,16 @@
         "llm",
         "evaluation"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "company": "ksaa",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -164,6 +236,16 @@
         "llm",
         "evaluation"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "company": "stanford-crfm",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -186,6 +268,15 @@
         "leaderboard",
         "llm",
         "evaluation"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -213,6 +304,17 @@
         "asr",
         "evaluation"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models",
+        "speech"
+      ],
+      "company": "elm",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -236,6 +338,18 @@
         "pretraining",
         "corpus",
         "llm"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "train-models"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -261,6 +375,20 @@
         "instruction-tuning",
         "llm"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "train-models",
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "arbml",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -284,6 +412,20 @@
         "speech",
         "tts"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "train-models",
+        "speech"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "mbzuai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -310,6 +452,17 @@
         "speech",
         "nlp"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "find-resources",
+        "train-models"
+      ],
+      "company": "arbml",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -334,6 +487,25 @@
         "claude-code",
         "mcp"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "find-resources",
+        "write-arabic-content",
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "A list of ready Arabic add-ons for Claude and other AI assistants, for writing, subtitles and right-to-left text.",
+        "ar": "قائمة إضافات عربية جاهزة لـ Claude وغيره من مساعدي الذكاء الاصطناعي، للكتابة وترجمات الفيديو والنصوص من اليمين إلى اليسار."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -359,6 +531,16 @@
         "ocr",
         "speech"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "find-resources"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -381,6 +563,15 @@
       "tags": [
         "community",
         "people"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "find-resources"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -407,6 +598,16 @@
         "dialects",
         "datasets"
       ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "find-resources"
+      ],
+      "company": "um6p-emines",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -430,6 +631,16 @@
         "design",
         "rtl",
         "fonts"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "find-resources",
+        "rtl-interfaces"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -455,6 +666,16 @@
         "speech",
         "datasets"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "find-resources"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -479,6 +700,24 @@
         "islamic",
         "search"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Lets your AI assistant search hadith on Dorar.net and show the source and grading of each hadith.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي البحث عن الأحاديث في Dorar.net وعرض مصدر كل حديث ودرجته."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -504,6 +743,25 @@
         "real-estate",
         "transport"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "cursor"
+      ],
+      "summary_plain": {
+        "en": "Lets your AI assistant look up Dubai and UAE public data, such as property, transport and statistics.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي الاطلاع على البيانات العامة لدبي والإمارات، مثل بيانات العقارات والنقل والإحصاءات."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -529,6 +787,26 @@
         "zatca",
         "tax"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "cursor"
+      ],
+      "company": "nbrain",
+      "summary_plain": {
+        "en": "Lets your AI assistant create e-invoices that follow Saudi ZATCA rules and UAE rules.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية متوافقة مع متطلبات ZATCA في السعودية ومتطلبات الإمارات."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -552,6 +830,27 @@
         "fintech",
         "official-mcp"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "payments"
+      ],
+      "tasks": [
+        "take-payments"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "chatgpt",
+        "cursor"
+      ],
+      "company": "paymob",
+      "summary_plain": {
+        "en": "Lets your AI assistant create payment links and check transactions, balances and invoices in your Paymob account.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع ومراجعة العمليات والأرصدة والفواتير في حسابك لدى Paymob."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -578,6 +877,27 @@
         "tafsir",
         "morphology"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "chatgpt"
+      ],
+      "company": "quran-foundation",
+      "summary_plain": {
+        "en": "Lets your AI assistant read and search the Quran, with translations and tafsir from Quran.com.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي قراءة القرآن والبحث فيه، مع ترجمات معانيه وتفسيره من Quran.com."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -601,6 +921,22 @@
         "official-mcp",
         "developer-tools"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "cursor",
+        "gemini"
+      ],
+      "company": "salla",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -624,6 +960,24 @@
         "government",
         "open-data"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Lets your AI assistant find and read official Saudi open government data.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي العثور على البيانات الحكومية السعودية المفتوحة والرسمية والاطلاع عليها."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -647,6 +1001,24 @@
         "fintech",
         "official-mcp"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "payments"
+      ],
+      "tasks": [
+        "take-payments"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
+      "company": "stream",
+      "summary_plain": {
+        "en": "Lets your AI assistant create payment links, invoices and refunds in your Stream payments account.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع وفواتير وإجراء عمليات استرداد في حسابك لدى Stream للمدفوعات."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -671,6 +1043,27 @@
         "translation",
         "dialects"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "islamic",
+        "language-tech"
+      ],
+      "tasks": [
+        "islamic-references",
+        "translate"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "cursor"
+      ],
+      "summary_plain": {
+        "en": "Gives your AI assistant prayer times, Quran and hadith lookup, and translation between Arabic dialects.",
+        "ar": "يوفّر لمساعد الذكاء الاصطناعي مواقيت الصلاة والبحث في القرآن والأحاديث والترجمة بين اللهجات العربية."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -694,6 +1087,24 @@
         "zatca",
         "tax"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Lets your AI assistant create Saudi e-invoices that follow ZATCA rules.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية سعودية متوافقة مع متطلبات ZATCA."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -716,6 +1127,21 @@
         "llm",
         "open-weights"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "humain",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -739,6 +1165,19 @@
         "embeddings",
         "open-weights",
         "search"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -764,6 +1203,21 @@
         "open-weights",
         "rag"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "cohere",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -786,6 +1240,21 @@
         "llm",
         "open-weights"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "tii",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -809,6 +1278,21 @@
         "llm",
         "open-weights"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "qcri",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -832,6 +1316,21 @@
         "open-weights",
         "speech"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "speech"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "mbzuai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -855,6 +1354,21 @@
         "llm",
         "open-weights"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "silma-ai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -879,6 +1393,20 @@
         "open-weights",
         "search"
       ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "silma-ai",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -904,6 +1432,20 @@
         "quran",
         "api"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "islamic",
+        "language-tech"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -928,6 +1470,19 @@
         "search",
         "transliteration",
         "text-rendering"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "search-arabic-text",
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -956,6 +1511,20 @@
         "morphology",
         "dialects"
       ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "camel-lab",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -983,6 +1552,19 @@
         "diacritization",
         "tashkeel"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "abjad",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1008,6 +1590,19 @@
         "tokenizer",
         "normalization"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "meilisearch",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1032,6 +1627,18 @@
         "python",
         "segmentation",
         "diacritization"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1058,6 +1665,20 @@
         "asr",
         "tts"
       ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "arbml",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1082,6 +1703,18 @@
         "python",
         "normalization",
         "text-cleaning"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1108,6 +1741,18 @@
         "diacritization",
         "tashkeel"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1131,6 +1776,18 @@
         "nlp",
         "python",
         "normalization"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1157,6 +1814,19 @@
         "reshaping",
         "rtl"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "arabic-documents",
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1181,6 +1851,19 @@
         "bidi",
         "rtl",
         "text-rendering"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "rtl-interfaces",
+        "arabic-documents"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1207,6 +1890,18 @@
         "morphology",
         "lemmatization"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1231,6 +1926,18 @@
         "css",
         "frontend"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1254,6 +1961,18 @@
         "rtl",
         "frontend",
         "storybook"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "code"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1280,6 +1999,18 @@
         "tailwind",
         "frontend"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1304,6 +2035,24 @@
         "documents",
         "claude-code"
       ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "arabic-documents",
+        "rtl-interfaces"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Helps Claude make Arabic files, web pages and charts with joined letters and a right-to-left layout.",
+        "ar": "يساعد Claude على إنشاء ملفات وصفحات ويب ورسوم بيانية بالعربية، بحروف متصلة وتنسيق من اليمين إلى اليسار."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1328,6 +2077,21 @@
         "claude-code",
         "developer-tools"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "gemini"
+      ],
+      "company": "salla",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1353,6 +2117,22 @@
         "docx",
         "pdf"
       ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "arabic-documents"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Fixes Arabic Word and PDF files made with Claude so the text reads right to left.",
+        "ar": "يصحّح اتجاه النص في ملفات Word وPDF العربية التي ينشئها Claude، ليظهر من اليمين إلى اليسار."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1377,6 +2157,24 @@
         "translation",
         "dialects"
       ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general",
+        "media"
+      ],
+      "tasks": [
+        "write-arabic-content",
+        "translate"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "summary_plain": {
+        "en": "Helps Claude write and translate natural, correct Arabic, in standard Arabic or a local dialect.",
+        "ar": "يساعد Claude على الكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى أو بلهجة محلية."
+      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1402,8 +2200,637 @@
         "developer-tools",
         "oauth"
       ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "company": "zid",
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     }
-  ]
+  ],
+  "companies": [
+    {
+      "id": "abjad",
+      "name": {
+        "en": "Abjad",
+        "ar": "Abjad"
+      },
+      "website": "https://abjad.com.sa/",
+      "country": "SA",
+      "github": "abjadai",
+      "sector": "language-tech"
+    },
+    {
+      "id": "arbml",
+      "name": {
+        "en": "ARBML",
+        "ar": "ARBML"
+      },
+      "website": "https://arbml.github.io/",
+      "country": "MENA",
+      "github": "ARBML",
+      "huggingface": "arbml",
+      "sector": "language-tech"
+    },
+    {
+      "id": "camel-lab",
+      "name": {
+        "en": "CAMeL Lab, NYU Abu Dhabi",
+        "ar": "CAMeL Lab, NYU Abu Dhabi"
+      },
+      "website": "https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/computational-approaches-to-modeling-language-lab.html",
+      "country": "AE",
+      "github": "CAMeL-Lab",
+      "sector": "language-tech"
+    },
+    {
+      "id": "careem",
+      "name": {
+        "en": "Careem",
+        "ar": "كريم"
+      },
+      "website": "https://www.careem.com/",
+      "country": "AE",
+      "sector": "general"
+    },
+    {
+      "id": "cohere",
+      "name": {
+        "en": "Cohere",
+        "ar": "Cohere"
+      },
+      "website": "https://cohere.com/",
+      "country": "GLOBAL",
+      "huggingface": "CohereLabs",
+      "sector": "general"
+    },
+    {
+      "id": "eand",
+      "name": {
+        "en": "e&",
+        "ar": "e&"
+      },
+      "website": "https://www.eand.com/",
+      "country": "AE",
+      "sector": "telecom"
+    },
+    {
+      "id": "elm",
+      "name": {
+        "en": "Elm",
+        "ar": "علم"
+      },
+      "website": "https://elm.sa/",
+      "country": "SA",
+      "huggingface": "elmresearchcenter",
+      "sector": "government"
+    },
+    {
+      "id": "emirates-nbd",
+      "name": {
+        "en": "Emirates NBD",
+        "ar": "الإمارات دبي الوطني"
+      },
+      "website": "https://www.emiratesnbd.com/",
+      "country": "AE",
+      "sector": "payments"
+    },
+    {
+      "id": "fawry",
+      "name": {
+        "en": "Fawry",
+        "ar": "فوري"
+      },
+      "website": "https://www.fawry.com/",
+      "country": "EG",
+      "sector": "payments"
+    },
+    {
+      "id": "foodics",
+      "name": {
+        "en": "Foodics",
+        "ar": "فودكس"
+      },
+      "website": "https://www.foodics.com/",
+      "country": "SA",
+      "sector": "business-software"
+    },
+    {
+      "id": "humain",
+      "name": {
+        "en": "HUMAIN",
+        "ar": "هيوماين"
+      },
+      "country": "SA",
+      "huggingface": "humain-ai",
+      "sector": "general"
+    },
+    {
+      "id": "hyperpay",
+      "name": {
+        "en": "HyperPay",
+        "ar": "HyperPay"
+      },
+      "website": "https://www.hyperpay.com/",
+      "country": "SA",
+      "sector": "payments"
+    },
+    {
+      "id": "islamic-network",
+      "name": {
+        "en": "Islamic Network",
+        "ar": "Islamic Network"
+      },
+      "website": "https://islamic.network/",
+      "country": "GLOBAL",
+      "sector": "islamic"
+    },
+    {
+      "id": "ksaa",
+      "name": {
+        "en": "King Salman Global Academy for Arabic Language (KSAA)",
+        "ar": "مجمع الملك سلمان العالمي للغة العربية"
+      },
+      "website": "https://ksaa.gov.sa/",
+      "country": "SA",
+      "sector": "language-tech"
+    },
+    {
+      "id": "lean-technologies",
+      "name": {
+        "en": "Lean Technologies",
+        "ar": "Lean Technologies"
+      },
+      "website": "https://leantech.me/",
+      "country": "SA",
+      "sector": "payments"
+    },
+    {
+      "id": "mbzuai",
+      "name": {
+        "en": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+        "ar": "جامعة محمد بن زايد للذكاء الاصطناعي"
+      },
+      "country": "AE",
+      "huggingface": "MBZUAI",
+      "sector": "education"
+    },
+    {
+      "id": "meilisearch",
+      "name": {
+        "en": "Meilisearch",
+        "ar": "Meilisearch"
+      },
+      "website": "https://www.meilisearch.com/",
+      "country": "GLOBAL",
+      "github": "meilisearch",
+      "sector": "business-software"
+    },
+    {
+      "id": "moyasar",
+      "name": {
+        "en": "Moyasar",
+        "ar": "ميسر"
+      },
+      "website": "https://moyasar.com/",
+      "country": "SA",
+      "sector": "payments"
+    },
+    {
+      "id": "nbrain",
+      "name": {
+        "en": "NBrain",
+        "ar": "NBrain"
+      },
+      "website": "https://nbra.in/",
+      "country": "EG",
+      "github": "NBrain-Studio",
+      "sector": "business-software"
+    },
+    {
+      "id": "noon",
+      "name": {
+        "en": "noon",
+        "ar": "نون"
+      },
+      "country": "AE",
+      "sector": "ecommerce"
+    },
+    {
+      "id": "paymob",
+      "name": {
+        "en": "Paymob",
+        "ar": "Paymob"
+      },
+      "website": "https://paymob.com/",
+      "country": "EG",
+      "sector": "payments"
+    },
+    {
+      "id": "qcri",
+      "name": {
+        "en": "Qatar Computing Research Institute (QCRI)",
+        "ar": "معهد قطر لبحوث الحوسبة"
+      },
+      "website": "https://www.hbku.edu.qa/en/qcri",
+      "country": "QA",
+      "huggingface": "QCRI",
+      "sector": "general"
+    },
+    {
+      "id": "qoyod",
+      "name": {
+        "en": "Qoyod",
+        "ar": "قيود"
+      },
+      "website": "https://www.qoyod.com/",
+      "country": "SA",
+      "sector": "business-software"
+    },
+    {
+      "id": "quran-foundation",
+      "name": {
+        "en": "Quran Foundation",
+        "ar": "Quran Foundation"
+      },
+      "website": "https://quran.foundation/",
+      "country": "GLOBAL",
+      "github": "quran",
+      "sector": "islamic"
+    },
+    {
+      "id": "salla",
+      "name": {
+        "en": "Salla",
+        "ar": "سلة"
+      },
+      "website": "https://salla.com/",
+      "country": "SA",
+      "github": "SallaApp",
+      "sector": "ecommerce"
+    },
+    {
+      "id": "silma-ai",
+      "name": {
+        "en": "SILMA AI",
+        "ar": "SILMA AI"
+      },
+      "website": "https://silma.ai/",
+      "country": "SA",
+      "github": "silma-ai",
+      "huggingface": "silma-ai",
+      "sector": "language-tech"
+    },
+    {
+      "id": "stanford-crfm",
+      "name": {
+        "en": "Stanford CRFM",
+        "ar": "Stanford CRFM"
+      },
+      "website": "https://crfm.stanford.edu/",
+      "country": "GLOBAL",
+      "sector": "education"
+    },
+    {
+      "id": "stc",
+      "name": {
+        "en": "stc",
+        "ar": "stc"
+      },
+      "website": "https://www.stc.com.sa/",
+      "country": "SA",
+      "sector": "telecom"
+    },
+    {
+      "id": "stream",
+      "name": {
+        "en": "Stream",
+        "ar": "Stream"
+      },
+      "website": "https://streampay.sa/",
+      "country": "SA",
+      "sector": "payments"
+    },
+    {
+      "id": "tabby",
+      "name": {
+        "en": "Tabby",
+        "ar": "تابي"
+      },
+      "website": "https://tabby.ai/",
+      "country": "AE",
+      "sector": "payments"
+    },
+    {
+      "id": "tamara",
+      "name": {
+        "en": "Tamara",
+        "ar": "تمارا"
+      },
+      "website": "https://tamara.co/",
+      "country": "SA",
+      "sector": "payments"
+    },
+    {
+      "id": "tap-payments",
+      "name": {
+        "en": "Tap Payments",
+        "ar": "Tap Payments"
+      },
+      "website": "https://www.tap.company/",
+      "country": "KW",
+      "sector": "payments"
+    },
+    {
+      "id": "tarabut",
+      "name": {
+        "en": "Tarabut",
+        "ar": "Tarabut"
+      },
+      "website": "https://tarabut.com/",
+      "country": "BH",
+      "sector": "payments"
+    },
+    {
+      "id": "tii",
+      "name": {
+        "en": "Technology Innovation Institute (TII)",
+        "ar": "معهد الابتكار التكنولوجي"
+      },
+      "website": "https://www.tii.ae/",
+      "country": "AE",
+      "github": "tiiuae",
+      "huggingface": "tiiuae",
+      "sector": "general"
+    },
+    {
+      "id": "um6p-emines",
+      "name": {
+        "en": "UM6P EMINES",
+        "ar": "UM6P EMINES"
+      },
+      "website": "https://emines-ingenieur.org/",
+      "country": "MA",
+      "github": "UM6P-EMINES",
+      "sector": "education"
+    },
+    {
+      "id": "unifonic",
+      "name": {
+        "en": "Unifonic",
+        "ar": "Unifonic"
+      },
+      "website": "https://www.unifonic.com/",
+      "country": "SA",
+      "sector": "telecom"
+    },
+    {
+      "id": "wafeq",
+      "name": {
+        "en": "Wafeq",
+        "ar": "وافق"
+      },
+      "website": "https://www.wafeq.com/",
+      "country": "SA",
+      "sector": "business-software"
+    },
+    {
+      "id": "zid",
+      "name": {
+        "en": "Zid",
+        "ar": "زد"
+      },
+      "website": "https://zid.sa/",
+      "country": "SA",
+      "github": "zidsa",
+      "sector": "ecommerce"
+    }
+  ],
+  "taxonomy": {
+    "audiences": [
+      {
+        "id": "business",
+        "ar": "استخدم الذكاء الاصطناعي في عملك",
+        "en": "Use AI in my work",
+        "desc_ar": "مهارات وموصلات وخوادم MCP جاهزة للإضافة إلى Claude وChatGPT وغيرها من أدوات الذكاء الاصطناعي اليوم.",
+        "desc_en": "Ready skills, connectors and MCP servers you can add to Claude, ChatGPT and other AI tools today."
+      },
+      {
+        "id": "developer",
+        "ar": "طوّر البرمجيات",
+        "en": "Build software",
+        "desc_ar": "حزم وواجهات برمجة التطبيقات (API) وخوادم MCP لبناء منتجات تدعم العربية وجاهزة للوكلاء.",
+        "desc_en": "Packages, APIs and MCP servers to build Arabic-ready and agent-ready products."
+      },
+      {
+        "id": "researcher",
+        "ar": "طوّر النماذج واختبرها",
+        "en": "Build or test models",
+        "desc_ar": "نماذج ومجموعات بيانات ومعايير تقييم عربية لتدريب الذكاء الاصطناعي وتقييمه.",
+        "desc_en": "Arabic models, datasets and benchmarks for training and evaluating AI."
+      },
+      {
+        "id": "leader",
+        "ar": "جهّز شركتك للوكلاء",
+        "en": "Make my company agent-ready",
+        "desc_ar": "تعرّف على مدى جاهزية الشركات لوكلاء الذكاء الاصطناعي والخطوات التالية.",
+        "desc_en": "See how ready companies are for AI agents, and what to do next."
+      }
+    ],
+    "industries": [
+      {
+        "id": "ecommerce",
+        "ar": "التجارة الإلكترونية",
+        "en": "E-commerce"
+      },
+      {
+        "id": "payments",
+        "ar": "المدفوعات والتقنية المالية",
+        "en": "Payments and fintech"
+      },
+      {
+        "id": "marketing",
+        "ar": "التسويق والإعلان",
+        "en": "Marketing and advertising"
+      },
+      {
+        "id": "government",
+        "ar": "الحكومة والخدمات العامة",
+        "en": "Government and public services"
+      },
+      {
+        "id": "education",
+        "ar": "التعليم",
+        "en": "Education"
+      },
+      {
+        "id": "health",
+        "ar": "الصحة",
+        "en": "Health"
+      },
+      {
+        "id": "media",
+        "ar": "الإعلام والمحتوى",
+        "en": "Media and content"
+      },
+      {
+        "id": "islamic",
+        "ar": "المحتوى الإسلامي",
+        "en": "Islamic content"
+      },
+      {
+        "id": "business-software",
+        "ar": "برمجيات الأعمال والمحاسبة",
+        "en": "Business software and accounting"
+      },
+      {
+        "id": "telecom",
+        "ar": "الاتصالات والمراسلة",
+        "en": "Telecom and messaging"
+      },
+      {
+        "id": "language-tech",
+        "ar": "تقنيات اللغة العربية",
+        "en": "Arabic language technology"
+      },
+      {
+        "id": "general",
+        "ar": "جميع القطاعات",
+        "en": "All industries"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "write-arabic-content",
+        "ar": "اكتب محتوى عربيًا وحرّره",
+        "en": "Write and edit Arabic content"
+      },
+      {
+        "id": "translate",
+        "ar": "ترجم",
+        "en": "Translate"
+      },
+      {
+        "id": "run-online-store",
+        "ar": "أدِر متجرًا إلكترونيًا",
+        "en": "Run an online store"
+      },
+      {
+        "id": "take-payments",
+        "ar": "استقبل المدفوعات",
+        "en": "Take payments"
+      },
+      {
+        "id": "e-invoicing",
+        "ar": "أنشئ فواتير إلكترونية (ZATCA)",
+        "en": "Make e-invoices (ZATCA)"
+      },
+      {
+        "id": "manage-ads",
+        "ar": "أدِر الإعلانات والحملات",
+        "en": "Manage ads and campaigns"
+      },
+      {
+        "id": "customer-messaging",
+        "ar": "راسل العملاء",
+        "en": "Message customers"
+      },
+      {
+        "id": "search-arabic-text",
+        "ar": "ابحث في النصوص العربية",
+        "en": "Search Arabic text"
+      },
+      {
+        "id": "speech",
+        "ar": "عالج الكلام العربي",
+        "en": "Work with Arabic speech"
+      },
+      {
+        "id": "arabic-documents",
+        "ar": "أنشئ مستندات عربية وملفات PDF",
+        "en": "Make Arabic documents and PDFs"
+      },
+      {
+        "id": "rtl-interfaces",
+        "ar": "طوّر واجهات من اليمين إلى اليسار",
+        "en": "Build right-to-left interfaces"
+      },
+      {
+        "id": "analyze-arabic-text",
+        "ar": "حلّل النصوص العربية",
+        "en": "Analyze Arabic text"
+      },
+      {
+        "id": "chat-assistant",
+        "ar": "طوّر مساعد محادثة بالعربية",
+        "en": "Build an Arabic chat assistant"
+      },
+      {
+        "id": "train-models",
+        "ar": "درّب نماذج عربية",
+        "en": "Train Arabic models"
+      },
+      {
+        "id": "evaluate-models",
+        "ar": "قيّم نماذج عربية",
+        "en": "Evaluate Arabic models"
+      },
+      {
+        "id": "find-resources",
+        "ar": "اكتشف موارد إضافية",
+        "en": "Find more resources"
+      },
+      {
+        "id": "islamic-references",
+        "ar": "ابحث في القرآن والحديث",
+        "en": "Look up Quran and hadith"
+      },
+      {
+        "id": "open-data",
+        "ar": "استخدم البيانات العامة والمفتوحة",
+        "en": "Use public and open data"
+      }
+    ],
+    "works_with": [
+      {
+        "id": "claude",
+        "ar": "Claude",
+        "en": "Claude"
+      },
+      {
+        "id": "chatgpt",
+        "ar": "ChatGPT",
+        "en": "ChatGPT"
+      },
+      {
+        "id": "cursor",
+        "ar": "Cursor",
+        "en": "Cursor"
+      },
+      {
+        "id": "gemini",
+        "ar": "Gemini",
+        "en": "Gemini"
+      },
+      {
+        "id": "any-mcp-client",
+        "ar": "أي عميل MCP",
+        "en": "Any MCP client"
+      },
+      {
+        "id": "code",
+        "ar": "شيفرتك البرمجية",
+        "en": "Your own code"
+      }
+    ]
+  }
 }

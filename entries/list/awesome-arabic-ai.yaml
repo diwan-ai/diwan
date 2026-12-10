@@ -11,5 +11,8 @@ official: false
 license: Apache-2.0
 regions: [MENA]
 tags: [llm, speech, datasets]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [find-resources]
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -11,5 +11,9 @@ official: false
 license: LGPL-3.0
 regions: [GLOBAL]
 tags: [python, bidi, rtl, text-rendering]
+audience: [developer]
+industries: [language-tech]
+tasks: [rtl-interfaces, arabic-documents]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

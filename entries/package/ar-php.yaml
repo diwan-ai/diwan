@@ -11,5 +11,9 @@ official: false
 license: LGPL-3.0
 regions: [MENA]
 tags: [php, search, transliteration, text-rendering]
+audience: [developer]
+industries: [language-tech]
+tasks: [search-arabic-text, analyze-arabic-text]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

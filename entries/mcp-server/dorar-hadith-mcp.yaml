@@ -11,5 +11,12 @@ official: false
 license: MIT
 regions: [MENA]
 tags: [hadith, islamic, search]
+audience: [business, developer]
+industries: [islamic]
+tasks: [islamic-references]
+works_with: [any-mcp-client, claude]
+summary_plain:
+  en: "Lets your AI assistant search hadith on Dorar.net and show the source and grading of each hadith."
+  ar: "يتيح لمساعد الذكاء الاصطناعي البحث عن الأحاديث في Dorar.net وعرض مصدر كل حديث ودرجته."
 added: 2026-12-10
 last_checked: 2026-12-10

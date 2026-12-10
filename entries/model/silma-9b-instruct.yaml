@@ -11,5 +11,10 @@ official_evidence: https://huggingface.co/silma-ai
 license: Gemma
 regions: [SA]
 tags: [llm, open-weights]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant, write-arabic-content]
+works_with: [code]
+company: silma-ai
 added: 2026-12-10
 last_checked: 2026-12-10

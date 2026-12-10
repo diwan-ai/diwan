@@ -10,5 +10,10 @@ official: true
 official_evidence: https://huggingface.co/IFM
 regions: [AE]
 tags: [llm, open-weights, speech]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant, speech]
+works_with: [code]
+company: mbzuai
 added: 2026-12-10
 last_checked: 2026-12-10

@@ -11,5 +11,9 @@ official: false
 license: BSD-3-Clause
 regions: [MENA]
 tags: [nlp, python, normalization, text-cleaning]
+audience: [developer]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
 added: 2026-12-10
 last_checked: 2026-12-10

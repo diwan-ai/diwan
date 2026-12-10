@@ -12,5 +12,13 @@ official_evidence: https://github.com/quran
 license: QFGPL-1.0
 regions: [MENA]
 tags: [quran, islamic, tafsir, morphology]
+audience: [business, developer]
+industries: [islamic]
+tasks: [islamic-references, search-arabic-text]
+works_with: [any-mcp-client, claude, chatgpt]
+company: quran-foundation
+summary_plain:
+  en: "Lets your AI assistant read and search the Quran, with translations and tafsir from Quran.com."
+  ar: "يتيح لمساعد الذكاء الاصطناعي قراءة القرآن والبحث فيه، مع ترجمات معانيه وتفسيره من Quran.com."
 added: 2026-12-10
 last_checked: 2026-12-10

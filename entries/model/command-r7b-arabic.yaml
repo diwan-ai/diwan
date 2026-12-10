@@ -11,5 +11,10 @@ official_evidence: https://huggingface.co/CohereLabs
 license: CC-BY-NC-4.0
 regions: [MENA]
 tags: [llm, open-weights, rag]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant, search-arabic-text]
+works_with: [code]
+company: cohere
 added: 2026-12-10
 last_checked: 2026-12-10

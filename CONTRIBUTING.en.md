@@ -28,6 +28,23 @@ Set `official: true` only when the owner published the resource on its own domai
 4. Run `npm install` then `npm run build`. Fix any error it prints.
 5. Open one pull request per entry.
 
+## Who it is for: audience, industry, task, tool and company
+
+Every entry has these fields. The ids come from the fixed lists in [taxonomy.json](taxonomy.json). The build fails when an id is not in the list. To add a new id, open a separate pull request that changes `taxonomy.json`.
+
+| Field | Required | What to write |
+|---|---|---|
+| `audience` | yes | Who it is for: `business` (ready to add to Claude, ChatGPT or other AI tools), `developer` (packages, APIs, SDKs), `researcher` (models, datasets, benchmarks), `leader` (company readiness). One or more. |
+| `industries` | yes | One or more industry ids. Use `general` when it is not for one industry, and `language-tech` for Arabic language tools. |
+| `tasks` | yes | One to four task ids: what it helps you do. |
+| `works_with` | no | Tool ids, such as `claude`, `chatgpt`, `cursor`, `any-mcp-client` or `code`. Only name a tool when the entry's own docs name it. |
+| `company` | no | The id of the publisher's file in `companies/`. Only for organisations, never for one person. |
+| `summary_plain` | when `audience` has `business` | One plain sentence (20 to 160 characters) in `en` and `ar`: what it does for you, with no technical words. |
+
+### Company records
+
+Each company is one file: `companies/<id>.yaml`. It follows `schema/company.schema.json`: `id`, `name` (`en` and `ar`; use the Arabic name only when the company uses one in public, else repeat the Latin name), `country`, `sector` (an industry id), and optional `website` (only when you checked that it loads), `github`, `huggingface` and `logo`.
+
 ## Review others
 
 Please review at least one other open pull request when you open yours. Shared review keeps Diwan fast and fair.
