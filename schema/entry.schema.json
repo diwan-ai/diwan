@@ -24,6 +24,7 @@
     "official": { "type": "boolean", "description": "true only when the resource is published by its owner (its own domain or org), shown in official_evidence" },
     "official_evidence": { "type": "string", "format": "uri", "pattern": "^https://" },
     "license": { "type": "string" },
+    "logo": { "type": "string", "format": "uri", "pattern": "^https://", "description": "optional: a direct https link to the publisher's logo image; the site finds one itself when this is missing" },
     "regions": { "type": "array", "minItems": 1, "items": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD"] } },
     "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "maxItems": 8 },
     "added": { "type": "string", "format": "date" },
