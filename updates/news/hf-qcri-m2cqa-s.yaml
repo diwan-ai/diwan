@@ -8,7 +8,7 @@ company: qcri
 version: M2CQA-S
 url: https://huggingface.co/datasets/QCRI/M2CQA-S
 summary:
-  ar: "مجموعة بيانات جديدة باسم QCRI/M2CQA-S على Hugging Face، موسومة بالعربية."
+  ar: "مجموعة بيانات جديدة باسم QCRI/M2CQA-S على Hugging Face، وتحمل وسم اللغة العربية."
   en: New dataset QCRI/M2CQA-S on Hugging Face, tagged Arabic.
 origin: robot
 source: hf-qcri

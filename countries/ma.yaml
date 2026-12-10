@@ -5,7 +5,7 @@ name:
   en: Morocco
 region: maghreb
 summary:
-  ar: أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030»، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للهجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).
+  ar: أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030» (Maroc IA 2030)، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للدارجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).
   en: Morocco's national AI roadmap 'Maroc IA 2030' (also 'AI Made in Morocco'), part of Digital Morocco 2030, was launched in January 2026 after the first National AI Assises in July 2025. The ministry for digital transition now carries AI in its name and has released Darija language tools with Mistral AI and an agentic assistant for administrative procedures (Idarati AI).
 strategy_status: announced
 strategy:
@@ -53,7 +53,7 @@ laws:
     url: https://adala.justice.gov.ma/api/uploads/2024/04/30/Protection%20des%20personnes%20physiques-1714464099884.pdf
 national_models:
   - name:
-      ar: نموذج تصنيف للتعرف على اللهجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)
+      ar: نموذج تصنيف للتعرّف على الدارجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)
       en: Darija language identification classifier and Voxtral Darija speech recognition (Ministry with Mistral AI)
     url: https://www.mmsp.gov.ma/fr/actualites/le-minist%C3%A8re-de-la-transition-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-du-royaume-du-maroc-et-mistral-ai-annoncent-les-premi%C3%A8res-briques-d%E2%80%99ia-d%C3%A9velopp%C3%A9es-dans-le-cadre-de-leur-partenariat
 open_data:
@@ -67,7 +67,7 @@ initiatives:
       en: Idarati AI agentic assistant for administrative procedures, sovereign AI marketplace and JAZARI institutes network
     url: https://maroc.ma/en/news/morocco-moves-ai-strategy-implementation-targets-mad-100-bln-gdp-value-2030
   - title:
-      ar: أولى المكونات الأساسية للذكاء الاصطناعي باللهجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)
+      ar: أولى المكونات الأساسية للذكاء الاصطناعي بالدارجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)
       en: First Darija AI building blocks with Mistral AI (Sept 2026)
     url: https://www.maroc.ma/fr/actualites/le-ministere-de-la-transition-numerique-et-mistral-annoncent-les-premieres-briques-dia-developpees
   - title:

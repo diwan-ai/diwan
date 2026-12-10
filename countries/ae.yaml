@@ -107,7 +107,7 @@ national_models:
     entry: jais
 open_data:
   name:
-    ar: بيانات، منصة البيانات المفتوحة لدولة الإمارات
+    ar: «بيانات» (Bayanat)، منصة البيانات المفتوحة لدولة الإمارات
     en: Bayanat, the UAE Open Data Portal
   url: https://bayanat.ae/en
 initiatives:

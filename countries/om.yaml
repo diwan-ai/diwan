@@ -5,7 +5,7 @@ name:
   en: Oman
 region: gcc
 summary:
-  ar: تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني Mu'een في 2025.
+  ar: تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني «مُعين» (Mu'een) في 2025.
   en: Oman's Ministry of Transport, Communications and IT (MTCIT) runs the National Programme for AI and Advanced Digital Technologies (an upgrade of the 2022 executive programme) and issued a General Policy for the Safe and Ethical Use of AI Systems. The Personal Data Protection Law (Royal Decree 6/2022) was amended in 2026, and MTCIT launched the national LLM Mu'een in 2025.
 strategy_status: published
 strategy:
@@ -47,7 +47,7 @@ laws:
     url: https://www.mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291
 national_models:
   - name:
-      ar: Mu'een (نموذج لغوي كبير وطني، MTCIT)
+      ar: مُعين (Mu'een)، نموذج لغوي كبير وطني (MTCIT)
       en: Mu'een (national LLM, MTCIT)
     url: https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched
 initiatives:

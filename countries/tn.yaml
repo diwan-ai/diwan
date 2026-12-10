@@ -45,7 +45,7 @@ open_data:
   url: https://www.data.gov.tn/
 initiatives:
   - title:
-      ar: "تطبيق خدمات: أكثر من 40 خدمة إدارية باستخدام الهوية الرقمية على الجوال (أُعلن عنه في أغسطس 2026)"
+      ar: "تطبيق «خدمات» (Khadamet): أكثر من 40 خدمة إدارية بالهوية الرقمية عبر الجوال (Mobile ID) (أُعلن عنه في أغسطس 2026)"
       en: "Khadamet app: more than 40 administrative services with Mobile ID (announced Aug 2026)"
     url: https://pm.gov.tn/en/node/3140
 sources_checked: 2026-12-10

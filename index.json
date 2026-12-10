@@ -6015,14 +6015,14 @@
         "id": "rss-nbrain-podcast-ep-3",
         "kind": "company-update",
         "title": {
-          "ar": "الحلقة 03: ويب وكلاء الذكاء الاصطناعي — إطلاق خدمات الامتثال لمتطلبات ZATCA السعودية عبر بروتوكول سياق النموذج (MCP) وWebMCP",
+          "ar": "الحلقة 03: ويب الوكلاء — إتاحة خدمات ZATCA السعودية عبر بروتوكول سياق النموذج (MCP) وWebMCP",
           "en": "Ep 03: The Agentic Web — Shipping Saudi ZATCA on Model Context Protocol (MCP) & WebMCP"
         },
         "date": "2026-12-05",
         "company": "nbrain",
         "url": "https://nbra.in/podcast#ep-3",
         "summary": {
-          "ar": "كيف حوّل NBrain (nbra.in) والمهندس Nadeem Badr الامتثال لمتطلبات ZATCA السعودية إلى بنية تحتية عاملة عبر بروتوكول سياق النموذج (MCP) وWebMCP في Chrome، لتستخدمها وكلاء الذكاء الاصطناعي المستقلة.",
+          "ar": "كيف حوّل NBrain (nbra.in) والمهندس Nadeem Badr الامتثال لمتطلبات ZATCA السعودية إلى بنية تحتية تعمل فعليًا عبر بروتوكول سياق النموذج (MCP) وWebMCP في Chrome، ليستخدمها وكلاء الذكاء الاصطناعي المستقلون.",
           "en": "How NBrain (nbra.in) & Eng. Nadeem Badr turned Saudi ZATCA compliance into live Model Context Protocol (MCP) and Chrome WebMCP infrastructure for autonomous AI agents."
         },
         "origin": "robot",
@@ -6333,7 +6333,7 @@
         "version": "M2CQA-S",
         "url": "https://huggingface.co/datasets/QCRI/M2CQA-S",
         "summary": {
-          "ar": "مجموعة بيانات جديدة باسم QCRI/M2CQA-S على Hugging Face، موسومة بالعربية.",
+          "ar": "مجموعة بيانات جديدة باسم QCRI/M2CQA-S على Hugging Face، وتحمل وسم اللغة العربية.",
           "en": "New dataset QCRI/M2CQA-S on Hugging Face, tagged Arabic."
         },
         "origin": "robot",
@@ -6563,7 +6563,7 @@
       ],
       "open_data": {
         "name": {
-          "ar": "بيانات، منصة البيانات المفتوحة لدولة الإمارات",
+          "ar": "«بيانات» (Bayanat)، منصة البيانات المفتوحة لدولة الإمارات",
           "en": "Bayanat, the UAE Open Data Portal"
         },
         "url": "https://bayanat.ae/en"
@@ -6703,7 +6703,7 @@
       },
       "region": "horn",
       "summary": {
-        "ar": "عرضت جيبوتي أول استراتيجية وطنية للذكاء الاصطناعي (SNIA 2026-2030) خلال منتداها الوطني الأول للذكاء الاصطناعي في سبتمبر 2026، الذي نظمته الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار بدعم من اليونسكو والإسكوا. ولا يوجد حتى الآن قانون خاص بالذكاء الاصطناعي، فيما ينظم القانون الرقمي شؤون البيانات.",
+        "ar": "عرضت جيبوتي أول استراتيجية وطنية للذكاء الاصطناعي (SNIA 2026-2030) خلال منتداها الوطني الأول للذكاء الاصطناعي في سبتمبر 2026، الذي نظمته الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار بدعم من اليونسكو والإسكوا. ولا يوجد حتى الآن قانون خاص بالذكاء الاصطناعي، فيما تتناول مدوّنةٌ رقمية (Digital Code) شؤون البيانات.",
         "en": "Djibouti presented its first National AI Strategy (SNIA 2026-2030) at its first national AI forum in September 2026, organized by the Ministry Delegate for the Digital Economy and Innovation with UNESCO and ESCWA support. There is no AI-specific law yet; a Digital Code covers data."
       },
       "strategy_status": "announced",
@@ -6715,7 +6715,7 @@
           },
           "year": 2026,
           "publisher": {
-            "ar": "الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار (MDENI) (نقلًا عن صحيفة الأمة الحكومية اليومية)",
+            "ar": "الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار (MDENI) (نقلًا عن La Nation، الصحيفة اليومية الحكومية)",
             "en": "Ministry Delegate for the Digital Economy and Innovation (MDENI) (reported by La Nation, state daily)"
           },
           "url": "https://www.lanation.dj/premier-forum-national-sur-lintelligence-artificielle-djibouti-devoile-sa-strategie-nationale-2026-2030/",
@@ -6945,7 +6945,7 @@
       "initiatives": [
         {
           "title": {
-            "ar": "إطلاق النموذج اللغوي الكبير الوطني Karnak في قمة «عالم الذكاء الاصطناعي» للشرق الأوسط وأفريقيا في مصر (فبراير 2026)",
+            "ar": "إطلاق النموذج اللغوي الكبير الوطني Karnak في معرض Ai Everything MEA Egypt (فبراير 2026)",
             "en": "Karnak national LLM launch at Ai Everything MEA Egypt (Feb 2026)"
           },
           "url": "https://itida.gov.eg/English/PressReleases/Pages/egypt-national-ai-karnak-llm-launch-Ai-Everything-MEA-2026.aspx"
@@ -7030,14 +7030,14 @@
       },
       "region": "levant",
       "summary": {
-        "ar": "تتولى وزارة الاقتصاد الرقمي والريادة (MoDEE) في الأردن قيادة سياسات الذكاء الاصطناعي. وفي 2022، طرحت للاستشارة العامة مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية للأعوام 2023-2027، ومسودة ميثاق وطني لأخلاقيات الذكاء الاصطناعي.",
+        "ar": "تتولى وزارة الاقتصاد الرقمي والريادة (MoDEE) في الأردن قيادة سياسات الذكاء الاصطناعي. وفي 2022، طرحت للتشاور العام مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية للأعوام 2023-2027، ومسودة ميثاق وطني لأخلاقيات الذكاء الاصطناعي.",
         "en": "Jordan's Ministry of Digital Economy and Entrepreneurship (MoDEE) leads AI policy. In 2022 it put a draft AI Strategy and Implementation Plan 2023-2027 and a draft national charter on AI ethics to public consultation."
       },
       "strategy_status": "announced",
       "strategy": [
         {
           "title": {
-            "ar": "مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية 2023-2027، المطروحة للاستشارة العامة (خبر على البوابة الحكومية)",
+            "ar": "مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية 2023-2027، المطروحة للتشاور العام (خبر على البوابة الحكومية)",
             "en": "Draft AI Strategy and Implementation Plan 2023-2027, put to public consultation (government portal news)"
           },
           "year": 2022,
@@ -7279,7 +7279,7 @@
       "initiatives": [
         {
           "title": {
-            "ar": "NUMŪ، البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي (يشمل «مليون خبير أوامر»)",
+            "ar": "NUMŪ، البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي (يشمل مبادرة «مليون كاتب أوامر» One Million Prompters)",
             "en": "NUMŪ, National Digital & AI Training Program (incl. 'One Million Prompters')"
           },
           "url": "https://www.mitai.gov.lb/numu"
@@ -7303,7 +7303,7 @@
       },
       "region": "maghreb",
       "summary": {
-        "ar": "توجد في ليبيا حكومات متنافسة. واعتمدت حكومة الوحدة الوطنية، ومقرها طرابلس، الاستراتيجية الوطنية للذكاء الاصطناعي (2026-2030) والميثاق الوطني لأخلاقيات الذكاء الاصطناعي في 1 يونيو 2026. وأعدّت الهيئة العامة للمعلومات الاستراتيجية، التي تستهدف استخدام الذكاء الاصطناعي في 80% من الجهات الحكومية وأتمتة 50% من المعاملات الحكومية.",
+        "ar": "توجد في ليبيا حكومات متنافسة. واعتمدت حكومة الوحدة الوطنية، ومقرها طرابلس، الاستراتيجية الوطنية للذكاء الاصطناعي (2026-2030) والميثاق الوطني لأخلاقيات الذكاء الاصطناعي في 1 يونيو 2026. وقد أعدّت الهيئةُ العامة للمعلومات هذه الاستراتيجيةَ، وهي تستهدف استخدام الذكاء الاصطناعي في 80% من الجهات الحكومية وأتمتة 50% من المعاملات الحكومية.",
         "en": "Libya has rival governments. The Tripoli-based Government of National Unity adopted a National AI Strategy (2026-2030) and a National Charter for AI Ethics on 1 June 2026; the General Information Authority prepared the strategy. Its targets include AI use in 80% of government entities and 50% of government transactions automated."
       },
       "strategy_status": "published",
@@ -7397,7 +7397,7 @@
       },
       "region": "maghreb",
       "summary": {
-        "ar": "أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030»، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للهجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).",
+        "ar": "أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030» (Maroc IA 2030)، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للدارجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).",
         "en": "Morocco's national AI roadmap 'Maroc IA 2030' (also 'AI Made in Morocco'), part of Digital Morocco 2030, was launched in January 2026 after the first National AI Assises in July 2025. The ministry for digital transition now carries AI in its name and has released Darija language tools with Mistral AI and an agentic assistant for administrative procedures (Idarati AI)."
       },
       "strategy_status": "announced",
@@ -7469,7 +7469,7 @@
       "national_models": [
         {
           "name": {
-            "ar": "نموذج تصنيف للتعرف على اللهجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)",
+            "ar": "نموذج تصنيف للتعرّف على الدارجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)",
             "en": "Darija language identification classifier and Voxtral Darija speech recognition (Ministry with Mistral AI)"
           },
           "url": "https://www.mmsp.gov.ma/fr/actualites/le-minist%C3%A8re-de-la-transition-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-du-royaume-du-maroc-et-mistral-ai-annoncent-les-premi%C3%A8res-briques-d%E2%80%99ia-d%C3%A9velopp%C3%A9es-dans-le-cadre-de-leur-partenariat"
@@ -7492,7 +7492,7 @@
         },
         {
           "title": {
-            "ar": "أولى المكونات الأساسية للذكاء الاصطناعي باللهجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)",
+            "ar": "أولى المكونات الأساسية للذكاء الاصطناعي بالدارجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)",
             "en": "First Darija AI building blocks with Mistral AI (Sept 2026)"
           },
           "url": "https://www.maroc.ma/fr/actualites/le-ministere-de-la-transition-numerique-et-mistral-annoncent-les-premieres-briques-dia-developpees"
@@ -7592,7 +7592,7 @@
       },
       "region": "gcc",
       "summary": {
-        "ar": "تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني Mu'een في 2025.",
+        "ar": "تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني «مُعين» (Mu'een) في 2025.",
         "en": "Oman's Ministry of Transport, Communications and IT (MTCIT) runs the National Programme for AI and Advanced Digital Technologies (an upgrade of the 2022 executive programme) and issued a General Policy for the Safe and Ethical Use of AI Systems. The Personal Data Protection Law (Royal Decree 6/2022) was amended in 2026, and MTCIT launched the national LLM Mu'een in 2025."
       },
       "strategy_status": "published",
@@ -7656,7 +7656,7 @@
       "national_models": [
         {
           "name": {
-            "ar": "Mu'een (نموذج لغوي كبير وطني، MTCIT)",
+            "ar": "مُعين (Mu'een)، نموذج لغوي كبير وطني (MTCIT)",
             "en": "Mu'een (national LLM, MTCIT)"
           },
           "url": "https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched"
@@ -7725,7 +7725,7 @@
       },
       "region": "gcc",
       "summary": {
-        "ar": "نشر معهد قطر لبحوث الحوسبة (QCRI)، التابع لجامعة حمد بن خليفة، الاستراتيجية الوطنية للذكاء الاصطناعي في قطر في 2019. وتتولى لجنة الذكاء الاصطناعي التابعة لوزارة الاتصالات وتكنولوجيا المعلومات (MCIT) قيادة تنفيذها منذ 2021. وينظّم القانون رقم 13 لسنة 2016 حماية البيانات الشخصية، وتتولى الوكالة الوطنية للأمن السيبراني إنفاذه. ويصدر المعهد النموذج العربي Fanar.",
+        "ar": "نشر معهد قطر لبحوث الحوسبة (QCRI)، التابع لجامعة حمد بن خليفة، الاستراتيجية الوطنية للذكاء الاصطناعي في قطر في 2019. وتتولى لجنة الذكاء الاصطناعي التابعة لوزارة الاتصالات وتكنولوجيا المعلومات (MCIT) قيادة تنفيذها منذ 2021. وينظّم القانون رقم 13 لسنة 2016 حماية البيانات الشخصية، وتتولى الوكالة الوطنية للأمن السيبراني إنفاذه. وينشر المعهد النموذج العربي «فنار» (Fanar).",
         "en": "Qatar's National AI Strategy was published in 2019 by QCRI (Hamad Bin Khalifa University), and an AI Committee under MCIT has led implementation since 2021. Personal data is covered by Law No. 13 of 2016, enforced by the National Cyber Security Agency, and QCRI publishes the Arabic model Fanar."
       },
       "strategy_status": "published",
@@ -8192,7 +8192,7 @@
       "initiatives": [
         {
           "title": {
-            "ar": "تطبيق خدمات: أكثر من 40 خدمة إدارية باستخدام الهوية الرقمية على الجوال (أُعلن عنه في أغسطس 2026)",
+            "ar": "تطبيق «خدمات» (Khadamet): أكثر من 40 خدمة إدارية بالهوية الرقمية عبر الجوال (Mobile ID) (أُعلن عنه في أغسطس 2026)",
             "en": "Khadamet app: more than 40 administrative services with Mobile ID (announced Aug 2026)"
           },
           "url": "https://pm.gov.tn/en/node/3140"

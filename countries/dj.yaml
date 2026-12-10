@@ -5,7 +5,7 @@ name:
   en: Djibouti
 region: horn
 summary:
-  ar: عرضت جيبوتي أول استراتيجية وطنية للذكاء الاصطناعي (SNIA 2026-2030) خلال منتداها الوطني الأول للذكاء الاصطناعي في سبتمبر 2026، الذي نظمته الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار بدعم من اليونسكو والإسكوا. ولا يوجد حتى الآن قانون خاص بالذكاء الاصطناعي، فيما ينظم القانون الرقمي شؤون البيانات.
+  ar: عرضت جيبوتي أول استراتيجية وطنية للذكاء الاصطناعي (SNIA 2026-2030) خلال منتداها الوطني الأول للذكاء الاصطناعي في سبتمبر 2026، الذي نظمته الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار بدعم من اليونسكو والإسكوا. ولا يوجد حتى الآن قانون خاص بالذكاء الاصطناعي، فيما تتناول مدوّنةٌ رقمية (Digital Code) شؤون البيانات.
   en: Djibouti presented its first National AI Strategy (SNIA 2026-2030) at its first national AI forum in September 2026, organized by the Ministry Delegate for the Digital Economy and Innovation with UNESCO and ESCWA support. There is no AI-specific law yet; a Digital Code covers data.
 strategy_status: announced
 strategy:
@@ -14,7 +14,7 @@ strategy:
       en: Stratégie nationale d'intelligence artificielle (SNIA) 2026-2030
     year: 2026
     publisher:
-      ar: الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار (MDENI) (نقلًا عن صحيفة الأمة الحكومية اليومية)
+      ar: الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار (MDENI) (نقلًا عن La Nation، الصحيفة اليومية الحكومية)
       en: Ministry Delegate for the Digital Economy and Innovation (MDENI) (reported by La Nation, state daily)
     url: https://www.lanation.dj/premier-forum-national-sur-lintelligence-artificielle-djibouti-devoile-sa-strategie-nationale-2026-2030/
     lang:
