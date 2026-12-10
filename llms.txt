@@ -139,6 +139,7 @@
 - 2026-12-05: [MBZUAI IFM releases Uno-Plus speed-up adapters for K2-Horizon](https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus)
 - 2026-12-05: [NBrain releases an Arabic deterministic RAG MCP server](https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases/tag/v1.0.0)
 - 2026-12-05: [NBrain ZATCA MCP server v1.1.0](https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0)
+- 2026-12-05: [Ep 03: The Agentic Web — Shipping Saudi ZATCA on Model Context Protocol (MCP) & WebMCP](https://nbra.in/podcast#ep-3)
 - 2026-12-04: [ArabyBot MCP server in the official registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.arabybot%2Farabybot/versions)
 - 2026-12-04: [Cohere Transcribe 2 open-weight speech model, with Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
 - 2026-11-26: [QCRI codebadger MCP server v0.9.1-beta (security release)](https://github.com/qcri/codebadger/releases/tag/v0.9.1-beta)
@@ -152,8 +153,10 @@
 - 2026-11-09: [Arabic copywriting agent skill v1.0.0](https://github.com/Al-mudather/arabic-copywriting/releases/tag/v1.0.0)
 - 2026-11-08: [Salla publishes its merchant MCP server to the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.salla%2Fmerchant/versions)
 - 2026-10-24: [uae-einvoice-mcp v0.2.2](https://github.com/mirzaabubakr/uae-einvoice-mcp/releases/tag/v0.2.2)
+- 2026-10-23: [CAMeL Lab, NYU Abu Dhabi publishes BAREC-X on Hugging Face](https://huggingface.co/datasets/CAMeL-Lab/BAREC-X)
 - 2026-10-20: [MCP-Dubai v0.4.0: 29 new tools](https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.4.0)
 - 2026-10-16: [Jais Voice 1.2.0: local voice dictation and agent for macOS](https://github.com/ifm-ai/JaisVoice/releases/tag/v1.2.0)
+- 2026-10-09: [QCRI publishes M2CQA-S on Hugging Face](https://huggingface.co/datasets/QCRI/M2CQA-S)
 - 2026-10-01: [QCRI publishes AraMega-SSum for Arabic speech LLMs](https://huggingface.co/datasets/QCRI/AraMega-SSum)
 
 ## Events

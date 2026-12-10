@@ -1,0 +1,15 @@
+id: hf-camel-lab-barec-x
+kind: release
+title:
+  ar: ""
+  en: CAMeL Lab, NYU Abu Dhabi publishes BAREC-X on Hugging Face
+date: 2026-10-23
+company: camel-lab
+version: BAREC-X
+url: https://huggingface.co/datasets/CAMeL-Lab/BAREC-X
+summary:
+  ar: ""
+  en: New dataset CAMeL-Lab/BAREC-X on Hugging Face, tagged Arabic.
+origin: robot
+source: hf-camel-lab
+checked: 2026-12-10

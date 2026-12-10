@@ -1,0 +1,15 @@
+id: hf-qcri-m2cqa-s
+kind: release
+title:
+  ar: ""
+  en: QCRI publishes M2CQA-S on Hugging Face
+date: 2026-10-09
+company: qcri
+version: M2CQA-S
+url: https://huggingface.co/datasets/QCRI/M2CQA-S
+summary:
+  ar: ""
+  en: New dataset QCRI/M2CQA-S on Hugging Face, tagged Arabic.
+origin: robot
+source: hf-qcri
+checked: 2026-12-10

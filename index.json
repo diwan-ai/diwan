@@ -4610,6 +4610,24 @@
         "checked": "2026-12-10"
       },
       {
+        "id": "rss-nbrain-podcast-ep-3",
+        "kind": "company-update",
+        "title": {
+          "ar": "",
+          "en": "Ep 03: The Agentic Web — Shipping Saudi ZATCA on Model Context Protocol (MCP) & WebMCP"
+        },
+        "date": "2026-12-05",
+        "company": "nbrain",
+        "url": "https://nbra.in/podcast#ep-3",
+        "summary": {
+          "ar": "",
+          "en": "How NBrain (nbra.in) & Eng. Nadeem Badr turned Saudi ZATCA compliance into live Model Context Protocol (MCP) and Chrome WebMCP infrastructure for autonomous AI agents."
+        },
+        "origin": "robot",
+        "source": "rss-nbrain",
+        "checked": "2026-12-10"
+      },
+      {
         "id": "arabybot-mcp-registry",
         "kind": "release",
         "title": {
@@ -4845,6 +4863,25 @@
         "checked": "2026-12-10"
       },
       {
+        "id": "hf-camel-lab-barec-x",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "CAMeL Lab, NYU Abu Dhabi publishes BAREC-X on Hugging Face"
+        },
+        "date": "2026-10-23",
+        "company": "camel-lab",
+        "version": "BAREC-X",
+        "url": "https://huggingface.co/datasets/CAMeL-Lab/BAREC-X",
+        "summary": {
+          "ar": "",
+          "en": "New dataset CAMeL-Lab/BAREC-X on Hugging Face, tagged Arabic."
+        },
+        "origin": "robot",
+        "source": "hf-camel-lab",
+        "checked": "2026-12-10"
+      },
+      {
         "id": "mcp-dubai-0-4-0",
         "kind": "release",
         "title": {
@@ -4879,6 +4916,25 @@
         },
         "origin": "seed",
         "source": "gh-ifm-ai-jaisvoice",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "hf-qcri-m2cqa-s",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "QCRI publishes M2CQA-S on Hugging Face"
+        },
+        "date": "2026-10-09",
+        "company": "qcri",
+        "version": "M2CQA-S",
+        "url": "https://huggingface.co/datasets/QCRI/M2CQA-S",
+        "summary": {
+          "ar": "",
+          "en": "New dataset QCRI/M2CQA-S on Hugging Face, tagged Arabic."
+        },
+        "origin": "robot",
+        "source": "hf-qcri",
         "checked": "2026-12-10"
       },
       {
