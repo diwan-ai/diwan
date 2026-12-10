@@ -4,10 +4,11 @@ name: "Stream MCP Server"
 summary:
   en: "Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds."
   ar: "خادم MCP رسمي مستضاف من Stream، وهي منصة دفع سعودية، لإدارة روابط الدفع والعملاء والمنتجات والفواتير وعمليات استرداد المدفوعات."
-url: https://docs.streampay.sa/docs/guides/mcp-server
+url: https://docs.streampay.sa/mcp-server/
 publisher: "Stream (streampay.sa)"
 official: true
-official_evidence: https://docs.streampay.sa/docs/guides/mcp-server
+official_evidence: https://docs.streampay.sa/mcp-server/
+logo: https://streampay.sa/favicon.ico
 regions: [SA]
 tags: [payments, fintech, official-mcp]
 audience: [business, developer]

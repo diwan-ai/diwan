@@ -201,4 +201,5 @@ for (const [name, body] of Object.entries(files)) {
   if (!check && !same) writeFileSync(path, body);
 }
 if (stale) process.exit(1);
-console.log(`${entries.length} entries, ${companies.length} companies, ${updates.events.length} events, ${updates.communities.length} communities and ${updates.news.length} news items OK${check ? "" : ", files written"}`);
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+console.log(`${plural(entries.length, "entry", "entries")}, ${plural(companies.length, "company", "companies")}, ${plural(updates.events.length, "event", "events")}, ${plural(updates.communities.length, "community", "communities")} and ${plural(updates.news.length, "news item", "news items")} OK${check ? "" : ", files written"}`);

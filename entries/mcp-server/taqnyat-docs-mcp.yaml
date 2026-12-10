@@ -11,6 +11,7 @@ url: https://docs.taqnyat.sa/llms.txt
 publisher: "Taqnyat"
 official: true
 official_evidence: https://docs.taqnyat.sa/llms.txt
+logo: https://taqnyat.sa/assets/images/icon.ico
 regions: [SA]
 tags: [whatsapp, sms, docs-mcp]
 audience: [developer]
