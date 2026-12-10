@@ -1,14 +1,15 @@
 id: rss-nbrain-podcast-ep-3
 kind: company-update
 title:
-  ar: ""
+  ar: "الحلقة 03: ويب وكلاء الذكاء الاصطناعي — إطلاق خدمات الامتثال لمتطلبات ZATCA السعودية عبر بروتوكول سياق النموذج (MCP) وWebMCP"
   en: "Ep 03: The Agentic Web — Shipping Saudi ZATCA on Model Context Protocol (MCP) & WebMCP"
 date: 2026-12-05
 company: nbrain
 url: https://nbra.in/podcast#ep-3
 summary:
-  ar: ""
+  ar: "كيف حوّل NBrain (nbra.in) والمهندس Nadeem Badr الامتثال لمتطلبات ZATCA السعودية إلى بنية تحتية عاملة عبر بروتوكول سياق النموذج (MCP) وWebMCP في Chrome، لتستخدمها وكلاء الذكاء الاصطناعي المستقلة."
   en: How NBrain (nbra.in) & Eng. Nadeem Badr turned Saudi ZATCA compliance into live Model Context Protocol (MCP) and Chrome WebMCP infrastructure for autonomous AI agents.
 origin: robot
 source: rss-nbrain
 checked: 2026-12-10
+ar_machine: true
