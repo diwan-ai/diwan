@@ -1,0 +1,24 @@
+id: kwtsms-mcp
+type: mcp-server
+name: "kwtSMS MCP"
+summary:
+  en: "kwtSMS's official MCP server: AI assistants send SMS in Kuwait and check balance, Sender IDs and coverage. Test mode by default; needs a kwtSMS account."
+  ar: "خادم MCP رسمي من kwtSMS يتيح لمساعدي الذكاء الاصطناعي إرسال رسائل نصية في الكويت والتحقق من الرصيد ومعرّفات المرسِل والتغطية؛ يعمل بوضع الاختبار افتراضيًا ويتطلب حساب kwtSMS."
+summary_plain:
+  en: "Lets your AI assistant send text messages from your kwtSMS account and check your balance."
+  ar: "يتيح لمساعدك بالذكاء الاصطناعي إرسال رسائل نصية من حسابك في kwtSMS والتحقق من رصيدك."
+url: https://mcp.kwtsms.com/
+repo: kwtsms/kwtsms-mcp
+publisher: "kwtSMS"
+official: true
+official_evidence: https://mcp.kwtsms.com/
+license: "MIT"
+company: kwtsms
+regions: [KW]
+tags: [sms, messaging, mcp]
+audience: [business, developer]
+industries: [telecom]
+tasks: [customer-messaging]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

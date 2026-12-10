@@ -1,0 +1,20 @@
+id: voxtral-mini-realtime-arabic
+type: model
+name: "Voxtral Mini 4B Realtime Arabic"
+summary:
+  en: "A streaming speech-to-text model for Modern Standard Arabic and Arabic dialects, made by Mistral AI with Morocco's digital ministry (MTNRA)."
+  ar: "نموذج يحوّل الكلام إلى نص لحظيًا بالعربية الفصحى ولهجاتها، طوّرته Mistral AI بالتعاون مع وزارة الانتقال الرقمي وإصلاح الإدارة المغربية (MTNRA)."
+url: https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic
+publisher: "Mistral AI"
+official: true
+official_evidence: https://huggingface.co/mistralai
+license: "Apache-2.0"
+company: mistral-ai
+regions: [MA, MENA]
+tags: [speech-to-text, dialects, realtime, open-weights]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [speech]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

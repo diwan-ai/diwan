@@ -1,0 +1,20 @@
+id: labess-7b-chat
+type: model
+name: "Labess 7B Chat"
+summary:
+  en: "An open chat model for Tunisian Derja from LINAGORA, trained further from Jais-adapted-7B-chat on a Tunisian Derja dataset."
+  ar: "نموذج محادثة مفتوح باللهجة التونسية من LINAGORA، مبني على Jais-adapted-7B-chat مع تدريب إضافي على مجموعة بيانات باللهجة التونسية."
+url: https://huggingface.co/linagora/Labess-7b-chat
+publisher: "LINAGORA"
+official: true
+official_evidence: https://huggingface.co/linagora
+license: "Apache-2.0"
+company: linagora
+regions: [TN]
+tags: [llm, dialect, tunisian, open-weights]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

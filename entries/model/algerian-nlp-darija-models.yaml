@@ -1,0 +1,19 @@
+id: algerian-nlp-darija-models
+type: model
+name: "Algerian NLP Collective Darija models"
+summary:
+  en: "Open models for Algerian Darija from the Algerian NLP Collective: the DZAIR text encoder, EL-ANKA speech recognition and EL-HARRACHI text-to-speech."
+  ar: "نماذج مفتوحة باللهجة الجزائرية من Algerian NLP Collective: نموذج DZAIR لترميز النصوص، وEL-ANKA للتعرّف على الكلام، وEL-HARRACHI لتحويل النص إلى كلام."
+url: https://huggingface.co/algerian-nlp
+publisher: "Algerian NLP Collective"
+official: true
+official_evidence: https://huggingface.co/algerian-nlp
+license: "Apache-2.0 / MIT (per model)"
+regions: [DZ]
+tags: [dialect, algerian, speech, encoder, building-block]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [speech, analyze-arabic-text]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

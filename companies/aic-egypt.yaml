@@ -1,0 +1,8 @@
+id: aic-egypt
+name:
+  en: "Applied Innovation Center (AIC)"
+  ar: "مركز الابتكار التطبيقي"
+website: https://aic.gov.eg/
+country: EG
+huggingface: Applied-Innovation-Center
+sector: government

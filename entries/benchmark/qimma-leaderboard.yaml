@@ -1,0 +1,18 @@
+id: qimma-leaderboard
+type: benchmark
+name: "QIMMA Arabic LLM Leaderboard"
+summary:
+  en: "TII's quality-first Arabic LLM leaderboard: it checks the benchmarks first, then ranks models on 14 benchmarks in 7 domains, including code."
+  ar: "لوحة صدارة من TII للنماذج اللغوية الكبيرة بالعربية، تركّز على الجودة: تتحقق أولًا من معايير التقييم، ثم ترتّب النماذج وفق 14 معيارًا في 7 مجالات، منها البرمجة."
+url: https://huggingface.co/spaces/qimma/leaderboard
+publisher: "Technology Innovation Institute (TII)"
+official: true
+official_evidence: https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard
+company: tii
+regions: [MENA]
+tags: [leaderboard, llm, evaluation]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+added: 2026-12-10
+last_checked: 2026-12-10

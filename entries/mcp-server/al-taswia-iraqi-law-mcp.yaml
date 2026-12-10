@@ -1,0 +1,22 @@
+id: al-taswia-iraqi-law-mcp
+type: mcp-server
+name: "Al-Taswia Iraqi Law Research MCP"
+summary:
+  en: "A read-only MCP server from the Baghdad law firm Al-Taswia that searches its published articles on Iraqi law. General information, not legal advice."
+  ar: "خادم MCP للقراءة فقط من مكتب المحاماة Al-Taswia في بغداد، يبحث في مقالاته المنشورة عن القانون العراقي؛ يقدّم معلومات عامة وليست استشارات قانونية."
+summary_plain:
+  en: "Lets your AI assistant look up Iraqi law topics in a Baghdad law firm's published articles."
+  ar: "يتيح لمساعدك بالذكاء الاصطناعي البحث عن موضوعات القانون العراقي في مقالات منشورة لمكتب محاماة في بغداد."
+url: https://www.al-taswia.com/ai-tools/
+publisher: "Al-Taswia Legal Services"
+official: true
+official_evidence: https://www.al-taswia.com/ai-tools/
+company: al-taswia
+regions: [IQ]
+tags: [law, legal, remote-mcp]
+audience: [business]
+industries: [general]
+tasks: [find-resources]
+works_with: [any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

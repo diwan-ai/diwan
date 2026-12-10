@@ -1,0 +1,21 @@
+id: dha-ai-healthcare-policy
+type: guide
+name: "DHA Policy for Artificial Intelligence in Healthcare"
+summary:
+  en: "Dubai Health Authority's policy (2021) for licensed facilities, AI developers and insurers that build or use AI in healthcare in Dubai."
+  ar: "سياسة هيئة الصحة بدبي (2021) للمنشآت المرخّصة ومطوّري الذكاء الاصطناعي وشركات التأمين التي تطوّر الذكاء الاصطناعي أو تستخدمه في الرعاية الصحية بدبي."
+summary_plain:
+  en: "Dubai's health rules for anyone who builds or uses AI with patient data in the emirate."
+  ar: "قواعد دبي الصحية لكل من يطوّر الذكاء الاصطناعي أو يستخدمه للتعامل مع بيانات المرضى في الإمارة."
+url: https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf
+publisher: "Dubai Health Authority"
+official: true
+official_evidence: https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf
+company: dha
+regions: [AE]
+tags: [health, policy, governance, responsible-ai]
+audience: [leader]
+industries: [health, government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10
