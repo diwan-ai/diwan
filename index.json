@@ -1,5 +1,5 @@
 {
-  "count": 114,
+  "count": 117,
   "entries": [
     {
       "id": "aladhan-api",
@@ -331,6 +331,82 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "bimed-mbench",
+      "type": "benchmark",
+      "name": "BiMed-MBench",
+      "summary": {
+        "en": "MBZUAI's Arabic-English benchmark of 386 medical image questions, checked by medical experts, for testing vision-language models. Non-commercial licence.",
+        "ar": "معيار تقييم بالعربية والإنجليزية من MBZUAI، يضم 386 سؤالًا عن صور طبية راجعها خبراء طبيون، لاختبار نماذج الرؤية واللغة. مرخّص للاستخدام غير التجاري."
+      },
+      "url": "https://github.com/mbzuai-oryx/BiMediX2/tree/main/BiMed-MBench",
+      "repo": "mbzuai-oryx/BiMediX2",
+      "publisher": "MBZUAI",
+      "official": true,
+      "official_evidence": "https://github.com/mbzuai-oryx/BiMediX2",
+      "license": "CC-BY-NC-SA-4.0",
+      "company": "mbzuai",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "medical",
+        "evaluation",
+        "multimodal"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "health"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "bimedix-arabic-medical-benchmark",
+      "type": "benchmark",
+      "name": "BiMediX Arabic medical benchmark",
+      "summary": {
+        "en": "MBZUAI's Arabic medical test sets: Arabic versions of MedQA, MedMCQA, PubMedQA and six medical MMLU subjects, translated with human review. Non-commercial licence.",
+        "ar": "مجموعات اختبارات طبية بالعربية من MBZUAI، تضم نسخًا عربية من MedQA وMedMCQA وPubMedQA وستة تخصصات طبية من MMLU، تُرجمت وخضعت لمراجعة بشرية. مرخّصة للاستخدام غير التجاري."
+      },
+      "url": "https://huggingface.co/BiMediX",
+      "repo": "mbzuai-oryx/BiMediX",
+      "publisher": "MBZUAI (BiMediX team)",
+      "official": true,
+      "official_evidence": "https://github.com/mbzuai-oryx/BiMediX",
+      "license": "CC-BY-NC-SA-4.0",
+      "company": "mbzuai",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "medical",
+        "evaluation",
+        "llm"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "health"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "darijammlu",
       "type": "benchmark",
       "name": "DarijaMMLU",
@@ -606,6 +682,44 @@
       ],
       "industries": [
         "language-tech"
+      ],
+      "tasks": [
+        "train-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "bimed-v",
+      "type": "dataset",
+      "name": "BiMed-V-1.6M",
+      "summary": {
+        "en": "MBZUAI's Arabic-English medical instruction set of over 1.6 million samples with text and medical images, used to train BiMediX2. Non-commercial licence.",
+        "ar": "مجموعة بيانات للتعليمات الطبية بالعربية والإنجليزية من MBZUAI، تضم أكثر من 1.6 مليون عينة تشمل نصوصًا وصورًا طبية، واستُخدمت لتدريب نموذج BiMediX2. مرخّصة للاستخدام غير التجاري."
+      },
+      "url": "https://huggingface.co/datasets/MBZUAI/BiMed-V-1.6M",
+      "publisher": "MBZUAI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/MBZUAI",
+      "license": "CC-BY-NC-SA-4.0",
+      "company": "mbzuai",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "medical",
+        "instruction-tuning",
+        "multimodal",
+        "llm"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "health"
       ],
       "tasks": [
         "train-models"

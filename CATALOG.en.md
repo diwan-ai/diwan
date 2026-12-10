@@ -1,6 +1,6 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 114.
+> Generated from `entries/`. Do not edit by hand. Entries: 117.
 
 [العربية](CATALOG.md)
 
@@ -27,16 +27,17 @@
 | [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis. | Khalifa University Digital Future Institute (KU-DFI) | Community | AE |
 | [Voxtral Mini 4B Realtime Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | A streaming speech-to-text model for Modern Standard Arabic and Arabic dialects, made by Mistral AI with Morocco's digital ministry (MTNRA). | Mistral AI | ✅ Official | MA, MENA |
 
-## Datasets (4)
+## Datasets (5)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [101 Billion Arabic Words Dataset](https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset) | A cleaned web corpus of about 101 billion Arabic words for pretraining Arabic language models. | Clusterlab | ✅ Official | MENA |
+| [BiMed-V-1.6M](https://huggingface.co/datasets/MBZUAI/BiMed-V-1.6M) | MBZUAI's Arabic-English medical instruction set of over 1.6 million samples with text and medical images, used to train BiMediX2. Non-commercial licence. | MBZUAI | ✅ Official | AE |
 | [CIDAR](https://huggingface.co/datasets/arbml/CIDAR) | A culturally relevant Arabic instruction dataset with 10,000 reviewed instruction-output pairs. | ARBML | ✅ Official | MENA |
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI. | MBZUAI | ✅ Official | AE |
 | [Masader](https://github.com/ARBML/masader) | The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes. | ARBML | ✅ Official | MENA |
 
-## Benchmarks and leaderboards (13)
+## Benchmarks and leaderboards (15)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -46,6 +47,8 @@
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world. | MBZUAI | ✅ Official | MENA |
 | [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board. | Inception | ✅ Official | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ Official | SA, MENA |
+| [BiMed-MBench](https://github.com/mbzuai-oryx/BiMediX2/tree/main/BiMed-MBench) | MBZUAI's Arabic-English benchmark of 386 medical image questions, checked by medical experts, for testing vision-language models. Non-commercial licence. | MBZUAI | ✅ Official | AE |
+| [BiMediX Arabic medical benchmark](https://huggingface.co/BiMediX) | MBZUAI's Arabic medical test sets: Arabic versions of MedQA, MedMCQA, PubMedQA and six medical MMLU subjects, translated with human review. Non-commercial licence. | MBZUAI (BiMediX team) | ✅ Official | AE |
 | [DarijaMMLU](https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU) | A benchmark of multiple-choice questions in Moroccan Darija for testing LLMs, from MBZUAI-Paris. | MBZUAI-Paris | ✅ Official | MA |
 | [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point. | Diwan | ✅ Official | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | Stanford's holistic evaluation of language models on Arabic tasks. | Stanford CRFM | ✅ Official | MENA |
