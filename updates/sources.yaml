@@ -8,6 +8,8 @@
 #   mcp_registry     the official MCP Registry; only the exact names in mcp_registry_watch.
 #   rss              an RSS or Atom feed; the filters in filters.json apply.
 #   ics              an iCal calendar of events (Luma).
+#   sitemap          a news section with no feed: the newest pages in the owner's sitemap.xml whose link matches
+#                    `match`; title, description and published date are read from each page (max_pages, default 5).
 # Fields: entry / company / community = the Diwan id the source belongs to.
 #   prereleases: true = also publish versions such as -beta (only for repos that publish nothing else).
 #   launch_only: true = an RSS feed that is mostly marketing: publish only launch posts.
@@ -303,6 +305,15 @@ sources:
     checked: 2026-12-10
     last_item: 2026-04-30
     note: tiiuae/Falcon3-10B-Base-1.58bit-prequantized (newest created); Falcon-OCR modified 2026-10-26
+  - id: hf-inception42
+    kind: huggingface_org
+    org: inception42
+    url: https://huggingface.co/api/models?author=inception42&sort=createdAt&direction=-1&limit=20
+    datasets_url: https://huggingface.co/api/datasets?author=inception42&sort=createdAt&direction=-1&limit=20
+    company: inception
+    checked: 2026-12-10
+    last_item: 2026-09-29
+    note: "verified HF org Inception42: inception42/Jais-3-32B-Uno 2026-09-29. inceptionai.ai blocks bots, so no news feed."
   - id: hf-silma-ai
     kind: huggingface_org
     org: silma-ai
@@ -396,6 +407,31 @@ sources:
     checked: 2026-12-10
     last_item: 2026-12-02
     note: Whole HBKU site, not only QCRI. Very noisy; keep only items with QCRI/Fanar AND agentic keywords.
+  - id: sitemap-tii-news
+    kind: sitemap
+    url: https://www.tii.ae/sitemap.xml
+    match: ^https://www\.tii\.ae/news/
+    max_pages: 5
+    company: tii
+    checked: 2026-12-10
+    last_item: 2026-10-06
+    note: "tii.ae has no RSS. The sitemap lastmod is an edit time; the real date is the page's JSON-LD datePublished. Many non-AI items (space, rockets) -> agentic filter."
+  - id: rss-falcon-blog
+    kind: rss
+    url: https://falcon-lm.github.io/blog/index.xml
+    company: tii
+    checked: 2026-12-10
+    last_item: 2026-10-06
+    note: "TII Falcon team blog (Hugo). Linked from falconllm.tii.ae and from the tiiuae model cards. Model launch posts."
+  - id: sitemap-core42-news
+    kind: sitemap
+    url: https://www.core42.ai/sitemap.xml
+    match: ^https://www\.core42\.ai/resources/news/.
+    max_pages: 5
+    company: core42
+    checked: 2026-12-10
+    last_item: 2026-12-08
+    note: "Core42 (a G42 company) newsroom: Compass agentic AI platform. Pages have article:published_time. g42.ai blocks bots."
   - id: luma-dubai-ai-hub
     kind: ics
     url: https://api.lu.ma/ics/get?entity=calendar&id=cal-RRPLn3ujCAUC4vN

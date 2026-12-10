@@ -18,6 +18,23 @@ Only from the trusted sources in [`sources.yaml`](sources.yaml) (the allow-list)
 Hugging Face organisations, exact names in the official MCP Registry, a few official RSS feeds, and Luma event calendars.
 A source is added only when it is the owner's own repo, organisation, feed or calendar.
 
+Some newsrooms have no feed. For them the robot reads the owner's `sitemap.xml` (a list of the site's pages) and takes
+the newest news pages, at most 5 per run. It reads the title and the real publish date from each page.
+
+Big MENA AI names, checked on 2026-12-10:
+
+| Who | Source we use | No feed (blocked or not found) |
+| --- | --- | --- |
+| HUMAIN | Hugging Face `humain-ai` | humain.com (blocks robots) |
+| TII / Falcon | Hugging Face `tiiuae`, Falcon blog RSS, tii.ae news (sitemap) | tii.ae has no RSS |
+| QCRI / Fanar | Hugging Face `QCRI` (Fanar models), HBKU RSS, GitHub `qcri` | fanar.qa (news only inside the home page) |
+| MBZUAI | Hugging Face `MBZUAI`, `IFM`, `MBZUAI-Paris`, Jais Voice releases | mbzuai.ac.ae and ifm.mbzuai.ac.ae (block robots) |
+| Inception (G42) | Hugging Face `inception42` (Jais) | inceptionai.ai (blocks robots) |
+| Core42 (G42) | core42.ai news (sitemap) | g42.ai (blocks robots) |
+| SDAIA | none yet | sdaia.gov.sa (news loads by script, no feed) |
+| UAE AI Office | none yet | ai.gov.ae (blocks robots) |
+| LEAP, DeepFest | none yet | onegiantleap.com, deepfest.com (block robots, no calendar file) |
+
 ## How it works
 
 - `seed` items were added and checked by a person.

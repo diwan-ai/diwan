@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   norm, hasWord, slug, buildId, isPrerelease, watchMatch, decide, dedupe, rateLimit, rateKey,
-  isInactive, parseFeed, parseIcs, countryOf, localDay, oneLine,
+  isInactive, parseFeed, parseIcs, countryOf, localDay, oneLine, parseSitemap, parsePage, pageDate,
 } from "./lib.mjs";
 
 const filters = JSON.parse(readFileSync(new URL("../../updates/filters.json", import.meta.url), "utf8"));
@@ -153,4 +153,47 @@ test("iCal parsing, country and local day", () => {
 test("oneLine cuts long text at a word", () => {
   const s = oneLine("word ".repeat(100), 50);
   assert.ok(s.length <= 50 && s.endsWith("…"));
+});
+
+test("sitemap parsing and page dates", () => {
+  const xml = `<?xml version="1.0"?><urlset><url><loc>https://example.org/news/a-b</loc><lastmod>2026-12-07T08:00:00+00:00</lastmod></url>
+    <url><loc>https://example.org/about</loc></url></urlset>`;
+  assert.deepEqual(parseSitemap(xml), [
+    { loc: "https://example.org/news/a-b", lastmod: "2026-12-07" },
+    { loc: "https://example.org/about", lastmod: "" },
+  ]);
+  assert.equal(pageDate("6 Oct 2026"), "2026-10-06");
+  assert.equal(pageDate("Oct 6, 2026"), "2026-10-06");
+  assert.equal(pageDate("2026-12-07T08:37:14+0000"), "2026-12-07");
+  assert.equal(pageDate("11/3/2026 2:27:47 PM"), "");
+});
+
+test("news page: og:title, description with quotes, published date", () => {
+  const html = `<html><head><title>Short</title>
+    <meta property="og:title" content="TII Launches Falcon-Emirati" />
+    <meta name="description" content="Discover TII&#039;s Falcon-Emirati model, with customers' data." />
+    <script type="application/ld+json">{"datePublished": "6 Oct 2026"}</script></head></html>`;
+  assert.deepEqual(parsePage(html), {
+    title: "TII Launches Falcon-Emirati",
+    summary: "Discover TII's Falcon-Emirati model, with customers' data.",
+    date: "2026-10-06",
+  });
+  const html2 = `<meta content="2026-12-07T08:37:14+0000" property="article:published_time"><title>Core42 news</title>`;
+  assert.deepEqual(parsePage(html2), { title: "Core42 news", summary: "", date: "2026-12-07" });
+  assert.equal(parsePage("<title>No date</title>").date, "");
+});
+
+test("filter: sitemap pages follow the RSS rules", () => {
+  const src = { id: "sitemap-x", kind: "sitemap", company: "tii" };
+  assert.equal(decide({ title: "Why AI agents matter", summary: "", date: "2026-12-01" }, src, filters, TODAY).reason, "marketing title");
+  assert.ok(decide({ title: "TII launches Falcon-Emirati, a new Arabic LLM", summary: "", date: "2026-12-01" }, src, filters, TODAY).keep);
+  assert.ok(!decide({ title: "TII fires a liquid rocket engine", summary: "", date: "2026-12-01" }, src, filters, TODAY).keep);
+});
+
+test("dedupe: one company update per company per day", () => {
+  const blog = { id: "rss-falcon-blog-x", kind: "company-update", company: "tii", date: "2026-10-06", url: "https://a/x" };
+  const press = { id: "sitemap-tii-news-y", kind: "company-update", company: "tii", date: "2026-10-06", url: "https://b/y" };
+  const model = { id: "hf-tiiuae-z", kind: "release", company: "tii", date: "2026-10-06", url: "https://c/z" };
+  assert.deepEqual(dedupe([blog, press, model], []).map((x) => x.id), [blog.id, model.id]);
+  assert.deepEqual(dedupe([press], [blog]), []);
 });

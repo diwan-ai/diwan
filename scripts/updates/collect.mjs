@@ -12,7 +12,7 @@ import { join } from "node:path";
 import YAML from "yaml";
 import {
   decide, dedupe, rateLimit, buildId, watchMatch, parseFeed, parseIcs, countryOf, localDay,
-  isInactive, oneLine, plain, hasWord,
+  isInactive, oneLine, plain, hasWord, parseSitemap, parsePage,
 } from "./lib.mjs";
 
 const root = new URL("../..", import.meta.url).pathname;
@@ -143,6 +143,30 @@ async function rss(s) {
   }));
 }
 
+// A news section with no feed: read the owner's sitemap.xml, take the newest pages that match, and read the
+// title, description and published date from each page. Gentle: at most max_pages (default 5) pages per run.
+async function sitemap(s) {
+  const match = new RegExp(s.match);
+  const since = new Date(Date.now() - filters.max_age_days * 86400000).toISOString().slice(0, 10);
+  const rows = parseSitemap(await get(s.url))
+    .filter((r) => match.test(r.loc) && r.lastmod && r.lastmod >= since)
+    .sort((a, b) => b.lastmod.localeCompare(a.lastmod))
+    .slice(0, s.max_pages || 5);
+  const out = [];
+  for (const r of rows) {
+    const p = parsePage(await get(r.loc));
+    if (!p.title) continue;
+    out.push({
+      id: buildId(s.id, r.loc.replace(/^https?:\/\/[^/]+/, "").replace(/\/$/, "").split("/").pop()),
+      kind: "company-update",
+      title: clip(p.title, 140),
+      summary: p.summary || p.title, // the full description, so the filters see all of it; cut when written
+      date: p.date, url: r.loc,
+    });
+  }
+  return out;
+}
+
 async function ics(s) {
   const owner = (s.community && communityName.get(s.community)) || (s.company && companyName.get(s.company)) || s.id;
   return parseIcs(await get(s.url)).map((e) => {
@@ -165,7 +189,7 @@ async function ics(s) {
   });
 }
 
-const FETCH = { github_releases: githubReleases, huggingface_org: huggingfaceOrg, mcp_registry: mcpRegistry, rss, ics };
+const FETCH = { github_releases: githubReleases, huggingface_org: huggingfaceOrg, mcp_registry: mcpRegistry, rss, sitemap, ics };
 
 // ---------- run ----------
 
@@ -227,7 +251,7 @@ for (const n of pickedNews) {
     id: n.id, kind: n.kind, title: { ar: "", en: n.title }, date: n.date,
     ...(n.company ? { company: n.company } : {}), ...(n.entry ? { entry: n.entry } : {}),
     ...(n.version ? { version: String(n.version) } : {}),
-    url: n.url, summary: { ar: "", en: n.summary }, origin: "robot", source: n.source, checked: today,
+    url: n.url, summary: { ar: "", en: oneLine(n.summary) }, origin: "robot", source: n.source, checked: today,
   };
   report.news.push(`${n.date} ${n.id} (${n.kind}): ${n.title}`);
   if (!DRY) write("news", n.id, obj);

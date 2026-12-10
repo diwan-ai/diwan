@@ -81,7 +81,7 @@ export function decide(item, source, filters, today) {
   // A release whose short notes only talk about chores (bump, deps, ci ...).
   const notes = item.summary || item.title || "";
   if (hasWord(notes, d.chore) && norm(notes).split(/\s+/).length < 12) return { keep: false, reason: "chore" };
-  if (source.kind === "rss") {
+  if (source.kind === "rss" || source.kind === "sitemap") {
     const t = norm(item.title).trim();
     const launch = hasWord(item.title, d.launch_words);
     if (!launch && d.marketing_title_start.some((w) => t.startsWith(norm(w)))) return { keep: false, reason: "marketing title" };
@@ -125,8 +125,11 @@ export function rateKey(item, watch) {
   return item.source || "";
 }
 
-/** Drop candidates we already have: same id, or same url + version. */
+/** Drop candidates we already have: same id, or same url + version. Also one company update per company per
+ *  day: a blog post and a press release about the same launch count once (the first source in sources.yaml wins). */
 export function dedupe(candidates, existing) {
+  const dayKey = (x) => (x.kind === "company-update" && x.company ? `${x.company}#${x.date}` : "");
+  const days = new Set(existing.map(dayKey).filter(Boolean));
   const ids = new Set(existing.map((x) => x.id));
   const keys = new Set(existing.map((x) => `${x.url}#${x.version || ""}`));
   const urls = new Set(existing.filter((x) => !x.version).map((x) => x.url));
@@ -135,7 +138,8 @@ export function dedupe(candidates, existing) {
     const key = `${c.url}#${c.version || ""}`;
     // A seed item without a version owns its url (a release page is one release).
     const sameUrl = urls.has(c.url) && !/\/versions$/.test(c.url);
-    if (ids.has(c.id) || keys.has(key) || sameUrl) continue;
+    if (ids.has(c.id) || keys.has(key) || sameUrl || (dayKey(c) && days.has(dayKey(c)))) continue;
+    if (dayKey(c)) days.add(dayKey(c));
     ids.add(c.id);
     keys.add(key);
     out.push(c);
@@ -177,7 +181,7 @@ export function isInactive(activityDate, today, days = 183) {
 
 const unxml = (s) => String(s || "")
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#0*39;/g, "'").replace(/&amp;/g, "&");
 const tag = (xml, name) => xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"))?.[1];
 
 /** Plain text from HTML or markdown, one line. */
@@ -218,6 +222,40 @@ export function parseFeed(xml) {
     });
   }
   return out;
+}
+
+/** sitemap.xml -> [{ loc, lastmod (YYYY-MM-DD or "") }]. Reads <url> rows only (not a sitemap index). */
+export function parseSitemap(xml) {
+  return [...String(xml).matchAll(/<url>([\s\S]*?)<\/url>/gi)].map((m) => ({
+    loc: unxml(tag(m[1], "loc") || "").trim(),
+    lastmod: pageDate(tag(m[1], "lastmod") || ""),
+  })).filter((r) => r.loc);
+}
+
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+/** A date as YYYY-MM-DD, from "2026-12-07T08:37:14+0000", "6 Oct 2026" or "Oct 6, 2026". "" when unknown. */
+export function pageDate(s) {
+  const t = String(s || "").trim();
+  let m = t.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (m) return `${m[1]}-${m[2]}-${m[3]}`;
+  m = t.match(/^(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?,?\s+(\d{4})$/) || t.match(/^([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})$/);
+  if (!m) return "";
+  const [d, mon] = /^\d/.test(m[1]) ? [m[1], m[2]] : [m[2], m[1]];
+  const i = MONTHS.indexOf(mon.toLowerCase());
+  return i < 0 ? "" : `${m[3]}-${String(i + 1).padStart(2, "0")}-${d.padStart(2, "0")}`;
+}
+
+/** A news page -> { title, summary, date }. Uses og:title, the meta description, and the published date
+ *  (article:published_time, else JSON-LD datePublished). No published date -> date "" (the item is dropped). */
+export function parsePage(html) {
+  const meta = (key) => {
+    const re = new RegExp(`<meta\\s(?:[^>"']|"[^"]*"|'[^']*')*?(?:property|name)=["']${key}["'](?:[^>"']|"[^"]*"|'[^']*')*>`, "i");
+    return unxml(html.match(re)?.[0].match(/content=(["'])([\s\S]*?)\1/i)?.[2] || "");
+  };
+  const title = meta("og:title") || plain(tag(html, "title") || "");
+  const summary = meta("og:description") || meta("description");
+  const date = pageDate(meta("article:published_time") || html.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] || "");
+  return { title: plain(title), summary: plain(summary), date };
 }
 
 /** iCal -> [{ uid, title, starts, ends, location, description, url }]. Dates are YYYY-MM-DD. */
