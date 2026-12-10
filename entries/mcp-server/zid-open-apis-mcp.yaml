@@ -12,6 +12,7 @@ publisher: "Zid"
 official: true
 official_evidence: https://docs.zid.sa/our-custom-mcp-server-1363315m0
 company: zid
+logo: https://avatars.githubusercontent.com/u/40963257?v=4
 regions: [SA]
 tags: [e-commerce, docs-mcp, developer-tools]
 audience: [developer]

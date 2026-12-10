@@ -8,6 +8,7 @@ url: https://api-docs.quran.foundation
 publisher: "Quran Foundation"
 official: true
 official_evidence: https://api-docs.quran.foundation
+logo: https://avatars.githubusercontent.com/u/21640?v=4
 regions: [MENA]
 tags: [quran, islamic, tafsir, rest-api]
 audience: [developer]

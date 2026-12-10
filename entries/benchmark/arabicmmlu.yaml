@@ -10,6 +10,7 @@ publisher: "MBZUAI"
 official: true
 official_evidence: https://huggingface.co/MBZUAI
 license: CC-BY-NC-4.0
+logo: https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg
 regions: [MENA]
 tags: [evaluation, llm]
 audience: [researcher]

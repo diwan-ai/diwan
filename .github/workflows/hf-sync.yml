@@ -5,7 +5,7 @@ name: hf-sync
 on:
   push:
     branches: [main]
-    paths: ["entries/**", "hf/README.md", "hf-org/**", "scripts/hf-collection.py"]
+    paths: ["entries/**", "companies/**", "taxonomy.json", "index.json", "hf/README.md", "hf-org/**", "scripts/hf-collection.py"]
   workflow_dispatch:
 jobs:
   sync:

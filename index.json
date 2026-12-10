@@ -50,6 +50,7 @@
       "publisher": "Quran Foundation",
       "official": true,
       "official_evidence": "https://api-docs.quran.foundation",
+      "logo": "https://avatars.githubusercontent.com/u/21640?v=4",
       "regions": [
         "MENA"
       ],
@@ -199,6 +200,7 @@
       "official": true,
       "official_evidence": "https://huggingface.co/MBZUAI",
       "license": "CC-BY-NC-4.0",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg",
       "regions": [
         "MENA"
       ],
@@ -1298,6 +1300,7 @@
       "official": true,
       "official_evidence": "https://salla.com/en/tools/ai-prompts/connect-ai",
       "company": "salla",
+      "logo": "https://avatars.githubusercontent.com/u/44970666?v=4",
       "regions": [
         "SA"
       ],
@@ -1410,10 +1413,11 @@
         "en": "Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds.",
         "ar": "خادم MCP رسمي مستضاف من Stream، وهي منصة دفع سعودية، لإدارة روابط الدفع والعملاء والمنتجات والفواتير وعمليات استرداد المدفوعات."
       },
-      "url": "https://docs.streampay.sa/docs/guides/mcp-server",
+      "url": "https://docs.streampay.sa/mcp-server/",
       "publisher": "Stream (streampay.sa)",
       "official": true,
-      "official_evidence": "https://docs.streampay.sa/docs/guides/mcp-server",
+      "official_evidence": "https://docs.streampay.sa/mcp-server/",
+      "logo": "https://streampay.sa/favicon.ico",
       "regions": [
         "SA"
       ],
@@ -1504,6 +1508,7 @@
       "publisher": "Taqnyat",
       "official": true,
       "official_evidence": "https://docs.taqnyat.sa/llms.txt",
+      "logo": "https://taqnyat.sa/assets/images/icon.ico",
       "regions": [
         "SA"
       ],
@@ -1798,6 +1803,7 @@
       "official": true,
       "official_evidence": "https://docs.zid.sa/our-custom-mcp-server-1363315m0",
       "company": "zid",
+      "logo": "https://avatars.githubusercontent.com/u/40963257?v=4",
       "regions": [
         "SA"
       ],
@@ -3338,6 +3344,7 @@
       "website": "https://elm.sa/",
       "country": "SA",
       "huggingface": "elmresearchcenter",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/Dihso9zh6lJdecDTQIE2P.png",
       "sector": "government"
     },
     {
@@ -3429,6 +3436,7 @@
       },
       "country": "AE",
       "huggingface": "MBZUAI",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg",
       "sector": "education"
     },
     {
@@ -3566,6 +3574,7 @@
       },
       "website": "https://streampay.sa/",
       "country": "SA",
+      "logo": "https://streampay.sa/favicon.ico",
       "sector": "payments"
     },
     {
