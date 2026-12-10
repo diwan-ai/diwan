@@ -1,0 +1,219 @@
+{
+ "_note": "Fixed lists for entries. Change by pull request only. Arabic first in the site.",
+ "audiences": [
+  {
+   "id": "business",
+   "ar": "استخدم الذكاء الاصطناعي في عملك",
+   "en": "Use AI in my work",
+   "desc_ar": "مهارات وموصلات وخوادم MCP جاهزة للإضافة إلى Claude وChatGPT وغيرها من أدوات الذكاء الاصطناعي اليوم.",
+   "desc_en": "Ready skills, connectors and MCP servers you can add to Claude, ChatGPT and other AI tools today."
+  },
+  {
+   "id": "developer",
+   "ar": "طوّر البرمجيات",
+   "en": "Build software",
+   "desc_ar": "حزم وواجهات برمجة التطبيقات (API) وخوادم MCP لبناء منتجات تدعم العربية وجاهزة للوكلاء.",
+   "desc_en": "Packages, APIs and MCP servers to build Arabic-ready and agent-ready products."
+  },
+  {
+   "id": "researcher",
+   "ar": "طوّر النماذج واختبرها",
+   "en": "Build or test models",
+   "desc_ar": "نماذج ومجموعات بيانات ومعايير تقييم عربية لتدريب الذكاء الاصطناعي وتقييمه.",
+   "desc_en": "Arabic models, datasets and benchmarks for training and evaluating AI."
+  },
+  {
+   "id": "leader",
+   "ar": "جهّز شركتك للوكلاء",
+   "en": "Make my company agent-ready",
+   "desc_ar": "تعرّف على مدى جاهزية الشركات لوكلاء الذكاء الاصطناعي والخطوات التالية.",
+   "desc_en": "See how ready companies are for AI agents, and what to do next."
+  }
+ ],
+ "industries": [
+  {
+   "id": "ecommerce",
+   "ar": "التجارة الإلكترونية",
+   "en": "E-commerce"
+  },
+  {
+   "id": "payments",
+   "ar": "المدفوعات والتقنية المالية",
+   "en": "Payments and fintech"
+  },
+  {
+   "id": "marketing",
+   "ar": "التسويق والإعلان",
+   "en": "Marketing and advertising"
+  },
+  {
+   "id": "government",
+   "ar": "الحكومة والخدمات العامة",
+   "en": "Government and public services"
+  },
+  {
+   "id": "education",
+   "ar": "التعليم",
+   "en": "Education"
+  },
+  {
+   "id": "health",
+   "ar": "الصحة",
+   "en": "Health"
+  },
+  {
+   "id": "media",
+   "ar": "الإعلام والمحتوى",
+   "en": "Media and content"
+  },
+  {
+   "id": "islamic",
+   "ar": "المحتوى الإسلامي",
+   "en": "Islamic content"
+  },
+  {
+   "id": "business-software",
+   "ar": "برمجيات الأعمال والمحاسبة",
+   "en": "Business software and accounting"
+  },
+  {
+   "id": "telecom",
+   "ar": "الاتصالات والمراسلة",
+   "en": "Telecom and messaging"
+  },
+  {
+   "id": "language-tech",
+   "ar": "تقنيات اللغة العربية",
+   "en": "Arabic language technology"
+  },
+  {
+   "id": "general",
+   "ar": "جميع القطاعات",
+   "en": "All industries"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "write-arabic-content",
+   "ar": "اكتب محتوى عربيًا وحرّره",
+   "en": "Write and edit Arabic content"
+  },
+  {
+   "id": "translate",
+   "ar": "ترجم",
+   "en": "Translate"
+  },
+  {
+   "id": "run-online-store",
+   "ar": "أدِر متجرًا إلكترونيًا",
+   "en": "Run an online store"
+  },
+  {
+   "id": "take-payments",
+   "ar": "استقبل المدفوعات",
+   "en": "Take payments"
+  },
+  {
+   "id": "e-invoicing",
+   "ar": "أنشئ فواتير إلكترونية (ZATCA)",
+   "en": "Make e-invoices (ZATCA)"
+  },
+  {
+   "id": "manage-ads",
+   "ar": "أدِر الإعلانات والحملات",
+   "en": "Manage ads and campaigns"
+  },
+  {
+   "id": "customer-messaging",
+   "ar": "راسل العملاء",
+   "en": "Message customers"
+  },
+  {
+   "id": "search-arabic-text",
+   "ar": "ابحث في النصوص العربية",
+   "en": "Search Arabic text"
+  },
+  {
+   "id": "speech",
+   "ar": "عالج الكلام العربي",
+   "en": "Work with Arabic speech"
+  },
+  {
+   "id": "arabic-documents",
+   "ar": "أنشئ مستندات عربية وملفات PDF",
+   "en": "Make Arabic documents and PDFs"
+  },
+  {
+   "id": "rtl-interfaces",
+   "ar": "طوّر واجهات من اليمين إلى اليسار",
+   "en": "Build right-to-left interfaces"
+  },
+  {
+   "id": "analyze-arabic-text",
+   "ar": "حلّل النصوص العربية",
+   "en": "Analyze Arabic text"
+  },
+  {
+   "id": "chat-assistant",
+   "ar": "طوّر مساعد محادثة بالعربية",
+   "en": "Build an Arabic chat assistant"
+  },
+  {
+   "id": "train-models",
+   "ar": "درّب نماذج عربية",
+   "en": "Train Arabic models"
+  },
+  {
+   "id": "evaluate-models",
+   "ar": "قيّم نماذج عربية",
+   "en": "Evaluate Arabic models"
+  },
+  {
+   "id": "find-resources",
+   "ar": "اكتشف موارد إضافية",
+   "en": "Find more resources"
+  },
+  {
+   "id": "islamic-references",
+   "ar": "ابحث في القرآن والحديث",
+   "en": "Look up Quran and hadith"
+  },
+  {
+   "id": "open-data",
+   "ar": "استخدم البيانات العامة والمفتوحة",
+   "en": "Use public and open data"
+  }
+ ],
+ "works_with": [
+  {
+   "id": "claude",
+   "ar": "Claude",
+   "en": "Claude"
+  },
+  {
+   "id": "chatgpt",
+   "ar": "ChatGPT",
+   "en": "ChatGPT"
+  },
+  {
+   "id": "cursor",
+   "ar": "Cursor",
+   "en": "Cursor"
+  },
+  {
+   "id": "gemini",
+   "ar": "Gemini",
+   "en": "Gemini"
+  },
+  {
+   "id": "any-mcp-client",
+   "ar": "أي عميل MCP",
+   "en": "Any MCP client"
+  },
+  {
+   "id": "code",
+   "ar": "شيفرتك البرمجية",
+   "en": "Your own code"
+  }
+ ]
+}
