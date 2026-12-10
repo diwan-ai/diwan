@@ -1,0 +1,20 @@
+id: acegpt-v2
+type: model
+name: "AceGPT v2"
+summary:
+  en: "Open Arabic LLMs in 8B, 32B and 70B sizes, each with a base and a chat model, from KAUST, CUHK-Shenzhen and SRIBD."
+  ar: "نماذج لغوية عربية كبيرة مفتوحة من KAUST وCUHK-Shenzhen وSRIBD، بأحجام 8B و32B و70B، ولكل حجم نموذج أساسي وآخر للمحادثة."
+url: https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat
+repo: FreedomIntelligence/AceGPT
+publisher: "FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD)"
+official: true
+official_evidence: https://huggingface.co/FreedomIntelligence
+license: Apache-2.0
+regions: [MENA]
+tags: [llm, open-weights, chat]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

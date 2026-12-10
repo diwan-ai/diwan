@@ -1,5 +1,5 @@
 {
-  "count": 83,
+  "count": 99,
   "entries": [
     {
       "id": "aladhan-api",
@@ -151,6 +151,41 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "arabic-ir-leaderboard",
+      "type": "benchmark",
+      "name": "Arabic Information Retrieval (AIR) Leaderboard",
+      "summary": {
+        "en": "Navid AI's leaderboard that ranks retrieval and reranking models for Arabic search and RAG (retrieval-augmented generation).",
+        "ar": "لوحة صدارة من Navid AI ترتّب نماذج الاسترجاع وإعادة الترتيب للبحث بالعربية والتوليد المعزّز بالاسترجاع."
+      },
+      "url": "https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard",
+      "publisher": "Navid AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/Navid-AI",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "retrieval",
+        "rag",
+        "embeddings"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models",
+        "search-arabic-text"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "arabic-llm-benchmarks",
       "type": "benchmark",
       "name": "Arabic LLM Benchmarks",
@@ -224,6 +259,42 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "aragen-leaderboard",
+      "type": "benchmark",
+      "name": "AraGen Leaderboard",
+      "summary": {
+        "en": "Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board.",
+        "ar": "لوحة صدارة من Inception ترتّب نماذج المحادثة العربية في مهام توليد تراعي السياق الثقافي وفق درجة 3C3H، مع لوحة أخرى لاتباع التعليمات بالعربية."
+      },
+      "url": "https://huggingface.co/spaces/inception42/Leaderboards",
+      "publisher": "Inception",
+      "official": true,
+      "official_evidence": "https://huggingface.co/inception42",
+      "license": "Apache-2.0",
+      "company": "inception",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation",
+        "generative"
+      ],
+      "audience": [
+        "researcher",
+        "leader"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "balsam",
       "type": "benchmark",
       "name": "BALSAM",
@@ -258,6 +329,46 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "diwan-agent-ready-index",
+      "type": "benchmark",
+      "name": "Diwan Agent-Ready Index",
+      "summary": {
+        "en": "Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point.",
+        "ar": "مؤشر مفتوح من ديوان يقيّم جاهزية كبرى الشركات والحكومات في المنطقة لوكلاء الذكاء الاصطناعي، استنادًا إلى معلومات عامة مع رابط لكل نقطة."
+      },
+      "summary_plain": {
+        "en": "See how ready your company and its peers are for AI agents, and what to fix first.",
+        "ar": "تعرّف على جاهزية شركتك والشركات المماثلة لوكلاء الذكاء الاصطناعي، وما ينبغي تحسينه أولًا."
+      },
+      "url": "https://diwan-ai.github.io/en/agent-ready-index/",
+      "repo": "diwan-ai/agent-ready-index",
+      "publisher": "Diwan",
+      "official": true,
+      "official_evidence": "https://github.com/diwan-ai/agent-ready-index",
+      "license": "MIT",
+      "company": "diwan",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "agent-ready",
+        "index",
+        "mcp",
+        "llms-txt"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "helm-arabic",
       "type": "benchmark",
       "name": "HELM Arabic",
@@ -287,6 +398,43 @@
         "evaluate-models"
       ],
       "company": "stanford-crfm",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "medarabiq",
+      "type": "benchmark",
+      "name": "MedArabiQ",
+      "summary": {
+        "en": "A benchmark of seven Arabic medical tasks (multiple choice, fill-in-the-blank, patient-doctor questions) from NYU Abu Dhabi. Research use only.",
+        "ar": "معيار تقييم من جامعة نيويورك أبوظبي يضم 7 مهام طبية بالعربية، منها الاختيار من متعدد وإكمال الفراغات وأسئلة المرضى والأطباء، للاستخدام البحثي فقط."
+      },
+      "url": "https://github.com/nyuad-cai/MedArabiQ",
+      "repo": "nyuad-cai/MedArabiQ",
+      "publisher": "NYU Abu Dhabi (nyuad-cai)",
+      "official": false,
+      "license": "NYU non-commercial research licence",
+      "company": "nyu-abu-dhabi",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "medical",
+        "evaluation",
+        "llm"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "health"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -504,6 +652,233 @@
         "train-models"
       ],
       "company": "arbml",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "qatar-national-ai-strategy",
+      "type": "guide",
+      "name": "National Artificial Intelligence Strategy for Qatar",
+      "summary": {
+        "en": "Qatar's national AI strategy (2019), written by QCRI: six pillars, from talent and data to business and ethics, with recommendations.",
+        "ar": "استراتيجية قطر الوطنية للذكاء الاصطناعي لعام 2019، أعدّها QCRI، وتضم 6 ركائز تشمل المواهب والبيانات والأعمال والأخلاقيات، مع توصيات."
+      },
+      "summary_plain": {
+        "en": "Qatar's national plan for AI: where the country is going and what it asks of companies.",
+        "ar": "خطة قطر الوطنية للذكاء الاصطناعي: توجهات الدولة وما تطلبه من الشركات."
+      },
+      "url": "https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf",
+      "publisher": "Qatar Computing Research Institute (QCRI)",
+      "official": true,
+      "official_evidence": "https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf",
+      "company": "qcri",
+      "regions": [
+        "QA"
+      ],
+      "tags": [
+        "national-strategy",
+        "ai-adoption"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "general",
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "sdaia-ai-adoption-framework",
+      "type": "guide",
+      "name": "SDAIA AI Adoption Framework",
+      "summary": {
+        "en": "SDAIA's 2025 framework to help government and private entities in Saudi Arabia adopt AI, with directions, enablers and outcomes.",
+        "ar": "إطار سدايا لعام 2025 لمساعدة الجهات الحكومية والخاصة في السعودية على تبنّي الذكاء الاصطناعي، يشمل التوجهات والممكّنات والنتائج."
+      },
+      "summary_plain": {
+        "en": "A Saudi government guide that shows your organisation how to plan and adopt AI step by step.",
+        "ar": "دليل حكومي سعودي يوضّح لمؤسستك كيفية التخطيط لتبنّي الذكاء الاصطناعي وتطبيقه خطوة بخطوة."
+      },
+      "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf",
+      "publisher": "Saudi Data and AI Authority (SDAIA)",
+      "official": true,
+      "official_evidence": "https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx",
+      "company": "sdaia",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "ai-adoption",
+        "framework",
+        "government",
+        "private-sector"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "general",
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "sdaia-ai-ethics-principles",
+      "type": "guide",
+      "name": "SDAIA AI Ethics Principles",
+      "summary": {
+        "en": "SDAIA's AI Ethics Principles (2025 edition): seven principles and controls for anyone who builds, deploys or uses AI systems in Saudi Arabia.",
+        "ar": "مبادئ أخلاقيات الذكاء الاصطناعي من سدايا، إصدار 2025: 7 مبادئ وضوابط لكل من يطوّر أنظمة الذكاء الاصطناعي أو ينشرها أو يستخدمها في السعودية."
+      },
+      "summary_plain": {
+        "en": "The Saudi rules of good practice for AI: fairness, privacy, safety, transparency and who is responsible.",
+        "ar": "قواعد الممارسة السليمة للذكاء الاصطناعي في السعودية: العدالة والخصوصية والسلامة والشفافية وتحديد المسؤوليات."
+      },
+      "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+      "publisher": "Saudi Data and AI Authority (SDAIA)",
+      "official": true,
+      "official_evidence": "https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx",
+      "company": "sdaia",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "ai-ethics",
+        "governance",
+        "responsible-ai"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "general",
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "sdaia-genai-guidelines",
+      "type": "guide",
+      "name": "SDAIA Generative AI Guidelines for Government",
+      "summary": {
+        "en": "SDAIA's 2025 guidelines for the safe use of generative AI in Saudi government entities, with roles and a checklist. A public edition also exists.",
+        "ar": "إرشادات سدايا لعام 2025 للاستخدام الآمن للذكاء الاصطناعي التوليدي في الجهات الحكومية السعودية، تحدّد الأدوار وتضم قائمة تحقق، مع إصدار آخر موجّه للعموم."
+      },
+      "summary_plain": {
+        "en": "Saudi guidance on how staff can use tools like ChatGPT safely, with clear roles and checks.",
+        "ar": "إرشادات سعودية لاستخدام الموظفين أدوات مثل ChatGPT بأمان، مع أدوار واضحة وخطوات للتحقق."
+      },
+      "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf",
+      "publisher": "Saudi Data and AI Authority (SDAIA)",
+      "official": true,
+      "official_evidence": "https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx",
+      "company": "sdaia",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "generative-ai",
+        "guidelines",
+        "government"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "uae-ai-ethics-guidelines",
+      "type": "guide",
+      "name": "UAE AI Ethics Principles and Guidelines",
+      "summary": {
+        "en": "The UAE AI Office's AI Ethics Principles and Guidelines (December 2022) for the responsible development and use of AI.",
+        "ar": "مبادئ وإرشادات أخلاقيات الذكاء الاصطناعي من مكتب الذكاء الاصطناعي في الإمارات، صدرت في ديسمبر 2022 لتطوير الذكاء الاصطناعي واستخدامه بمسؤولية."
+      },
+      "summary_plain": {
+        "en": "The UAE's guide to using AI in a fair, safe and accountable way.",
+        "ar": "دليل الإمارات لاستخدام الذكاء الاصطناعي بعدالة وأمان، مع وضوح المسؤولية والمساءلة."
+      },
+      "url": "https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf",
+      "publisher": "UAE Artificial Intelligence Office",
+      "official": true,
+      "official_evidence": "https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf",
+      "company": "uae-ai-office",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "ai-ethics",
+        "governance",
+        "responsible-ai"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "general",
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "uae-genai-applications-guide",
+      "type": "guide",
+      "name": "UAE Guide to Leading Generative AI Applications",
+      "summary": {
+        "en": "The UAE AI Office's May 2026 guide to leading generative AI tools, such as ChatGPT, Midjourney and ElevenLabs, with use cases for each.",
+        "ar": "دليل مكتب الذكاء الاصطناعي في الإمارات الصادر في مايو 2026 لأبرز أدوات الذكاء الاصطناعي التوليدي، مثل ChatGPT وMidjourney وElevenLabs، مع أمثلة لاستخدام كل أداة."
+      },
+      "summary_plain": {
+        "en": "A short official guide to the best-known AI tools and what your team can do with each one.",
+        "ar": "دليل رسمي مختصر لأشهر أدوات الذكاء الاصطناعي وما يمكن لفريقك إنجازه بكل أداة."
+      },
+      "url": "https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf",
+      "publisher": "UAE Artificial Intelligence Office",
+      "official": true,
+      "official_evidence": "https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf",
+      "company": "uae-ai-office",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "generative-ai",
+        "ai-adoption",
+        "use-cases"
+      ],
+      "audience": [
+        "leader",
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1865,6 +2240,44 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "acegpt-v2",
+      "type": "model",
+      "name": "AceGPT v2",
+      "summary": {
+        "en": "Open Arabic LLMs in 8B, 32B and 70B sizes, each with a base and a chat model, from KAUST, CUHK-Shenzhen and SRIBD.",
+        "ar": "نماذج لغوية عربية كبيرة مفتوحة من KAUST وCUHK-Shenzhen وSRIBD، بأحجام 8B و32B و70B، ولكل حجم نموذج أساسي وآخر للمحادثة."
+      },
+      "url": "https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat",
+      "repo": "FreedomIntelligence/AceGPT",
+      "publisher": "FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/FreedomIntelligence",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "llm",
+        "open-weights",
+        "chat"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "allam-7b-instruct",
       "type": "model",
       "name": "ALLaM 7B Instruct (preview)",
@@ -1931,6 +2344,45 @@
       ],
       "tasks": [
         "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "bimedix2",
+      "type": "model",
+      "name": "BiMediX2",
+      "summary": {
+        "en": "MBZUAI's Arabic-English medical model that reads text and medical images, in sizes from 4B to 70B. Non-commercial licence.",
+        "ar": "نموذج طبي من MBZUAI بالعربية والإنجليزية يقرأ النصوص والصور الطبية، بأحجام من 4B إلى 70B، بترخيص للاستخدام غير التجاري."
+      },
+      "url": "https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127",
+      "repo": "mbzuai-oryx/BiMediX2",
+      "publisher": "MBZUAI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/MBZUAI",
+      "license": "CC-BY-NC-SA-4.0",
+      "company": "mbzuai",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "llm",
+        "medical",
+        "multimodal",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "health"
+      ],
+      "tasks": [
+        "chat-assistant"
       ],
       "works_with": [
         "code"
@@ -2091,6 +2543,44 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "med42",
+      "type": "model",
+      "name": "Med42-v2",
+      "summary": {
+        "en": "Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use.",
+        "ar": "نماذج لغوية كبيرة مفتوحة للاستخدام السريري من M42 في أبوظبي، بحجمَي 8B و70B ومبنية على Llama 3، بالإنجليزية فقط وغير جاهزة للاستخدام السريري الفعلي."
+      },
+      "url": "https://huggingface.co/m42-health/Llama3-Med42-8B",
+      "publisher": "M42",
+      "official": false,
+      "license": "Llama-3",
+      "company": "m42",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "llm",
+        "medical",
+        "clinical",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "health"
+      ],
+      "tasks": [
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "silma-9b-instruct",
       "type": "model",
       "name": "SILMA 9B Instruct",
@@ -2163,6 +2653,44 @@
         "code"
       ],
       "company": "silma-ai",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "telecomgpt-r1",
+      "type": "model",
+      "name": "TelecomGPT-R1",
+      "summary": {
+        "en": "An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis.",
+        "ar": "نموذج استدلال مفتوح للاتصالات بحجم 27B من معهد المستقبل الرقمي في جامعة خليفة، لتشخيص مشكلات الشبكات وإصلاحها وتحليل الأعطال."
+      },
+      "url": "https://huggingface.co/KU-DFI/TelecomGPT-R1",
+      "publisher": "Khalifa University Digital Future Institute (KU-DFI)",
+      "official": false,
+      "license": "Apache-2.0",
+      "company": "khalifa-university",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "llm",
+        "telecom",
+        "reasoning",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "telecom"
+      ],
+      "tasks": [
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -2400,6 +2928,43 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "garabic",
+      "type": "package",
+      "name": "GArabic",
+      "summary": {
+        "en": "A Go library for Arabic text: normalize text, remove diacritics, turn numbers into words and shape Arabic letters for images.",
+        "ar": "مكتبة بلغة Go لمعالجة النصوص العربية: توحيد صيغ النص، وإزالة التشكيل، وتحويل الأرقام إلى كلمات، وتهيئة أشكال الحروف العربية لعرضها في الصور."
+      },
+      "url": "https://github.com/AbdullahDiaa/garabic",
+      "repo": "AbdullahDiaa/garabic",
+      "publisher": "AbdullahDiaa",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "go",
+        "normalization",
+        "building-block"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "klaam",
       "type": "package",
       "name": "klaam",
@@ -2435,6 +3000,44 @@
         "code"
       ],
       "company": "arbml",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "libtashkeel",
+      "type": "package",
+      "name": "libtashkeel",
+      "summary": {
+        "en": "A cross-platform library that adds diacritics (tashkeel) to Arabic text, written in Rust with Python and C/C++ use, using models trained on MSA.",
+        "ar": "مكتبة متعددة المنصات لتشكيل النصوص العربية، مكتوبة بلغة Rust وتدعم الاستخدام مع Python وC/C++، وتعتمد على نماذج مدرّبة على العربية الفصحى المعاصرة."
+      },
+      "url": "https://github.com/mush42/libtashkeel",
+      "repo": "mush42/libtashkeel",
+      "publisher": "mush42",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "nlp",
+        "diacritization",
+        "tashkeel",
+        "rust",
+        "building-block"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -3320,6 +3923,18 @@
       "sector": "general"
     },
     {
+      "id": "diwan",
+      "name": {
+        "en": "Diwan",
+        "ar": "ديوان"
+      },
+      "website": "https://diwan-ai.github.io/",
+      "country": "MENA",
+      "github": "diwan-ai",
+      "huggingface": "diwan-ai",
+      "sector": "general"
+    },
+    {
       "id": "eand",
       "name": {
         "en": "e&",
@@ -3392,6 +4007,16 @@
       "sector": "payments"
     },
     {
+      "id": "inception",
+      "name": {
+        "en": "Inception",
+        "ar": "Inception"
+      },
+      "country": "AE",
+      "huggingface": "inception42",
+      "sector": "language-tech"
+    },
+    {
       "id": "islamic-network",
       "name": {
         "en": "Islamic Network",
@@ -3400,6 +4025,16 @@
       "website": "https://islamic.network/",
       "country": "GLOBAL",
       "sector": "islamic"
+    },
+    {
+      "id": "khalifa-university",
+      "name": {
+        "en": "Khalifa University",
+        "ar": "جامعة خليفة"
+      },
+      "website": "https://www.ku.ac.ae/",
+      "country": "AE",
+      "sector": "education"
     },
     {
       "id": "ksaa",
@@ -3420,6 +4055,17 @@
       "website": "https://leantech.me/",
       "country": "SA",
       "sector": "payments"
+    },
+    {
+      "id": "m42",
+      "name": {
+        "en": "M42",
+        "ar": "M42"
+      },
+      "website": "https://m42.ae/",
+      "country": "AE",
+      "huggingface": "m42-health",
+      "sector": "health"
     },
     {
       "id": "mbzuai",
@@ -3474,6 +4120,16 @@
       "sector": "ecommerce"
     },
     {
+      "id": "nyu-abu-dhabi",
+      "name": {
+        "en": "NYU Abu Dhabi",
+        "ar": "جامعة نيويورك أبوظبي"
+      },
+      "website": "https://nyuad.nyu.edu/",
+      "country": "AE",
+      "sector": "education"
+    },
+    {
       "id": "paymob",
       "name": {
         "en": "Paymob",
@@ -3525,6 +4181,16 @@
       "country": "SA",
       "github": "SallaApp",
       "sector": "ecommerce"
+    },
+    {
+      "id": "sdaia",
+      "name": {
+        "en": "Saudi Data and AI Authority (SDAIA)",
+        "ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)"
+      },
+      "website": "https://sdaia.gov.sa/",
+      "country": "SA",
+      "sector": "government"
     },
     {
       "id": "silma-ai",
@@ -3619,6 +4285,15 @@
       "github": "tiiuae",
       "huggingface": "tiiuae",
       "sector": "general"
+    },
+    {
+      "id": "uae-ai-office",
+      "name": {
+        "en": "UAE Artificial Intelligence Office",
+        "ar": "مكتب الذكاء الاصطناعي"
+      },
+      "country": "AE",
+      "sector": "government"
     },
     {
       "id": "um6p-emines",
@@ -3846,6 +4521,11 @@
         "id": "open-data",
         "ar": "استخدم البيانات العامة والمفتوحة",
         "en": "Use public and open data"
+      },
+      {
+        "id": "plan-ai-adoption",
+        "ar": "خطّط لتبنّي الذكاء الاصطناعي وحوكمته",
+        "en": "Plan AI adoption and governance"
       }
     ],
     "works_with": [

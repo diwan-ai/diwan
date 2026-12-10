@@ -1,0 +1,21 @@
+id: qatar-national-ai-strategy
+type: guide
+name: "National Artificial Intelligence Strategy for Qatar"
+summary:
+  en: "Qatar's national AI strategy (2019), written by QCRI: six pillars, from talent and data to business and ethics, with recommendations."
+  ar: "استراتيجية قطر الوطنية للذكاء الاصطناعي لعام 2019، أعدّها QCRI، وتضم 6 ركائز تشمل المواهب والبيانات والأعمال والأخلاقيات، مع توصيات."
+summary_plain:
+  en: "Qatar's national plan for AI: where the country is going and what it asks of companies."
+  ar: "خطة قطر الوطنية للذكاء الاصطناعي: توجهات الدولة وما تطلبه من الشركات."
+url: https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf
+publisher: "Qatar Computing Research Institute (QCRI)"
+official: true
+official_evidence: https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf
+company: qcri
+regions: [QA]
+tags: [national-strategy, ai-adoption]
+audience: [leader]
+industries: [general, government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

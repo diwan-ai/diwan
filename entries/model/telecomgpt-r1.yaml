@@ -1,0 +1,19 @@
+id: telecomgpt-r1
+type: model
+name: "TelecomGPT-R1"
+summary:
+  en: "An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis."
+  ar: "نموذج استدلال مفتوح للاتصالات بحجم 27B من معهد المستقبل الرقمي في جامعة خليفة، لتشخيص مشكلات الشبكات وإصلاحها وتحليل الأعطال."
+url: https://huggingface.co/KU-DFI/TelecomGPT-R1
+publisher: "Khalifa University Digital Future Institute (KU-DFI)"
+official: false
+license: Apache-2.0
+company: khalifa-university
+regions: [AE]
+tags: [llm, telecom, reasoning, open-weights]
+audience: [researcher, developer]
+industries: [telecom]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

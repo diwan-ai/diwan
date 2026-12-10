@@ -19,6 +19,7 @@ const TYPES = [
   ["plugin", "Plugins", "الإضافات"],
   ["mcp-server", "MCP servers", "خوادم MCP"],
   ["api", "Agent-ready APIs", "واجهات برمجة التطبيقات الجاهزة للوكلاء"],
+  ["guide", "Guides and frameworks", "أدلة وأُطر"],
   ["list", "Other lists", "قوائم أخرى"],
 ];
 

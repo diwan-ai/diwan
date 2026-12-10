@@ -1,0 +1,21 @@
+id: sdaia-genai-guidelines
+type: guide
+name: "SDAIA Generative AI Guidelines for Government"
+summary:
+  en: "SDAIA's 2025 guidelines for the safe use of generative AI in Saudi government entities, with roles and a checklist. A public edition also exists."
+  ar: "إرشادات سدايا لعام 2025 للاستخدام الآمن للذكاء الاصطناعي التوليدي في الجهات الحكومية السعودية، تحدّد الأدوار وتضم قائمة تحقق، مع إصدار آخر موجّه للعموم."
+summary_plain:
+  en: "Saudi guidance on how staff can use tools like ChatGPT safely, with clear roles and checks."
+  ar: "إرشادات سعودية لاستخدام الموظفين أدوات مثل ChatGPT بأمان، مع أدوار واضحة وخطوات للتحقق."
+url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf
+publisher: "Saudi Data and AI Authority (SDAIA)"
+official: true
+official_evidence: https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx
+company: sdaia
+regions: [SA]
+tags: [generative-ai, guidelines, government]
+audience: [leader]
+industries: [government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

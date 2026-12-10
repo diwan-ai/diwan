@@ -1,0 +1,19 @@
+id: aragen-leaderboard
+type: benchmark
+name: "AraGen Leaderboard"
+summary:
+  en: "Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board."
+  ar: "لوحة صدارة من Inception ترتّب نماذج المحادثة العربية في مهام توليد تراعي السياق الثقافي وفق درجة 3C3H، مع لوحة أخرى لاتباع التعليمات بالعربية."
+url: https://huggingface.co/spaces/inception42/Leaderboards
+publisher: "Inception"
+official: true
+official_evidence: https://huggingface.co/inception42
+license: Apache-2.0
+company: inception
+regions: [AE]
+tags: [leaderboard, llm, evaluation, generative]
+audience: [researcher, leader]
+industries: [language-tech]
+tasks: [evaluate-models]
+added: 2026-12-10
+last_checked: 2026-12-10

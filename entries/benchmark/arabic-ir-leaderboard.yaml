@@ -1,0 +1,17 @@
+id: arabic-ir-leaderboard
+type: benchmark
+name: "Arabic Information Retrieval (AIR) Leaderboard"
+summary:
+  en: "Navid AI's leaderboard that ranks retrieval and reranking models for Arabic search and RAG (retrieval-augmented generation)."
+  ar: "لوحة صدارة من Navid AI ترتّب نماذج الاسترجاع وإعادة الترتيب للبحث بالعربية والتوليد المعزّز بالاسترجاع."
+url: https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard
+publisher: "Navid AI"
+official: true
+official_evidence: https://huggingface.co/Navid-AI
+regions: [MENA]
+tags: [leaderboard, retrieval, rag, embeddings]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [evaluate-models, search-arabic-text]
+added: 2026-12-10
+last_checked: 2026-12-10

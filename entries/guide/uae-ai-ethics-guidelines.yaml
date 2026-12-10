@@ -1,0 +1,21 @@
+id: uae-ai-ethics-guidelines
+type: guide
+name: "UAE AI Ethics Principles and Guidelines"
+summary:
+  en: "The UAE AI Office's AI Ethics Principles and Guidelines (December 2022) for the responsible development and use of AI."
+  ar: "مبادئ وإرشادات أخلاقيات الذكاء الاصطناعي من مكتب الذكاء الاصطناعي في الإمارات، صدرت في ديسمبر 2022 لتطوير الذكاء الاصطناعي واستخدامه بمسؤولية."
+summary_plain:
+  en: "The UAE's guide to using AI in a fair, safe and accountable way."
+  ar: "دليل الإمارات لاستخدام الذكاء الاصطناعي بعدالة وأمان، مع وضوح المسؤولية والمساءلة."
+url: https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf
+publisher: "UAE Artificial Intelligence Office"
+official: true
+official_evidence: https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf
+company: uae-ai-office
+regions: [AE]
+tags: [ai-ethics, governance, responsible-ai]
+audience: [leader]
+industries: [general, government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

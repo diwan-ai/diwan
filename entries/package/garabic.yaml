@@ -1,0 +1,19 @@
+id: garabic
+type: package
+name: "GArabic"
+summary:
+  en: "A Go library for Arabic text: normalize text, remove diacritics, turn numbers into words and shape Arabic letters for images."
+  ar: "مكتبة بلغة Go لمعالجة النصوص العربية: توحيد صيغ النص، وإزالة التشكيل، وتحويل الأرقام إلى كلمات، وتهيئة أشكال الحروف العربية لعرضها في الصور."
+url: https://github.com/AbdullahDiaa/garabic
+repo: AbdullahDiaa/garabic
+publisher: "AbdullahDiaa"
+official: false
+license: Apache-2.0
+regions: [MENA]
+tags: [nlp, go, normalization, building-block]
+audience: [developer]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

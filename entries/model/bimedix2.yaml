@@ -1,0 +1,21 @@
+id: bimedix2
+type: model
+name: "BiMediX2"
+summary:
+  en: "MBZUAI's Arabic-English medical model that reads text and medical images, in sizes from 4B to 70B. Non-commercial licence."
+  ar: "نموذج طبي من MBZUAI بالعربية والإنجليزية يقرأ النصوص والصور الطبية، بأحجام من 4B إلى 70B، بترخيص للاستخدام غير التجاري."
+url: https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127
+repo: mbzuai-oryx/BiMediX2
+publisher: "MBZUAI"
+official: true
+official_evidence: https://huggingface.co/MBZUAI
+license: CC-BY-NC-SA-4.0
+company: mbzuai
+regions: [AE]
+tags: [llm, medical, multimodal, open-weights]
+audience: [researcher]
+industries: [health]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

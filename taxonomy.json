@@ -182,6 +182,11 @@
    "id": "open-data",
    "ar": "استخدم البيانات العامة والمفتوحة",
    "en": "Use public and open data"
+  },
+  {
+   "id": "plan-ai-adoption",
+   "ar": "خطّط لتبنّي الذكاء الاصطناعي وحوكمته",
+   "en": "Plan AI adoption and governance"
   }
  ],
  "works_with": [

@@ -1,0 +1,19 @@
+id: med42
+type: model
+name: "Med42-v2"
+summary:
+  en: "Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use."
+  ar: "نماذج لغوية كبيرة مفتوحة للاستخدام السريري من M42 في أبوظبي، بحجمَي 8B و70B ومبنية على Llama 3، بالإنجليزية فقط وغير جاهزة للاستخدام السريري الفعلي."
+url: https://huggingface.co/m42-health/Llama3-Med42-8B
+publisher: "M42"
+official: false
+license: Llama-3
+company: m42
+regions: [AE]
+tags: [llm, medical, clinical, open-weights]
+audience: [researcher, developer]
+industries: [health]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10
