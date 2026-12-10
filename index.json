@@ -1,5 +1,5 @@
 {
-  "count": 117,
+  "count": 116,
   "entries": [
     {
       "id": "aladhan-api",
@@ -1829,51 +1829,6 @@
         "cursor",
         "any-mcp-client"
       ],
-      "added": "2026-12-10",
-      "last_checked": "2026-12-10"
-    },
-    {
-      "id": "nbrain-zatca-mcp",
-      "type": "mcp-server",
-      "name": "NBrain ZATCA MCP",
-      "summary": {
-        "en": "An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing.",
-        "ar": "خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات."
-      },
-      "url": "https://github.com/NBrain-Studio/nbrain-zatca-mcp",
-      "repo": "NBrain-Studio/nbrain-zatca-mcp",
-      "publisher": "NBrain",
-      "official": false,
-      "license": "MIT",
-      "regions": [
-        "SA",
-        "AE"
-      ],
-      "tags": [
-        "e-invoicing",
-        "zatca",
-        "tax"
-      ],
-      "audience": [
-        "business",
-        "developer"
-      ],
-      "industries": [
-        "business-software"
-      ],
-      "tasks": [
-        "e-invoicing"
-      ],
-      "works_with": [
-        "any-mcp-client",
-        "claude",
-        "cursor"
-      ],
-      "company": "nbrain",
-      "summary_plain": {
-        "en": "Lets your AI assistant create e-invoices that follow Saudi ZATCA rules and UAE rules.",
-        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية متوافقة مع متطلبات ZATCA في السعودية ومتطلبات الإمارات."
-      },
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -4908,17 +4863,6 @@
       "sector": "payments"
     },
     {
-      "id": "nbrain",
-      "name": {
-        "en": "NBrain",
-        "ar": "NBrain"
-      },
-      "website": "https://nbra.in/",
-      "country": "EG",
-      "github": "NBrain-Studio",
-      "sector": "business-software"
-    },
-    {
       "id": "noon",
       "name": {
         "en": "noon",
@@ -6087,62 +6031,6 @@
         "origin": "seed",
         "source": "hf-ifm",
         "checked": "2026-12-10"
-      },
-      {
-        "id": "nbrain-arabic-deterministic-rag-1-0-0",
-        "kind": "company-update",
-        "title": {
-          "ar": "NBrain تطلق خادم MCP عربيًا للتوليد الحتمي المعزّز بالاسترجاع",
-          "en": "NBrain releases an Arabic deterministic RAG MCP server"
-        },
-        "date": "2026-12-05",
-        "company": "nbrain",
-        "url": "https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases/tag/v1.0.0",
-        "summary": {
-          "ar": "الإصدار الأول من nbrain-arabic-deterministic-rag يوفّر توحيد النصوص العربية وتجزئتها وتثبيت الاستشهادات باستخدام SHA-256 عبر خادم MCP؛ نُشر إصدار السجل 1.1.0 في 2026-12-06.",
-          "en": "First release of nbrain-arabic-deterministic-rag: Arabic text normalization, a chunker and SHA-256 citation locking, exposed as an MCP server (registry version 1.1.0 on 2026-12-06)."
-        },
-        "origin": "seed",
-        "source": "gh-nbrain-studio-nbrain-arabic-deterministic-rag",
-        "checked": "2026-12-10"
-      },
-      {
-        "id": "nbrain-zatca-mcp-1-1-0",
-        "kind": "release",
-        "title": {
-          "ar": "خادم MCP من NBrain ZATCA بإصدار v1.1.0",
-          "en": "NBrain ZATCA MCP server v1.1.0"
-        },
-        "date": "2026-12-05",
-        "company": "nbrain",
-        "entry": "nbrain-zatca-mcp",
-        "url": "https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0",
-        "summary": {
-          "ar": "يضيف الإصدار v1.1.0 أداة للرقم الضريبي TRN وفق PINT-AE في الإمارات، وتوصيفات لأدوات MCP في Claude، وصورة Docker على GHCR، ونشرًا سحابيًا بنقرة واحدة، بعد ساعات قليلة من v1.0.0.",
-          "en": "v1.1.0 adds a UAE PINT-AE TRN tool, Claude MCP tool annotations, a GHCR Docker image and one-click cloud deploy, a few hours after v1.0.0."
-        },
-        "origin": "seed",
-        "source": "gh-nbrain-studio-nbrain-zatca-mcp",
-        "checked": "2026-12-10"
-      },
-      {
-        "id": "rss-nbrain-podcast-ep-3",
-        "kind": "company-update",
-        "title": {
-          "ar": "الحلقة 03: ويب الوكلاء — إتاحة خدمات ZATCA السعودية عبر بروتوكول سياق النموذج (MCP) وWebMCP",
-          "en": "Ep 03: The Agentic Web — Shipping Saudi ZATCA on Model Context Protocol (MCP) & WebMCP"
-        },
-        "date": "2026-12-05",
-        "company": "nbrain",
-        "url": "https://nbra.in/podcast#ep-3",
-        "summary": {
-          "ar": "كيف حوّل NBrain (nbra.in) والمهندس Nadeem Badr الامتثال لمتطلبات ZATCA السعودية إلى بنية تحتية تعمل فعليًا عبر بروتوكول سياق النموذج (MCP) وWebMCP في Chrome، ليستخدمها وكلاء الذكاء الاصطناعي المستقلون.",
-          "en": "How NBrain (nbra.in) & Eng. Nadeem Badr turned Saudi ZATCA compliance into live Model Context Protocol (MCP) and Chrome WebMCP infrastructure for autonomous AI agents."
-        },
-        "origin": "robot",
-        "source": "rss-nbrain",
-        "checked": "2026-12-10",
-        "ar_machine": true
       },
       {
         "id": "arabybot-mcp-registry",

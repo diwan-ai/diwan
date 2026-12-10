@@ -1,6 +1,6 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 117.
+> Generated from `entries/`. Do not edit by hand. Entries: 116.
 
 [العربية](CATALOG.md)
 
@@ -102,7 +102,7 @@
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts. | jubyuhanna-create | Community | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks. | Salla | ✅ Official | SA |
 
-## MCP servers (33)
+## MCP servers (32)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -118,7 +118,6 @@
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health. | mahdi-salmanzade | Community | AE |
 | [Morocco communes](https://communes.pages.dev) | Open data on Morocco's 1,503 communes (HCP codes, 2014 and 2024 census, boundaries) with an HTTP API and a remote MCP server. | zkousama | Community | MA |
 | [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first. | kuwaitdevs | Community | KW, SA, AE, QA, BH, OM |
-| [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing. | NBrain | Community | SA, AE |
 | [Omran Intelligence MCP](https://omranintelligence.com/ai/) | Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources. | Omran Intelligence | ✅ Official | SA |
 | [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in. | Paymob | ✅ Official | EG |
 | [Quran Gallery Classical Islamic Library MCP](https://qurangallery.com/mcp) | Free remote MCP server of Quran Gallery: search classical Islamic books (Shamela) and cite verbatim Arabic by edition, volume and page. | Quran Gallery | ✅ Official | MENA |

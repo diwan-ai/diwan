@@ -2,7 +2,7 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 117.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 116.
 
 [English](CATALOG.en.md)
 
@@ -104,7 +104,7 @@
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | إضافة ومهارة وكيل لـClaude Code لإخراج العربية بصورة صحيحة، تشمل وصل الحروف والكتابة من اليمين إلى اليسار والنصوص ثنائية الاتجاه والخطوط، في الويب وPDF وWord والرسوم البيانية. | jubyuhanna-create | مجتمعي | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | إضافة رسمية من Salla لـClaude Code وCursor وCodex وGemini CLI، تضم 29 مهارة لبناء تطبيقات Salla وقوالبها وإشعارات الويب. | Salla | ✅ رسمي | SA |
 
-## خوادم MCP (33)
+## خوادم MCP (32)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -120,7 +120,6 @@
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة. | mahdi-salmanzade | مجتمعي | AE |
 | [Morocco communes](https://communes.pages.dev) | بيانات مفتوحة عن 1,503 جماعة في المغرب، تشمل رموز HCP وتعدادَي 2014 و2024 والحدود، مع واجهة برمجة التطبيقات (API) عبر HTTP وخادم MCP عن بُعد. | zkousama | مجتمعي | MA |
 | [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | خادم MCP مجتمعي لواجهة برمجة التطبيقات (API) للمدفوعات في MyFatoorah، يدعم وسائل الدفع والفواتير وحالة الدفع واسترداد المبالغ، مع البدء ببيئة تجريبية. | kuwaitdevs | مجتمعي | KW, SA, AE, QA, BH, OM |
-| [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات. | NBrain | مجتمعي | SA, AE |
 | [Omran Intelligence MCP](https://omranintelligence.com/ai/) | خادم MCP رسمي مجاني للقراءة فقط من Omran Intelligence، يوفّر أسعار بيع العقارات وإيجاراتها والمشاريع وتقييمات الصناديق في السعودية حسب الحي، مع المصادر. | Omran Intelligence | ✅ رسمي | SA |
 | [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | خادم MCP رسمي من Paymob لروابط الدفع، والمعاملات، والأرصدة، والفواتير، مع تسجيل الدخول عبر OAuth. | Paymob | ✅ رسمي | EG |
 | [Quran Gallery Classical Islamic Library MCP](https://qurangallery.com/mcp) | خادم MCP مجاني عن بُعد من Quran Gallery، يتيح البحث في كتب التراث الإسلامي بالمكتبة الشاملة واقتباس نصوصها العربية حرفيًا مع توثيق الطبعة والمجلد والصفحة. | Quran Gallery | ✅ رسمي | MENA |

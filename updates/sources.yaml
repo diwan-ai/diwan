@@ -46,16 +46,6 @@ sources:
     checked: 2026-12-10
     last_item: 2026-10-20
     last_item_title: "v0.4.0: 29 new tools, corrected UAE rules, security fixes"
-  - id: gh-nbrain-studio-nbrain-zatca-mcp
-    kind: github_releases
-    repo: NBrain-Studio/nbrain-zatca-mcp
-    url: https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases.atom
-    mode: releases
-    entry: nbrain-zatca-mcp
-    company: nbrain
-    checked: 2026-12-10
-    last_item: 2026-12-05
-    last_item_title: v1.1.0 - UAE PINT-AE TRN Tool, Claude MCP Annotations, GHCR Docker & 1-Click
   - id: gh-quran-quran-mcp
     kind: github_releases
     repo: quran/quran-mcp
@@ -233,15 +223,6 @@ sources:
     last_item: 2026-11-26
     last_item_title: v0.9.1-beta
     prereleases: true
-  - id: gh-nbrain-studio-nbrain-arabic-deterministic-rag
-    kind: github_releases
-    repo: NBrain-Studio/nbrain-arabic-deterministic-rag
-    url: https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases.atom
-    mode: releases
-    company: nbrain
-    checked: 2026-12-10
-    last_item: 2026-12-06
-    last_item_title: v1.1.0
   - id: gh-ifm-ai-jaisvoice
     kind: github_releases
     repo: ifm-ai/JaisVoice
@@ -379,13 +360,6 @@ sources:
     checked: 2026-12-10
     last_item: 2026-10-12
     note: Mostly marketing articles about AI agents. Publish only launch/product items; drop thought-leadership (see filters.md).
-  - id: rss-nbrain
-    kind: rss
-    url: https://nbra.in/feed.xml
-    company: nbrain
-    checked: 2026-12-10
-    last_item: 2026-12-05
-    note: NBrain podcast feed (also at /podcast/feed.xml). Episodes about MCP/ZATCA. Low priority.
   - id: rss-stanford-crfm
     kind: rss
     url: https://crfm.stanford.edu/feed.xml
@@ -490,13 +464,6 @@ mcp_registry_watch:
     company: quran-foundation
     entry: quran-mcp
     last_item: 2026-12-09
-  - name: io.github.NBrain-Studio/nbrain-zatca-mcp
-    company: nbrain
-    entry: nbrain-zatca-mcp
-    last_item: 2026-12-05
-  - name: io.github.NBrain-Studio/*
-    company: nbrain
-    last_item: 2026-12-06
   - name: io.github.mahdi-salmanzade/mcp-dubai
     entry: mcp-dubai
     last_item: 2026-10-20
