@@ -18,7 +18,7 @@
       }
     },
     "website": { "type": "string", "format": "uri", "pattern": "^https://", "description": "the main website; only when we checked that it loads" },
-    "country": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD"], "description": "GLOBAL = outside the region; MENA = many countries or not known" },
+    "country": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD", "MR", "SO", "DJ", "KM"], "description": "GLOBAL = outside the region; MENA = many countries or not known" },
     "github": { "type": "string", "pattern": "^[A-Za-z0-9-]+$", "description": "GitHub org login" },
     "huggingface": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+$", "description": "Hugging Face org name" },
     "logo": { "type": "string", "format": "uri", "pattern": "^https://" },

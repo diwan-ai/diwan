@@ -1,0 +1,41 @@
+# Iraq (العراق): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: iq
+name:
+  ar: العراق
+  en: Iraq
+region: other
+summary:
+  ar: لدى العراق لجنة عليا للذكاء الاصطناعي ومركز وطني للذكاء الاصطناعي تابع لمكتب رئيس مجلس الوزراء. ولا تزال الاستراتيجية الوطنية للذكاء الاصطناعي قيد الإعداد، وقد ناقشتها وزارة التخطيط في أبريل 2026 إلى جانب نموذج لغوي كبير سيادي عراقي مخطط له. ولم يُعثر على استراتيجية منشورة أو قواعد للذكاء الاصطناعي أو قانون لحماية البيانات الشخصية على المواقع الرسمية.
+  en: Iraq has a Higher Committee for Artificial Intelligence and a National AI Center under the Prime Minister's Office; a national AI strategy is still being drafted, and in April 2026 the Ministry of Planning discussed it together with a planned sovereign Iraqi LLM. No published strategy, AI rules or personal data protection law were found on official sites.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: اللجنة العليا للذكاء الاصطناعي (الاجتماع الثالث برئاسة وزير التخطيط، 3 فبراير 2025)
+      en: Higher Committee for Artificial Intelligence (third meeting chaired by the Minister of Planning, 3 Feb 2025)
+    role: ai
+    url: https://mop.gov.iq/archives/29001
+  - name:
+      ar: وزارة التخطيط
+      en: Ministry of Planning
+    role: ai
+    url: https://mop.gov.iq/
+  - name:
+      ar: وزارة الاتصالات
+      en: Ministry of Communications
+    role: digital
+    url: https://moc.gov.iq/
+  - name:
+      ar: بوابة أور للخدمات الحكومية الإلكترونية (مكتب رئيس مجلس الوزراء)
+      en: Ur e-government portal (Prime Minister's Office)
+    role: digital
+    url: https://ur.gov.iq/
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: اجتماع وزارة التخطيط بشأن الاستراتيجية الوطنية للذكاء الاصطناعي ونموذج لغوي وطني سيادي (Iraq LLM)، 26 أبريل 2026
+      en: Ministry of Planning meeting on the national AI strategy and a sovereign national language model (Iraq LLM), 26 April 2026
+    url: https://mop.gov.iq/archives/37219
+sources_checked: 2026-12-10
+notes: The strategy (reported by press as INSAIN, first reviewed by the Higher Committee in August 2024) has no published official text; the Ministry of Planning page of 26 April 2026 says its goals are still being refined to be measurable. The National AI Center (المركز الوطني للذكاء الاصطناعي) is named on that page as part of the Prime Minister's Office, but no own website was found. pmo.iq, ina.iq (state news agency) and cmc.iq are behind Cloudflare (403) and could not be read. iraqi.ai did not answer. The Iraq LLM is a plan, not a released model. No national open data portal was found. Iraq has no personal data protection law in force that we could confirm on an official site.

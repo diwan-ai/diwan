@@ -1,0 +1,53 @@
+# Mauritania (موريتانيا): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: mr
+name:
+  ar: موريتانيا
+  en: Mauritania
+region: maghreb
+summary:
+  ar: نشرت وزارة التحول الرقمي والابتكار وعصرنة الإدارة في موريتانيا الاستراتيجية الوطنية للذكاء الاصطناعي للفترة 2025-2029 في يوليو 2024، باللغتين الإنجليزية والعربية، إلى جانب استراتيجية وطنية للبيانات المفتوحة والقابلة للتشغيل البيني لعام 2023.
+  en: Mauritania's Ministry of Digital Transformation, Innovation and Modernization of Administration published a National AI Strategy for 2025-2029 in July 2024, in English and Arabic, alongside a 2023 national open and interoperable data strategy.
+strategy_status: published
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في موريتانيا 2025-2029
+      en: The National Artificial Intelligence Strategy of Mauritania 2025-2029
+    year: 2024
+    publisher:
+      ar: وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)
+      en: Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)
+    url: https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-EN-Final-26-07-2024-.pdf
+    lang:
+      - en
+      - ar
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في موريتانيا 2025-2029 (ملف PDF بالعربية)
+      en: The National Artificial Intelligence Strategy of Mauritania 2025-2029 (Arabic PDF)
+    year: 2024
+    publisher:
+      ar: وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)
+      en: Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)
+    url: https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-AR-Final-26-07-2024-.pdf
+    lang:
+      - ar
+  - title:
+      ar: الاستراتيجية الوطنية للبيانات المفتوحة والقابلة للتشغيل البيني
+      en: Stratégie nationale de données ouvertes et interopérables
+    year: 2023
+    publisher:
+      ar: وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)
+      en: MTNIMA
+    url: https://mtnima.gov.mr/wp-content/uploads/2024/07/Strategie-de-donnees.pdf
+    lang:
+      - fr
+authorities:
+  - name:
+      ar: وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)
+      en: Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)
+    role: digital
+    url: https://www.mtnima.gov.mr/
+laws: []
+national_models: []
+initiatives: []
+sources_checked: 2026-12-10
+notes: "Arabic strategy PDF: https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-AR-Final-26-07-2024-.pdf (live). Data protection Law 2017-020 and its authority (APD) exist per ILO NATLEX and trackers, but no official text or APD website was found, and its entry into force is disputed by sources. No open data portal found (data.gov.mr did not answer)."

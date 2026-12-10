@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/diwan-ai/diwan/schema/country.schema.json",
+  "title": "Diwan country AI profile (countries/<id>.yaml)",
+  "description": "Facts only. Every item has an official source link. No score and no ranking.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "region", "summary", "strategy_status", "strategy", "authorities", "laws", "national_models", "initiatives", "sources_checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z]{2}$", "description": "ISO 3166-1 alpha-2 code in lower case; the file name" },
+    "name": { "$ref": "#/$defs/text" },
+    "region": { "enum": ["gcc", "levant", "nile", "maghreb", "horn", "other"] },
+    "summary": { "$ref": "#/$defs/longtext" },
+    "strategy_status": { "enum": ["published", "announced", "none"], "description": "published = official strategy text online; announced = adopted or presented, no full official text found; none = no national AI strategy found" },
+    "strategy": { "type": "array", "items": { "$ref": "#/$defs/document" } },
+    "authorities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role", "url"],
+        "properties": {
+          "name": { "$ref": "#/$defs/text" },
+          "role": { "enum": ["ai", "data", "digital", "cyber", "other"], "description": "ai = leads AI policy; data = data protection or data office; digital = digital government or ICT; cyber = cyber security" },
+          "url": { "$ref": "#/$defs/url" },
+          "company": { "$ref": "#/$defs/id", "description": "optional: a companies/ id when the authority has a company file" }
+        }
+      }
+    },
+    "laws": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "year", "kind", "url"],
+        "properties": {
+          "title": { "$ref": "#/$defs/text" },
+          "year": { "type": ["integer", "null"], "minimum": 1990, "maximum": 2100, "description": "null when the source shows no clear year" },
+          "kind": { "enum": ["data-protection", "ai-law", "ai-guideline", "other"] },
+          "url": { "$ref": "#/$defs/url" },
+          "entry": { "$ref": "#/$defs/id", "description": "optional: the Diwan entry id of the same document" }
+        }
+      }
+    },
+    "national_models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url"],
+        "properties": {
+          "name": { "$ref": "#/$defs/text" },
+          "url": { "$ref": "#/$defs/url" },
+          "entry": { "$ref": "#/$defs/id", "description": "optional: the Diwan entry id of the model" }
+        }
+      }
+    },
+    "open_data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url"],
+      "properties": { "name": { "$ref": "#/$defs/text" }, "url": { "$ref": "#/$defs/url" } }
+    },
+    "initiatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url"],
+        "properties": { "title": { "$ref": "#/$defs/text" }, "url": { "$ref": "#/$defs/url" } }
+      }
+    },
+    "sources_checked": { "type": "string", "format": "date", "description": "the day every link above was checked" },
+    "notes": { "type": "string", "description": "research notes in English: blocked sites, facts we could not verify (these stay out of the lists)" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ar", "en"],
+      "properties": { "ar": { "type": "string", "minLength": 2, "maxLength": 300 }, "en": { "type": "string", "minLength": 2, "maxLength": 300 } }
+    },
+    "longtext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ar", "en"],
+      "properties": { "ar": { "type": "string", "minLength": 20, "maxLength": 700 }, "en": { "type": "string", "minLength": 20, "maxLength": 700 } }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "year", "publisher", "url"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "year": { "type": ["integer", "null"], "minimum": 1990, "maximum": 2100 },
+        "publisher": { "$ref": "#/$defs/text" },
+        "url": { "$ref": "#/$defs/url" },
+        "lang": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]{2}$" }, "description": "languages of the document" },
+        "entry": { "$ref": "#/$defs/id", "description": "optional: the Diwan entry id of the same document" }
+      }
+    }
+  }
+}

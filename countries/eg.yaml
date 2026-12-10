@@ -1,0 +1,104 @@
+# Egypt (مصر): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: eg
+name:
+  ar: مصر
+  en: Egypt
+region: nile
+summary:
+  ar: تنفذ مصر الإصدار الثاني من الاستراتيجية الوطنية للذكاء الاصطناعي (2025-2030) بقيادة المجلس الوطني للذكاء الاصطناعي، إلى جانب ميثاق الذكاء الاصطناعي المسؤول الصادر في 2023، وإرشادات وطنية للذكاء الاصطناعي الجدير بالثقة والذكاء الاصطناعي التوليدي صدرت في 2026. وفي فبراير 2026، أعلنت وزارة الاتصالات وتكنولوجيا المعلومات عن Karnak، وهو نموذج لغوي كبير وطني باللغة العربية أتاحه مركز الابتكار التطبيقي التابع لها بشكل مفتوح.
+  en: Egypt runs a second National AI Strategy (2025-2030) led by the National Council for Artificial Intelligence, with a 2023 Responsible AI Charter and 2026 national guidelines for trustworthy and generative AI. In February 2026 the Ministry of Communications and IT announced Karnak, a national Arabic LLM published openly by its Applied Innovation Center.
+strategy_status: published
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في مصر — الإصدار الثاني (2025-2030)
+      en: Egypt National Artificial Intelligence Strategy - Second Edition (2025-2030)
+    year: 2025
+    publisher:
+      ar: المجلس الوطني للذكاء الاصطناعي (NCAI)
+      en: National Council for Artificial Intelligence (NCAI)
+    url: https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf
+    lang:
+      - en
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في مصر (الإصدار الأول)
+      en: Egypt National Artificial Intelligence Strategy (first edition)
+    year: 2021
+    publisher:
+      ar: المجلس الوطني للذكاء الاصطناعي (NCAI)
+      en: National Council for Artificial Intelligence (NCAI)
+    url: https://ai.gov.eg/SynchedFiles/en/Resources/Egypt%20National%20AI%20Strategy-%20English.pdf
+    lang:
+      - en
+authorities:
+  - name:
+      ar: المجلس الوطني للذكاء الاصطناعي (NCAI)
+      en: National Council for Artificial Intelligence (NCAI)
+    role: ai
+    url: https://ai.gov.eg/
+  - name:
+      ar: وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)
+      en: Ministry of Communications and Information Technology (MCIT)
+    role: digital
+    url: https://mcit.gov.eg/en/Artificial_Intelligence
+  - name:
+      ar: مركز حماية البيانات الشخصية (PDPC)
+      en: Personal Data Protection Center (PDPC)
+    role: data
+    url: https://pdpc.gov.eg/
+  - name:
+      ar: مركز الابتكار التطبيقي (AIC)، وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)
+      en: Applied Innovation Center (AIC), MCIT
+    role: ai
+    url: https://aic.gov.eg/
+  - name:
+      ar: هيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA)
+      en: Information Technology Industry Development Agency (ITIDA)
+    role: digital
+    url: https://www.itida.gov.eg/
+laws:
+  - title:
+      ar: قانون حماية البيانات الشخصية رقم 151 لسنة 2020 (بإشراف مركز حماية البيانات الشخصية، PDPC)
+      en: Personal Data Protection Law No. 151 of 2020 (supervised by the PDPC)
+    year: 2020
+    kind: data-protection
+    url: https://pdpc.gov.eg/
+  - title:
+      ar: الميثاق المصري للذكاء الاصطناعي المسؤول، الإصدار 1.0
+      en: Egyptian Charter for Responsible AI v1.0
+    year: 2023
+    kind: ai-guideline
+    url: https://ai.gov.eg/SynchedFiles/en/Resources/Egyptian%20Charter%20For%20Responsible%20AI.pdf
+  - title:
+      ar: الإرشادات الوطنية المصرية للذكاء الاصطناعي الجدير بالثقة والمسؤول (الإصدار 2.0)
+      en: Egypt National Guidelines for Trustworthy and Responsible AI (edition 2.0)
+    year: 2026
+    kind: ai-guideline
+    url: https://ai.gov.eg/SynchedFiles/ar/Resources/Egypt%20National%20Guidelines%20for%20Trustworthy%20and%20Responsible%20AI.pdf
+  - title:
+      ar: دليل الإطار الوطني لحوكمة الذكاء الاصطناعي في مصر
+      en: Guide to Egypt's National AI Governance Framework
+    year: 2026
+    kind: ai-guideline
+    url: https://ai.gov.eg/SynchedFiles/ar/Resources/Guide%20to%20Egypt%E2%80%99s%20National%20AI%20Governance%20Framework.pdf
+  - title:
+      ar: الإرشادات الوطنية المصرية للذكاء الاصطناعي التوليدي، الإصدار 1.0
+      en: Egypt's National Generative AI Guidelines v1.0
+    year: 2026
+    kind: ai-guideline
+    url: https://ai.gov.eg/SynchedFiles/ar/Resources/EGYPT%20National%20Guidlines%20for%20Generative%20AI.pdf
+national_models:
+  - name:
+      ar: Karnak (Karnak-40B، Karnak-6B؛ مركز الابتكار التطبيقي)
+      en: Karnak (Karnak-40B, Karnak-6B; Applied Innovation Center)
+    url: https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0
+initiatives:
+  - title:
+      ar: إطلاق النموذج اللغوي الكبير الوطني Karnak في قمة «عالم الذكاء الاصطناعي» للشرق الأوسط وأفريقيا في مصر (فبراير 2026)
+      en: Karnak national LLM launch at Ai Everything MEA Egypt (Feb 2026)
+    url: https://itida.gov.eg/English/PressReleases/Pages/egypt-national-ai-karnak-llm-launch-Ai-Everything-MEA-2026.aspx
+  - title:
+      ar: منصة مصر الرقمية للخدمات الحكومية
+      en: Digital Egypt government services platform
+    url: https://digital.gov.eg/
+sources_checked: 2026-12-10
+notes: ai.gov.eg and pdpc.gov.eg are JavaScript apps; deep pages could not be read, so PDF links are used. The 2026 guideline PDFs name the council 'National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies' (renamed). The official text of Law 151/2020 and its 2025 executive regulations was not found on a government domain; the PDPC home page is linked instead. Karnak benchmark claims are MCIT's own and were not checked. digital.gov.eg answered 200 once and timed out on a second check today (flaky). No official open data portal was reachable (data.gov.eg did not answer). Karnak is not yet a Diwan entry (candidate).

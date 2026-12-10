@@ -1,0 +1,47 @@
+# Kuwait (الكويت): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: kw
+name:
+  ar: الكويت
+  en: Kuwait
+region: gcc
+summary:
+  ar: تصدر هيئة الاتصالات وتقنية المعلومات (CITRA) في الكويت قواعد خصوصية البيانات وتصنيفها، ونشرت في 2026 استراتيجية وطنية للاتصال في عصر الجيل الخامس المتقدم والذكاء الاصطناعي. وتشير تقارير إلى أن الاستراتيجية الوطنية للذكاء الاصطناعي (2025-2028)، التي أعدها الجهاز المركزي لتكنولوجيا المعلومات، ما زالت مسودة؛ ولم يُعثر على نص رسمي نهائي لها.
+  en: Kuwait's telecom and IT regulator CITRA issues data privacy and data classification rules, and in 2026 published a national 5G-Advanced and AI Era connectivity strategy. A national AI strategy (2025-2028) prepared by the Central Agency for Information Technology has been reported as a draft; no official final text was found.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: هيئة الاتصالات وتقنية المعلومات (CITRA)
+      en: Communication and Information Technology Regulatory Authority (CITRA)
+    role: data
+    url: https://www.citra.gov.kw/sites/en/Pages/default.aspx
+  - name:
+      ar: الجهاز المركزي لتكنولوجيا المعلومات (CAIT)
+      en: Central Agency for Information Technology (CAIT)
+    role: digital
+    url: https://www.cait.gov.kw/
+laws:
+  - title:
+      ar: قرار هيئة الاتصالات وتقنية المعلومات (CITRA) رقم 42 لسنة 2021 بشأن لائحة حماية خصوصية البيانات
+      en: CITRA Resolution No. 42 of 2021 on the Data Privacy Protection Regulation
+    year: 2021
+    kind: data-protection
+    url: https://www.citra.gov.kw/sites/en/LegalReferences/Resolution-No-42-On-Data-Privacy-Protection-Regulation.pdf
+  - title:
+      ar: سياسة تصنيف البيانات لهيئة الاتصالات وتقنية المعلومات (CITRA)
+      en: CITRA Data Classification Policy
+    year: null
+    kind: other
+    url: https://www.citra.gov.kw/sites/en/LegalReferences/Data_Classification_Policy.pdf
+national_models: []
+initiatives:
+  - title:
+      ar: "الكويت في عصر الجيل الخامس المتقدم والذكاء الاصطناعي: الاستراتيجية الوطنية للاتصال (CITRA، 2026)"
+      en: "Kuwait 5G-A & AI Era: National Connectivity Strategy (CITRA, 2026)"
+    url: https://www.citra.gov.kw/sites/en/ReportsNdata/Kuwait%205G-Advanced%20and%20AI%20Era.pdf
+  - title:
+      ar: وفد الكويت (CITRA، CAIT) في الحوار العالمي الأول للأمم المتحدة بشأن حوكمة الذكاء الاصطناعي، جنيف، يوليو 2026
+      en: Kuwait delegation (CITRA, CAIT) at the first UN Global Dialogue on AI Governance, Geneva, July 2026
+    url: https://www.citra.gov.kw/sites/en/Pages/NewsDetails.aspx?NewsID=121
+sources_checked: 2026-12-10
+notes: cait.gov.kw did not answer (timeout) on 2026-12-10, so the draft Kuwait National AI Strategy 2025-2028 (reported by dig.watch and a BCG-based release as prepared by CAIT) could not be checked and is not listed. Law firms report that CITRA Resolution No. 26 of 2024 replaced Resolution 42 of 2021 (in force February 2024); the official text of 26/2024 was not found on citra.gov.kw, so the older live text is listed. Scope of the regulation (all sectors vs CITRA licensees) differs between sources. The CITRA 5G-A & AI Era document (p.42) says Kuwait 'has not yet established a dedicated AI regulatory framework' and describes a five-pillar AI governance architecture CITRA is studying. e.gov.kw (open data page) returned 403, so open_data is omitted. CAIT URL kept as the official agency home although it did not load.

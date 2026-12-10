@@ -1,0 +1,131 @@
+# United Arab Emirates (الإمارات): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: ae
+name:
+  ar: الإمارات
+  en: United Arab Emirates
+region: gcc
+summary:
+  ar: أطلقت الإمارات استراتيجيتها للذكاء الاصطناعي في أكتوبر 2017، مستهدفة عام 2031، وأصدرت في 2024 ميثاقًا وطنيًا لتطوير الذكاء الاصطناعي واستخدامه. وينظم المرسوم بقانون اتحادي رقم 45 لسنة 2021 حماية البيانات الشخصية على المستوى الاتحادي. وتنشر جهات بحثية مدعومة حكوميًا نماذج مفتوحة تدعم العربية، منها Falcon من معهد الابتكار التكنولوجي (TII) وJais.
+  en: The UAE launched its Strategy for Artificial Intelligence in October 2017 (target year 2031) and in 2024 issued a national Charter for the Development and Use of AI; federal personal data is covered by Decree-Law No. 45 of 2021. State-backed research bodies publish open Arabic-capable models, including Falcon (TII) and Jais.
+strategy_status: published
+strategy:
+  - title:
+      ar: استراتيجية الإمارات للذكاء الاصطناعي (صفحة)
+      en: UAE Strategy for Artificial Intelligence (page)
+    year: 2017
+    publisher:
+      ar: حكومة الإمارات (u.ae) / مكتب الذكاء الاصطناعي
+      en: UAE Government (u.ae) / UAE AI Office
+    url: https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/Ai/uae-strategy-for-artificial-intelligence
+    lang:
+      - en
+      - ar
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي 2031 لدولة الإمارات (PDF)
+      en: UAE National Strategy for Artificial Intelligence 2031 (PDF)
+    year: 2018
+    publisher:
+      ar: مكتب الذكاء الاصطناعي
+      en: UAE AI Office
+    url: https://assets.u.ae/api/public/content/deed2bf9d68244ab8119c27f2c52813f?v=87559d49
+    lang:
+      - en
+authorities:
+  - name:
+      ar: مكتب الذكاء الاصطناعي (وزير الدولة للذكاء الاصطناعي والاقتصاد الرقمي وتطبيقات العمل عن بُعد)
+      en: UAE Artificial Intelligence Office (Minister of State for AI, Digital Economy and Remote Work Applications)
+    role: ai
+    url: https://ai.gov.ae/
+    company: uae-ai-office
+  - name:
+      ar: مجلس الإمارات للذكاء الاصطناعي
+      en: UAE Council for Artificial Intelligence
+    role: ai
+    url: https://ai.gov.ae/ai_council/
+  - name:
+      ar: الهيئة العامة لتنظيم قطاع الاتصالات والحكومة الرقمية (TDRA)
+      en: Telecommunications and Digital Government Regulatory Authority (TDRA)
+    role: digital
+    url: https://tdra.gov.ae/en
+  - name:
+      ar: دبي الرقمية
+      en: Digital Dubai Authority
+    role: digital
+    url: https://www.digitaldubai.ae/
+  - name:
+      ar: مجلس الذكاء الاصطناعي والتكنولوجيا المتقدمة (AIATC)، أبوظبي
+      en: Artificial Intelligence and Advanced Technology Council (AIATC), Abu Dhabi
+    role: ai
+    url: https://wam.ae/en/article/b1a3aww-his-capacity-ruler-abu-dhabi-uae-president-issues
+laws:
+  - title:
+      ar: مرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية (صفحة تعريفية)
+      en: Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (overview page)
+    year: 2021
+    kind: data-protection
+    url: https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws
+  - title:
+      ar: مرسوم بقانون اتحادي رقم 45 لسنة 2021 (النص العربي)
+      en: Federal Decree-Law No. 45 of 2021 (Arabic text)
+    year: 2021
+    kind: data-protection
+    url: https://assets.u.ae/api/public/content/954629a06cc64fd887771ce3273d6154?v=21d88839
+  - title:
+      ar: قانون حماية البيانات في مركز دبي المالي العالمي (DIFC)، قانون المركز رقم 5 لسنة 2020
+      en: DIFC Data Protection Law, DIFC Law No. 5 of 2020
+    year: 2020
+    kind: data-protection
+    url: https://assets.u.ae/api/public/content/bb94d503629243a7aa548a8cd387ea86?v=df38af26
+  - title:
+      ar: ميثاق الإمارات لتطوير الذكاء الاصطناعي واستخدامه
+      en: UAE Charter for the Development and Use of Artificial Intelligence
+    year: 2024
+    kind: ai-guideline
+    url: https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/Ai/The-UAE-Charter-for-the-Development-and-Use-of-Artificial-Intelligence
+  - title:
+      ar: دليل أخلاقيات الذكاء الاصطناعي
+      en: AI Ethics Guide
+    year: 2022
+    kind: ai-guideline
+    url: https://assets.u.ae/api/public/content/893c940c21c4403ea8df7faad66a889e?v=b2f9c1a1
+  - title:
+      ar: دليل تبنّي الذكاء الاصطناعي في الخدمات الحكومية
+      en: AI Adoption Guideline in Government Services
+    year: null
+    kind: ai-guideline
+    url: https://assets.u.ae/api/public/content/efd38f961c104415a22db5e177a73e02?v=57989b9e
+national_models:
+  - name:
+      ar: Falcon (TII)
+      en: Falcon (TII)
+    url: https://huggingface.co/tiiuae
+    entry: falcon-h1-arabic
+  - name:
+      ar: Jais
+      en: Jais
+    url: https://huggingface.co/MBZUAI-IFM
+    entry: jais
+open_data:
+  name:
+    ar: بيانات، منصة البيانات المفتوحة لدولة الإمارات
+    en: Bayanat, the UAE Open Data Portal
+  url: https://bayanat.ae/en
+initiatives:
+  - title:
+      ar: موارد الذكاء الاصطناعي على البوابة الرسمية لدولة الإمارات (الاستراتيجية والأخلاقيات وأدلة الذكاء الاصطناعي التوليدي)
+      en: AI resources hub (strategy, ethics, generative AI guides) on the official UAE portal
+    url: https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence/ai-resources
+  - title:
+      ar: الذكاء الاصطناعي في السياسات الحكومية (الرؤساء التنفيذيون للذكاء الاصطناعي في الجهات الاتحادية، ورخصة الذكاء الاصطناعي والبرمجة، ويوم الإمارات للبرمجة)
+      en: AI in government policies (Chief AI Officers in federal entities, AI and coding licence, UAE Codes Day)
+    url: https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence/artificial-intelligence-in-government-policies
+  - title:
+      ar: معهد الابتكار التكنولوجي (TII) يطلق نموذج Falcon 40B مفتوح المصدر (المكتب الإعلامي لحكومة أبوظبي)
+      en: TII launches open-source Falcon 40B (Abu Dhabi Media Office)
+    url: https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-open-source-falcon-40b-almodel-for-research-and-commercial-use/
+  - title:
+      ar: استراتيجية الحكومة الرقمية لدولة الإمارات 2025
+      en: UAE Digital Government Strategy 2025
+    url: https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/government-services-and-digital-transformation/uae-national-digital-government-strategy
+sources_checked: 2026-12-10
+notes: "ai.gov.ae, uaelegislation.gov.ae, inceptionai.ai, mbzuai.ac.ae and dubaiai.ae return Cloudflare/WAF 403 to automated checks, so documents are linked from the official u.ae portal and its assets.u.ae copies (all answered 200). The ai.gov.ae links (AI Office, AI Council) are taken from u.ae pages and could not be opened directly. Years read from the PDFs: strategy PDF mentions February 2018 (so year 2018), AI Ethics Guide is dated 2022. The AI Adoption Guideline has no clear date (it cites 2022 indexes), so year is null. The Strategy launch (October 2017) is stated on u.ae. ADGM data protection regulations exist but no official ADGM page was checked. The Jais link is MBZUAI's Institute of Foundation Models Hugging Face org (the Diwan entry 'jais' points to huggingface.co/IFM)."

@@ -1,0 +1,26 @@
+# Sudan (السودان): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: sd
+name:
+  ar: السودان
+  en: Sudan
+region: nile
+summary:
+  ar: لا توجد في السودان استراتيجية وطنية منشورة للذكاء الاصطناعي. وتتولى وزارة الاتصالات والتحول الرقمي قيادة السياسات الرقمية، وأُطلقت الهيئة السودانية للأمن السيبراني في يناير 2026.
+  en: Sudan has no published national AI strategy. The Ministry of Communications and Digital Transformation leads digital policy, and a Sudanese Cybersecurity Authority was launched in January 2026.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: وزارة الاتصالات والتحول الرقمي
+      en: Ministry of Communications and Digital Transformation
+    role: digital
+    url: https://mtdt.gov.sd/
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: إطلاق الهيئة السودانية للأمن السيبراني (يناير 2026)
+      en: Launch of the Sudanese Cybersecurity Authority (Jan 2026)
+    url: https://sca.gov.sd/en/news/sudan-launches-sudanese-cybersecurity-authority
+sources_checked: 2026-12-10
+notes: Press (AllAfrica, Nov 2025) reports a Prime Minister decree creating three bodies under the ministry, including a 'Sudanese Data and Artificial Intelligence Authority'; no official page or decree text was found, so it is not listed. The ministry site has empty 'Strategies' and 'Policies' pages. SUNA (state news) blocks automated access. No data protection law found. Conflict conditions limit public information.

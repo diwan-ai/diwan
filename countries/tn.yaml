@@ -1,0 +1,52 @@
+# Tunisia (تونس): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: tn
+name:
+  ar: تونس
+  en: Tunisia
+region: maghreb
+summary:
+  ar: عرض وزير تكنولوجيات الاتصال التونسي الاستراتيجية الوطنية للذكاء الاصطناعي للفترة 2026-2030 على مجلس وزاري في 15 أغسطس 2026، مع التركيز على الخصوصية والسيادة الوطنية. ولم يُنشر نصها الكامل بعد. ولدى تونس منصة للبيانات المفتوحة وقانون لحماية البيانات يعود إلى عام 2004.
+  en: Tunisia's Minister of Communication Technologies presented a National AI Strategy for 2026-2030 to a ministerial council on 15 August 2026, framed around privacy and national sovereignty; the full text is not public yet. Tunisia has an open data portal and a 2004 data protection law.
+strategy_status: announced
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي 2026-2030 (عُرضت على مجلس وزاري في 15 أغسطس 2026)
+      en: National Artificial Intelligence Strategy 2026-2030 (presented at ministerial council, 15 Aug 2026)
+    year: 2026
+    publisher:
+      ar: وزارة تكنولوجيات الاتصال (بحسب رئاسة الحكومة)
+      en: Ministry of Communication Technologies (reported by the Presidency of the Government)
+    url: https://pm.gov.tn/en/node/3140
+    lang:
+      - fr
+authorities:
+  - name:
+      ar: وزارة تكنولوجيات الاتصال
+      en: Ministry of Communication Technologies
+    role: digital
+    url: https://www.mtc.gov.tn/
+  - name:
+      ar: الهيئة الوطنية لحماية المعطيات الشخصية (INPDP)
+      en: National Authority for the Protection of Personal Data (INPDP)
+    role: data
+    url: https://web.archive.org/web/20260516072700/https://inpdp.nat.tn/
+laws:
+  - title:
+      ar: القانون الأساسي عدد 63 لسنة 2004 المؤرخ في 27 يوليو 2004 والمتعلق بحماية المعطيات الشخصية
+      en: Organic Law No. 2004-63 of 27 July 2004 on the protection of personal data
+    year: 2004
+    kind: data-protection
+    url: https://www.ins.tn/sites/default/files/2020-04/Loi%2063-2004%20Fr.pdf
+national_models: []
+open_data:
+  name:
+    ar: المنصة الوطنية للبيانات المفتوحة في تونس
+    en: Tunisia National Open Data Portal
+  url: https://www.data.gov.tn/
+initiatives:
+  - title:
+      ar: "تطبيق خدمات: أكثر من 40 خدمة إدارية باستخدام الهوية الرقمية على الجوال (أُعلن عنه في أغسطس 2026)"
+      en: "Khadamet app: more than 40 administrative services with Mobile ID (announced Aug 2026)"
+    url: https://pm.gov.tn/en/node/3140
+sources_checked: 2026-12-10
+notes: No published text of the 2026-2030 AI strategy was found; the government page only reports its presentation. A 2021-2025 strategy/roadmap is cited by trackers but no official document was found. INPDP site (inpdp.nat.tn / inpdp.tn) did not answer; an archive.org copy (May 2026) is linked. The law PDF is hosted by the National Institute of Statistics (ins.tn), an official body. Press says the 2004 law is being updated (not verified).

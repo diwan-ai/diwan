@@ -1,0 +1,22 @@
+# Palestine (فلسطين): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: ps
+name:
+  ar: فلسطين
+  en: Palestine
+region: levant
+summary:
+  ar: شكّل مجلس الوزراء الفلسطيني فريقًا وطنيًا للذكاء الاصطناعي بقيادة وزارة الاتصالات والاقتصاد الرقمي في 2021. وأفادت تقارير بإطلاق استراتيجية وطنية للذكاء الاصطناعي في 2023، لكن لم يُعثر على نص رسمي لها على الإنترنت. ولم يُعثر في المواقع الرسمية على قواعد تنظّم الذكاء الاصطناعي أو قانون لحماية البيانات الشخصية.
+  en: Palestine's Council of Ministers formed an AI National Team led by the telecom and digital economy ministry in 2021, and a national AI strategy was reported as launched in 2023, but no official text was found online. No AI rules or personal data protection law were found on official sites.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: "وزارة الاتصالات والاقتصاد الرقمي (الاسم على الموقع: وزارة الاتصالات وتكنولوجيا المعلومات)"
+      en: "Ministry of Telecommunications and Digital Economy (site name: Ministry of Telecommunications and Information Technology)"
+    role: digital
+    url: https://www.mtit.gov.ps/
+laws: []
+national_models: []
+initiatives: []
+sources_checked: 2026-12-10
+notes: The ministry's 'Policies and strategies' download page (https://www.mtit.gov.ps/index.php/c_home/ShowDownload/1) lists older ICT and e-government documents (e.g. e-government strategy 2013-2015) and no AI strategy. The 2021 AI National Team and the 2023 strategy launch are known only from a US trade.gov summary and a 2023 academic paper (AI & Society); the 2026 government plan (proposed National Council for the Digital Economy, 'Palestine AI Week 2026') is from Al-Quds newspaper. None could be confirmed on an official site. No open data portal or national model found.

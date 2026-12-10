@@ -117,6 +117,23 @@ updates.events.sort((a, b) => a.starts.localeCompare(b.starts) || a.id.localeCom
 updates.communities.sort((a, b) => a.name.en.localeCompare(b.name.en));
 updates.news.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 
+// Countries: one AI profile per Arab League country in countries/<id>.yaml. Facts only, no score.
+const validateCountry = ajv.compile(readSchema("country"));
+const countriesDir = join(root, "countries");
+const countries = (existsSync(countriesDir) ? walk(countriesDir) : []).map((file) => {
+  const rel = file.slice(root.length);
+  const c = YAML.parse(readFileSync(file, "utf8"));
+  if (!validateCountry(c)) errors.push(`${rel}: ${ajv.errorsText(validateCountry.errors)}`);
+  if (c.id !== basename(file, ".yaml")) errors.push(`${rel}: id must match the file name`);
+  for (const x of [...(c.strategy || []), ...(c.laws || []), ...(c.national_models || [])]) {
+    if (x.entry && !seen.has(x.entry)) errors.push(`${rel}: entry "${x.entry}" is not in entries/`);
+  }
+  for (const a of c.authorities || []) {
+    if (a.company && !companyIds.has(a.company)) errors.push(`${rel}: company "${a.company}" has no file companies/${a.company}.yaml`);
+  }
+  return c;
+}).sort((a, b) => a.id.localeCompare(b.id));
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -178,6 +195,12 @@ function llms() {
     for (const c of updates.communities) out.push(`- [${c.name.en}](${c.url}): ${c.summary.en}`);
     out.push("");
   }
+  // Countries: one line each. The site has the full profiles with a source link for every fact.
+  if (countries.length) {
+    out.push("## Country AI profiles", "", "Facts only, each with an official source link. No country score or ranking. Full profiles: https://diwan-ai.github.io/en/country/", "");
+    for (const c of countries) out.push(`- [${c.name.en}](https://diwan-ai.github.io/en/country/${c.id}/): ${c.summary.en}`);
+    out.push("");
+  }
   return out.join("\n");
 }
 
@@ -188,6 +211,7 @@ const files = {
     companies,
     taxonomy: Object.fromEntries(LISTS.map((k) => [k, taxonomy[k]])),
     updates: { events: updates.events, communities: updates.communities, news: updates.news },
+    countries,
   }, null, 2) + "\n",
   "CATALOG.en.md": catalog("en"),
   "CATALOG.md": catalog("ar"),
@@ -203,4 +227,4 @@ for (const [name, body] of Object.entries(files)) {
 }
 if (stale) process.exit(1);
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-console.log(`${plural(entries.length, "entry", "entries")}, ${plural(companies.length, "company", "companies")}, ${plural(updates.events.length, "event", "events")}, ${plural(updates.communities.length, "community", "communities")} and ${plural(updates.news.length, "news item", "news items")} OK${check ? "" : ", files written"}`);
+console.log(`${plural(entries.length, "entry", "entries")}, ${plural(companies.length, "company", "companies")}, ${plural(updates.events.length, "event", "events")}, ${plural(updates.communities.length, "community", "communities")} and ${plural(updates.news.length, "news item", "news items")}, ${plural(countries.length, "country", "countries")} OK${check ? "" : ", files written"}`);
