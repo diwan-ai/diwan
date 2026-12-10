@@ -1,0 +1,21 @@
+id: omran-saudi-property-mcp
+type: mcp-server
+name: "Omran Intelligence MCP"
+summary:
+  en: "Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources."
+  ar: "خادم MCP رسمي مجاني للقراءة فقط من Omran Intelligence، يوفّر أسعار بيع العقارات وإيجاراتها والمشاريع وتقييمات الصناديق في السعودية حسب الحي، مع المصادر."
+summary_plain:
+  en: "Ask Claude or ChatGPT about Saudi property prices and rents by district, with the source of each number."
+  ar: "اسأل Claude أو ChatGPT عن أسعار العقارات وإيجاراتها في السعودية حسب الحي، مع مصدر كل رقم."
+url: https://omranintelligence.com/ai/
+publisher: "Omran Intelligence"
+official: true
+official_evidence: https://omranintelligence.com/ai/
+regions: [SA]
+tags: [real-estate, open-data, official-mcp]
+audience: [business, researcher]
+industries: [general]
+tasks: [open-data]
+works_with: [claude, chatgpt, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

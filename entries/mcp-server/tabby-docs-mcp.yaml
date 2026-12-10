@@ -1,0 +1,22 @@
+id: tabby-docs-mcp
+type: mcp-server
+name: "Tabby docs MCP server"
+summary:
+  en: "Tabby's official hosted docs MCP server: search and read Tabby buy-now-pay-later docs and OpenAPI spec from your AI tool."
+  ar: "خادم MCP رسمي مستضاف لوثائق Tabby، يتيح البحث في وثائق الشراء الآن والدفع لاحقًا ومواصفات OpenAPI وقراءتها من أداة الذكاء الاصطناعي."
+summary_plain:
+  en: "Lets a developer's AI tool read Tabby's pay-later docs while it adds Tabby to a checkout."
+  ar: "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة الدفع لاحقًا من Tabby أثناء إضافتها إلى صفحة الدفع."
+url: https://docs.tabby.ai/introduction/ai-tools
+publisher: "Tabby"
+official: true
+official_evidence: https://docs.tabby.ai/introduction/ai-tools
+company: tabby
+regions: [SA, AE, KW]
+tags: [bnpl, payments, docs-mcp]
+audience: [developer]
+industries: [payments, ecommerce]
+tasks: [take-payments]
+works_with: [chatgpt, claude, cursor]
+added: 2026-12-10
+last_checked: 2026-12-10

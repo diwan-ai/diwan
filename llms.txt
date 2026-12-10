@@ -48,35 +48,60 @@
 - [RTLCSS](https://github.com/MohammadYounes/rtlcss): Turns left-to-right CSS into right-to-left CSS.
 - [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl): A Storybook add-on to switch components between left-to-right and right-to-left.
 - [tailwindcss-rtl](https://github.com/20lives/tailwindcss-rtl): A Tailwind CSS plugin that adds RTL and logical-direction utilities for bidirectional layouts in Tailwind v3 and v4.
+- [zatca-toolkit](https://github.com/SalmanKhan957/zatca-toolkit): A TypeScript library and MCP server to generate, sign, validate and submit ZATCA Phase 2 e-invoices, tested against ZATCA's samples.
 
 ## Agent skills
 
+- [Arab Agent Skills](https://github.com/ArabAgentSkills/Skills): Source-backed agent skills for the Arab world: MENA payments, BNPL, e-invoicing, marketing, sales, support, open data and Arabic copy.
+- [Arabic Copywriting & Advertising Skill](https://github.com/specailm5/arabic-copywriting-skill): An agent skill for Arabic advertising: audience, insight, big idea, headlines, body copy, CTAs and campaign plans, based on Arabic ad books.
+- [Arabic Subtitling and Captioning Guidelines](https://github.com/EngDawood/arabic-video-subtitles-skill): An agent skill and Claude Code plugin with Arabic subtitle and caption rules (Netflix TTSG) and automated quality checks.
+- [arabic-copywriting](https://github.com/Al-mudather/arabic-copywriting): An agent skill for clear, correct Arabic marketing and product copy: no translationese, grammar and punctuation rules, and a built-in linter.
 - [claude-arabic-docs](https://github.com/muhmoosa/claude-arabic-docs): A Claude skill and fix script so Arabic and other RTL Word and PDF files show right-to-left in Word, Google Docs and LibreOffice.
 - [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing): A Claude skill for natural, correct Arabic writing and translation, in MSA and Egyptian, Levantine, Gulf and Maghrebi dialects.
+- [Karem Arabic Presentation](https://github.com/karem505/karem-arabic-presentation): A Claude Code skill that turns content into animated single-file HTML presentations with full Arabic right-to-left and bilingual support.
 - [Zid AI Agent Skill](https://github.com/zidsa/zid-agent-skill): Zid's official agent skill for building Zid apps: OAuth flow, per-store tokens, Merchant API, rate limits and errors. (official)
 
 ## Plugins
 
+- [Arabic Word & PowerPoint (RTL)](https://github.com/EngDawood/arabic-docx-pptx-skills): A Claude plugin with skills that build Arabic Word and PowerPoint files with correct right-to-left tables, numbering, cover and contents.
 - [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready): A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts.
 - [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit): Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks. (official)
 
 ## MCP servers
 
+- [ArabyBot MCP](https://arabybot.com/claude-chatgpt?lang=en): ArabyBot's official remote MCP server: run WhatsApp, Instagram and Messenger chatbots, broadcasts, store and ads from your AI assistant. (official)
+- [Awsel Qoyod connector](https://awsel.app/qoyod/): A paid third-party remote MCP connector for Qoyod accounting: 27 tools that turn chat invoices into Qoyod drafts, with OAuth and approval.
+- [datasaudi-mcp](https://github.com/mohsinmshabbir/datasaudi-mcp): A keyless community MCP server for 277 official GASTAT datasets from DataSaudi: GDP, inflation, trade, population and prices, in English or Arabic.
 - [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp): A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English.
+- [Lean documentation MCP](https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp): Lean Technologies' official docs MCP server: lets coding agents search Lean's open banking and payments guides and API reference. (official)
 - [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai): A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health.
+- [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp): A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first.
 - [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp): An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing.
+- [Omran Intelligence MCP](https://omranintelligence.com/ai/): Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources. (official)
 - [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp): Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in. (official)
+- [Quran Gallery Classical Islamic Library MCP](https://qurangallery.com/mcp): Free remote MCP server of Quran Gallery: search classical Islamic books (Shamela) and cite verbatim Arabic by edition, volume and page. (official)
 - [Quran MCP (quran.ai)](https://github.com/quran/quran-mcp): Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology. (official)
+- [RTL PDF Arabic PDF MCP](https://rtlpdf.com): Remote MCP server of RTL PDF: lays out Arabic, Urdu and Persian text as a correctly shaped right-to-left PDF and checks the text first. (official)
+- [Salla Merchant MCP](https://salla.com/en/tools/ai-prompts/connect-ai): Salla's official remote MCP server for merchants: read orders, sales and stock, and update products and prices, with OAuth sign-in. (official)
 - [Salla Partners MCP](https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md): Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in. (official)
 - [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp): A community MCP server that gives AI agents access to curated Saudi official open data.
 - [Stream MCP Server](https://docs.streampay.sa/docs/guides/mcp-server): Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds. (official)
+- [Tabby docs MCP server](https://docs.tabby.ai/introduction/ai-tools): Tabby's official hosted docs MCP server: search and read Tabby buy-now-pay-later docs and OpenAPI spec from your AI tool. (official)
+- [Taqnyat docs MCP](https://docs.taqnyat.sa/llms.txt): Taqnyat's official docs MCP server: agents search and read docs for Taqnyat SMS, WhatsApp Business API, LiveChat and email products. (official)
+- [UAE Company Registry MCP](https://github.com/TheCompanyAtlas/uae-company-mcp): Remote MCP server by The Company Atlas: search UAE trade-licence companies by English or Arabic name, emirate, legal type and status. (official)
+- [uae-einvoice-mcp](https://github.com/mirzaabubakr/uae-einvoice-mcp): A community MCP server for UAE e-invoicing (PINT AE): TRN/TIN checks, the 51-field checklist, UBL XML stubs and Schematron validation.
+- [UsefulAPI Daftra MCP server](https://usefulapi.io/daftra/): A hosted third-party MCP server for Daftra accounting: read clients, invoices, expenses and suppliers, and create invoices and expenses.
+- [Wafeq MCP server](https://docs.wafeq.com/accounting/mcp): Wafeq's official remote MCP server: 122 read and 158 write tools for invoices, bills, contacts and reports, with OAuth and approval steps. (official)
 - [wasl](https://github.com/Moshe-ship/wasl): A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects.
 - [zatca-mcp](https://github.com/DoubleH10/zatca-mcp): A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices.
+- [Zid Open APIs MCP](https://docs.zid.sa/our-custom-mcp-server-1363315m0): Zid's official docs MCP server (npm zid-open-apis-mcp): lets partners ask their AI IDE about the Zid API docs and integration steps. (official)
+- [zid-mcp](https://github.com/alycheaib/zid-mcp): A community read-only MCP server for Zid stores: sales summary, low stock, abandoned carts, orders and customers, with masked personal data.
 
 ## Agent-ready APIs
 
 - [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api): A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates. (official)
 - [Quran Foundation API](https://api-docs.quran.foundation): Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. (official)
+- [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca): Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting. (official)
 
 ## Other lists
 
@@ -89,18 +114,20 @@
 
 ## By audience
 
-- Use AI in my work: Awesome Arabic Claude Skills, Dorar Hadith MCP, MCP-Dubai, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Saudi Open Data MCP, Stream MCP Server, wasl, zatca-mcp, arabic-ready, claude-arabic-docs, claude-arabic-writing
-- Build software: AlAdhan Prayer Times API, Quran Foundation API, Awesome Arabic Claude Skills, Awesome Arabic NLP, Awesome Arabic Speakers, awesome-arabic, Awesome-Arabic-AI, Dorar Hadith MCP, MCP-Dubai, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Salla Partners MCP, Saudi Open Data MCP, Stream MCP Server, wasl, zatca-mcp, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), charabia, farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, arabic-ready, Salla Partners Agent Kit, Zid AI Agent Skill
-- Build or test models: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, Awesome-Arabic-AI, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, CAMeL Tools, klaam
+- Use AI in my work: Wafeq ZATCA E-invoicing API, Awesome Arabic Claude Skills, ArabyBot MCP, Awsel Qoyod connector, datasaudi-mcp, Dorar Hadith MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Omran Intelligence MCP, Paymob MCP server, Quran Gallery Classical Islamic Library MCP, Quran MCP (quran.ai), RTL PDF Arabic PDF MCP, Salla Merchant MCP, Saudi Open Data MCP, Stream MCP Server, UAE Company Registry MCP, uae-einvoice-mcp, UsefulAPI Daftra MCP server, Wafeq MCP server, wasl, zatca-mcp, zid-mcp, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, Arabic Copywriting & Advertising Skill, Arabic Subtitling and Captioning Guidelines, arabic-copywriting, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
+- Build software: AlAdhan Prayer Times API, Quran Foundation API, Wafeq ZATCA E-invoicing API, Awesome Arabic Claude Skills, Awesome Arabic NLP, Awesome Arabic Speakers, awesome-arabic, Awesome-Arabic-AI, Dorar Hadith MCP, Lean documentation MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Salla Partners MCP, Saudi Open Data MCP, Stream MCP Server, Tabby docs MCP server, Taqnyat docs MCP, uae-einvoice-mcp, wasl, zatca-mcp, Zid Open APIs MCP, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), charabia, farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, zatca-toolkit, arabic-ready, Salla Partners Agent Kit, Arab Agent Skills, Zid AI Agent Skill
+- Build or test models: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, Awesome-Arabic-AI, datasaudi-mcp, Omran Intelligence MCP, Quran Gallery Classical Islamic Library MCP, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, CAMeL Tools, klaam
 
 ## By industry
 
-- E-commerce: Salla Partners MCP, Salla Partners Agent Kit, Zid AI Agent Skill
-- Payments and fintech: Paymob MCP server, Stream MCP Server
-- Government and public services: MCP-Dubai, Saudi Open Data MCP
+- E-commerce: Salla Merchant MCP, Salla Partners MCP, Tabby docs MCP server, Zid Open APIs MCP, zid-mcp, Salla Partners Agent Kit, Zid AI Agent Skill
+- Payments and fintech: Lean documentation MCP, MyFatoorah MCP, Paymob MCP server, Stream MCP Server, Tabby docs MCP server
+- Marketing and advertising: ArabyBot MCP, Arabic Copywriting & Advertising Skill, arabic-copywriting
+- Government and public services: datasaudi-mcp, MCP-Dubai, Saudi Open Data MCP
 - Education: ArabicMMLU
-- Media and content: claude-arabic-writing
-- Islamic content: AlAdhan Prayer Times API, Quran Foundation API, Dorar Hadith MCP, Quran MCP (quran.ai), wasl, Alfanous
-- Business software and accounting: NBrain ZATCA MCP, zatca-mcp
-- Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, wasl, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
-- All industries: Awesome Arabic Claude Skills, Awesome Arabic Speakers, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, arabic-ready, claude-arabic-docs, claude-arabic-writing
+- Media and content: Arabic Subtitling and Captioning Guidelines, arabic-copywriting, claude-arabic-writing
+- Islamic content: AlAdhan Prayer Times API, Quran Foundation API, Dorar Hadith MCP, Quran Gallery Classical Islamic Library MCP, Quran MCP (quran.ai), wasl, Alfanous
+- Business software and accounting: Wafeq ZATCA E-invoicing API, Awsel Qoyod connector, NBrain ZATCA MCP, uae-einvoice-mcp, UsefulAPI Daftra MCP server, Wafeq MCP server, zatca-mcp, zatca-toolkit
+- Telecom and messaging: ArabyBot MCP, Taqnyat docs MCP
+- Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, RTL PDF Arabic PDF MCP, wasl, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
+- All industries: Awesome Arabic Claude Skills, Awesome Arabic Speakers, Omran Intelligence MCP, UAE Company Registry MCP, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation

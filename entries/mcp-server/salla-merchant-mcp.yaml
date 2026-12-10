@@ -1,0 +1,22 @@
+id: salla-merchant-mcp
+type: mcp-server
+name: "Salla Merchant MCP"
+summary:
+  en: "Salla's official remote MCP server for merchants: read orders, sales and stock, and update products and prices, with OAuth sign-in."
+  ar: "خادم MCP رسمي عن بُعد لتجّار Salla، يتيح قراءة الطلبات والمبيعات والمخزون وتحديث المنتجات والأسعار، مع تسجيل الدخول عبر OAuth."
+summary_plain:
+  en: "Connect your Salla store to Claude or ChatGPT and ask about orders, sales and stock in plain words."
+  ar: "اربط متجرك في Salla بـ Claude أو ChatGPT، واسأل عن الطلبات والمبيعات والمخزون بكلمات بسيطة."
+url: https://salla.com/en/tools/ai-prompts/connect-ai
+publisher: "Salla"
+official: true
+official_evidence: https://salla.com/en/tools/ai-prompts/connect-ai
+company: salla
+regions: [SA]
+tags: [e-commerce, official-mcp, merchants]
+audience: [business]
+industries: [ecommerce]
+tasks: [run-online-store]
+works_with: [claude, chatgpt]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,22 @@
+id: uae-company-registry-mcp
+type: mcp-server
+name: "UAE Company Registry MCP"
+summary:
+  en: "Remote MCP server by The Company Atlas: search UAE trade-licence companies by English or Arabic name, emirate, legal type and status."
+  ar: "خادم MCP عن بُعد من The Company Atlas، يتيح البحث عن الشركات المرخّصة تجاريًا في الإمارات بالاسم العربي أو الإنجليزي والإمارة والشكل القانوني والحالة."
+summary_plain:
+  en: "Look up UAE companies by name from Claude, with their licence type, status and activities."
+  ar: "ابحث عن الشركات الإماراتية بالاسم من Claude، واطّلع على نوع رخصتها وحالتها وأنشطتها."
+url: https://github.com/TheCompanyAtlas/uae-company-mcp
+repo: TheCompanyAtlas/uae-company-mcp
+publisher: "The Company Atlas"
+official: true
+official_evidence: https://github.com/TheCompanyAtlas/uae-company-mcp
+regions: [AE]
+tags: [company-data, due-diligence, official-mcp]
+audience: [business]
+industries: [general]
+tasks: [open-data]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

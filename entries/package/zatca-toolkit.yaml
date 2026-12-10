@@ -1,0 +1,22 @@
+id: zatca-toolkit
+type: package
+name: "zatca-toolkit"
+summary:
+  en: "A TypeScript library and MCP server to generate, sign, validate and submit ZATCA Phase 2 e-invoices, tested against ZATCA's samples."
+  ar: "مكتبة TypeScript وخادم MCP لإنشاء فواتير المرحلة الثانية من الفوترة الإلكترونية لدى هيئة الزكاة والضريبة والجمارك وتوقيعها والتحقق منها وإرسالها، مع اختبارها باستخدام عينات الهيئة."
+summary_plain:
+  en: "A developer tool that makes and checks Saudi ZATCA e-invoices, also from an AI assistant."
+  ar: "أداة للمطوّرين تنشئ الفواتير الإلكترونية السعودية وتتحقق من توافقها مع متطلبات هيئة الزكاة والضريبة والجمارك، ويمكن استخدامها أيضًا من مساعد الذكاء الاصطناعي."
+url: https://github.com/SalmanKhan957/zatca-toolkit
+repo: SalmanKhan957/zatca-toolkit
+publisher: "SalmanKhan957"
+official: false
+license: MIT
+regions: [SA]
+tags: [zatca, e-invoicing, typescript]
+audience: [developer]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [code, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

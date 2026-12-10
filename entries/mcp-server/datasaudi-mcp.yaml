@@ -1,0 +1,22 @@
+id: datasaudi-mcp
+type: mcp-server
+name: "datasaudi-mcp"
+summary:
+  en: "A keyless community MCP server for 277 official GASTAT datasets from DataSaudi: GDP, inflation, trade, population and prices, in English or Arabic."
+  ar: "خادم MCP مجتمعي لا يتطلب مفتاح وصول، يتيح 277 مجموعة بيانات رسمية للهيئة العامة للإحصاء من DataSaudi عن الناتج المحلي الإجمالي والتضخم والتجارة والسكان والأسعار، بالعربية أو الإنجليزية."
+summary_plain:
+  en: "Ask Claude about the Saudi economy, like inflation or population, and get answers from official statistics."
+  ar: "اسأل Claude عن الاقتصاد السعودي، مثل التضخم أو عدد السكان، واحصل على إجابات من الإحصاءات الرسمية."
+url: https://github.com/mohsinmshabbir/datasaudi-mcp
+repo: mohsinmshabbir/datasaudi-mcp
+publisher: "mohsinmshabbir"
+official: false
+license: MIT
+regions: [SA]
+tags: [open-data, statistics, economy]
+audience: [business, researcher]
+industries: [government]
+tasks: [open-data]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -1,0 +1,22 @@
+id: wafeq-mcp
+type: mcp-server
+name: "Wafeq MCP server"
+summary:
+  en: "Wafeq's official remote MCP server: 122 read and 158 write tools for invoices, bills, contacts and reports, with OAuth and approval steps."
+  ar: "خادم MCP رسمي عن بُعد من Wafeq، يوفّر 122 أداة للقراءة و158 أداة للكتابة للفواتير وفواتير المشتريات وجهات الاتصال والتقارير، مع مصادقة OAuth وخطوات للموافقة."
+summary_plain:
+  en: "Connect Wafeq accounting to Claude or ChatGPT, ask about your books and let it draft invoices and bills."
+  ar: "اربط حسابك المحاسبي في Wafeq بـ Claude أو ChatGPT، واسأل عن حساباتك واطلب إعداد مسودات فواتير البيع والشراء."
+url: https://docs.wafeq.com/accounting/mcp
+publisher: "Wafeq"
+official: true
+official_evidence: https://docs.wafeq.com/accounting/mcp-developers
+company: wafeq
+regions: [SA, AE]
+tags: [accounting, official-mcp, invoices]
+audience: [business]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [claude, chatgpt]
+added: 2026-12-10
+last_checked: 2026-12-10

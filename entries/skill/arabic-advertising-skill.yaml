@@ -1,0 +1,22 @@
+id: arabic-advertising-skill
+type: skill
+name: "Arabic Copywriting & Advertising Skill"
+summary:
+  en: "An agent skill for Arabic advertising: audience, insight, big idea, headlines, body copy, CTAs and campaign plans, based on Arabic ad books."
+  ar: "مهارة وكيل للإعلانات العربية تستند إلى كتب عربية في الإعلان، وتغطي الجمهور وفهم دوافعه والفكرة الرئيسية والعناوين والنصوص ودعوات اتخاذ الإجراء وخطط الحملات."
+summary_plain:
+  en: "Helps your AI plan Arabic ad campaigns and write headlines, slogans and ad copy."
+  ar: "تساعد أداة الذكاء الاصطناعي لديك على تخطيط حملات إعلانية بالعربية وكتابة عناوينها وشعاراتها ونصوصها."
+url: https://github.com/specailm5/arabic-copywriting-skill
+repo: specailm5/arabic-copywriting-skill
+publisher: "specailm5"
+official: false
+license: MIT
+regions: [MENA]
+tags: [advertising, copywriting, marketing]
+audience: [business]
+industries: [marketing]
+tasks: [write-arabic-content, manage-ads]
+works_with: [claude]
+added: 2026-12-10
+last_checked: 2026-12-10

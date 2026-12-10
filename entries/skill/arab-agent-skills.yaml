@@ -1,0 +1,22 @@
+id: arab-agent-skills
+type: skill
+name: "Arab Agent Skills"
+summary:
+  en: "Source-backed agent skills for the Arab world: MENA payments, BNPL, e-invoicing, marketing, sales, support, open data and Arabic copy."
+  ar: "مهارات وكلاء موثّقة بالمصادر للعالم العربي: المدفوعات، والشراء الآن والدفع لاحقًا، والفوترة الإلكترونية، والتسويق، والمبيعات، والدعم، والبيانات المفتوحة، والكتابة العربية."
+summary_plain:
+  en: "A pack of skills that teaches your AI about MENA markets, payments, marketing and Arabic writing."
+  ar: "مجموعة مهارات تعرّف أداة الذكاء الاصطناعي لديك بأسواق منطقة الشرق الأوسط وشمال أفريقيا ومدفوعاتها والتسويق والكتابة بالعربية."
+url: https://github.com/ArabAgentSkills/Skills
+repo: ArabAgentSkills/Skills
+publisher: "Arab Agent Skills"
+official: false
+license: MIT
+regions: [MENA]
+tags: [marketing, payments, localization]
+audience: [business, developer]
+industries: [general]
+tasks: [write-arabic-content, take-payments, e-invoicing, find-resources]
+works_with: [claude, cursor]
+added: 2026-12-10
+last_checked: 2026-12-10

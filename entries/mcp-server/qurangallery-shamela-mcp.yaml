@@ -1,0 +1,21 @@
+id: qurangallery-shamela-mcp
+type: mcp-server
+name: "Quran Gallery Classical Islamic Library MCP"
+summary:
+  en: "Free remote MCP server of Quran Gallery: search classical Islamic books (Shamela) and cite verbatim Arabic by edition, volume and page."
+  ar: "خادم MCP مجاني عن بُعد من Quran Gallery، يتيح البحث في كتب التراث الإسلامي بالمكتبة الشاملة واقتباس نصوصها العربية حرفيًا مع توثيق الطبعة والمجلد والصفحة."
+summary_plain:
+  en: "Lets your AI quote classical Islamic books word for word, with the real book, volume and page."
+  ar: "يتيح لأداة الذكاء الاصطناعي اقتباس كتب التراث الإسلامي حرفيًا، مع توثيق الكتاب والمجلد والصفحة بدقة."
+url: https://qurangallery.com/mcp
+publisher: "Quran Gallery"
+official: true
+official_evidence: https://qurangallery.com/mcp
+regions: [MENA]
+tags: [islamic, citations, classical-texts]
+audience: [business, researcher]
+industries: [islamic]
+tasks: [islamic-references, search-arabic-text]
+works_with: [claude, chatgpt, cursor, gemini]
+added: 2026-12-10
+last_checked: 2026-12-10

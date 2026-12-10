@@ -1,0 +1,23 @@
+id: zid-store-mcp
+type: mcp-server
+name: "zid-mcp"
+summary:
+  en: "A community read-only MCP server for Zid stores: sales summary, low stock, abandoned carts, orders and customers, with masked personal data."
+  ar: "خادم MCP مجتمعي للقراءة فقط لمتاجر Zid، يوفّر ملخص المبيعات والمنتجات منخفضة المخزون والسلال المتروكة والطلبات والعملاء، مع إخفاء البيانات الشخصية."
+summary_plain:
+  en: "Ask Claude about your Zid store's sales, low stock and abandoned carts, in Arabic or English."
+  ar: "اسأل Claude بالعربية أو الإنجليزية عن مبيعات متجرك في Zid والمنتجات التي أوشكت على النفاد والسلال المتروكة."
+url: https://github.com/alycheaib/zid-mcp
+repo: alycheaib/zid-mcp
+publisher: "alycheaib"
+official: false
+license: MIT
+company: zid
+regions: [SA]
+tags: [e-commerce, merchants, read-only]
+audience: [business]
+industries: [ecommerce]
+tasks: [run-online-store]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

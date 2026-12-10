@@ -1,5 +1,5 @@
 {
-  "count": 58,
+  "count": 83,
   "entries": [
     {
       "id": "aladhan-api",
@@ -73,6 +73,47 @@
         "code"
       ],
       "company": "quran-foundation",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "wafeq-zatca-api",
+      "type": "api",
+      "name": "Wafeq ZATCA E-invoicing API",
+      "summary": {
+        "en": "Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting.",
+        "ar": "واجهة API رسمية مستقلة من Wafeq للمرحلة الثانية من الفوترة الإلكترونية (ZATCA): الإبلاغ عن الفواتير واعتمادها بصيغة PDF/A-3، دون نظام Wafeq المحاسبي."
+      },
+      "summary_plain": {
+        "en": "A service that sends your invoices to ZATCA so they meet Saudi e-invoicing rules.",
+        "ar": "خدمة ترسل فواتيرك إلى هيئة الزكاة والضريبة والجمارك لتستوفي متطلبات الفوترة الإلكترونية في السعودية."
+      },
+      "url": "https://docs.wafeq.com/zatca",
+      "publisher": "Wafeq",
+      "official": true,
+      "official_evidence": "https://docs.wafeq.com/zatca",
+      "company": "wafeq",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "zatca",
+        "e-invoicing",
+        "vat"
+      ],
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "code"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -680,6 +721,132 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "arabybot-mcp",
+      "type": "mcp-server",
+      "name": "ArabyBot MCP",
+      "summary": {
+        "en": "ArabyBot's official remote MCP server: run WhatsApp, Instagram and Messenger chatbots, broadcasts, store and ads from your AI assistant.",
+        "ar": "خادم MCP رسمي عن بُعد من ArabyBot، يتيح إدارة روبوتات المحادثة على WhatsApp وInstagram وMessenger والرسائل الجماعية والمتجر والإعلانات من مساعد الذكاء الاصطناعي."
+      },
+      "summary_plain": {
+        "en": "Run your ArabyBot WhatsApp and Instagram customer messaging from Claude or ChatGPT.",
+        "ar": "أدِر مراسلات عملائك في ArabyBot عبر WhatsApp وInstagram من Claude أو ChatGPT."
+      },
+      "url": "https://arabybot.com/claude-chatgpt?lang=en",
+      "publisher": "ArabyBot",
+      "official": true,
+      "official_evidence": "https://arabybot.com/claude-chatgpt?lang=en",
+      "regions": [
+        "EG",
+        "SA",
+        "AE"
+      ],
+      "tags": [
+        "whatsapp",
+        "chatbot",
+        "official-mcp"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "telecom",
+        "marketing"
+      ],
+      "tasks": [
+        "customer-messaging",
+        "manage-ads"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "awsel-qoyod-connector",
+      "type": "mcp-server",
+      "name": "Awsel Qoyod connector",
+      "summary": {
+        "en": "A paid third-party remote MCP connector for Qoyod accounting: 27 tools that turn chat invoices into Qoyod drafts, with OAuth and approval.",
+        "ar": "موصّل MCP مدفوع عن بُعد من طرف ثالث لنظام Qoyod المحاسبي، يوفّر 27 أداة لتحويل الفواتير المرسلة في المحادثة إلى مسودات في Qoyod، مع مصادقة OAuth والموافقة."
+      },
+      "summary_plain": {
+        "en": "Send a photo of an invoice to Claude or ChatGPT and it saves a draft invoice in your Qoyod account.",
+        "ar": "أرسل صورة فاتورة إلى Claude أو ChatGPT ليحفظها كمسودة فاتورة في حسابك على Qoyod."
+      },
+      "url": "https://awsel.app/qoyod/",
+      "publisher": "Awsel",
+      "official": false,
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "accounting",
+        "invoices",
+        "connector"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "datasaudi-mcp",
+      "type": "mcp-server",
+      "name": "datasaudi-mcp",
+      "summary": {
+        "en": "A keyless community MCP server for 277 official GASTAT datasets from DataSaudi: GDP, inflation, trade, population and prices, in English or Arabic.",
+        "ar": "خادم MCP مجتمعي لا يتطلب مفتاح وصول، يتيح 277 مجموعة بيانات رسمية للهيئة العامة للإحصاء من DataSaudi عن الناتج المحلي الإجمالي والتضخم والتجارة والسكان والأسعار، بالعربية أو الإنجليزية."
+      },
+      "summary_plain": {
+        "en": "Ask Claude about the Saudi economy, like inflation or population, and get answers from official statistics.",
+        "ar": "اسأل Claude عن الاقتصاد السعودي، مثل التضخم أو عدد السكان، واحصل على إجابات من الإحصاءات الرسمية."
+      },
+      "url": "https://github.com/mohsinmshabbir/datasaudi-mcp",
+      "repo": "mohsinmshabbir/datasaudi-mcp",
+      "publisher": "mohsinmshabbir",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "open-data",
+        "statistics",
+        "economy"
+      ],
+      "audience": [
+        "business",
+        "researcher"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "dorar-hadith-mcp",
       "type": "mcp-server",
       "name": "Dorar Hadith MCP",
@@ -718,6 +885,49 @@
         "en": "Lets your AI assistant search hadith on Dorar.net and show the source and grading of each hadith.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي البحث عن الأحاديث في Dorar.net وعرض مصدر كل حديث ودرجته."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "lean-docs-mcp",
+      "type": "mcp-server",
+      "name": "Lean documentation MCP",
+      "summary": {
+        "en": "Lean Technologies' official docs MCP server: lets coding agents search Lean's open banking and payments guides and API reference.",
+        "ar": "خادم MCP رسمي لوثائق Lean Technologies، يتيح لوكلاء البرمجة البحث في أدلة Lean للخدمات المصرفية المفتوحة والمدفوعات ومرجع واجهة برمجة التطبيقات (API)."
+      },
+      "summary_plain": {
+        "en": "Lets a developer's AI tool read Lean's open banking docs while it writes the integration.",
+        "ar": "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة Lean للخدمات المصرفية المفتوحة أثناء برمجة الربط معها."
+      },
+      "url": "https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp",
+      "publisher": "Lean Technologies",
+      "official": true,
+      "official_evidence": "https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp",
+      "company": "lean-technologies",
+      "regions": [
+        "AE",
+        "SA"
+      ],
+      "tags": [
+        "open-banking",
+        "payments",
+        "docs-mcp"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "payments"
+      ],
+      "tasks": [
+        "take-payments"
+      ],
+      "works_with": [
+        "cursor",
+        "claude",
+        "any-mcp-client"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -762,6 +972,54 @@
         "en": "Lets your AI assistant look up Dubai and UAE public data, such as property, transport and statistics.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي الاطلاع على البيانات العامة لدبي والإمارات، مثل بيانات العقارات والنقل والإحصاءات."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "myfatoorah-mcp",
+      "type": "mcp-server",
+      "name": "MyFatoorah MCP",
+      "summary": {
+        "en": "A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first.",
+        "ar": "خادم MCP مجتمعي لواجهة برمجة التطبيقات (API) للمدفوعات في MyFatoorah، يدعم وسائل الدفع والفواتير وحالة الدفع واسترداد المبالغ، مع البدء ببيئة تجريبية."
+      },
+      "summary_plain": {
+        "en": "Lets an AI assistant create MyFatoorah payment invoices and check payments for a GCC business.",
+        "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير دفع عبر MyFatoorah والتحقق من المدفوعات لمنشأة في دول مجلس التعاون الخليجي."
+      },
+      "url": "https://github.com/kuwaitdevs/myfatoorah-mcp",
+      "repo": "kuwaitdevs/myfatoorah-mcp",
+      "publisher": "kuwaitdevs",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "KW",
+        "SA",
+        "AE",
+        "QA",
+        "BH",
+        "OM"
+      ],
+      "tags": [
+        "payments",
+        "invoices",
+        "fintech"
+      ],
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "industries": [
+        "payments"
+      ],
+      "tasks": [
+        "take-payments"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -811,6 +1069,48 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "omran-saudi-property-mcp",
+      "type": "mcp-server",
+      "name": "Omran Intelligence MCP",
+      "summary": {
+        "en": "Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources.",
+        "ar": "خادم MCP رسمي مجاني للقراءة فقط من Omran Intelligence، يوفّر أسعار بيع العقارات وإيجاراتها والمشاريع وتقييمات الصناديق في السعودية حسب الحي، مع المصادر."
+      },
+      "summary_plain": {
+        "en": "Ask Claude or ChatGPT about Saudi property prices and rents by district, with the source of each number.",
+        "ar": "اسأل Claude أو ChatGPT عن أسعار العقارات وإيجاراتها في السعودية حسب الحي، مع مصدر كل رقم."
+      },
+      "url": "https://omranintelligence.com/ai/",
+      "publisher": "Omran Intelligence",
+      "official": true,
+      "official_evidence": "https://omranintelligence.com/ai/",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "real-estate",
+        "open-data",
+        "official-mcp"
+      ],
+      "audience": [
+        "business",
+        "researcher"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "paymob-mcp",
       "type": "mcp-server",
       "name": "Paymob MCP server",
@@ -851,6 +1151,50 @@
         "en": "Lets your AI assistant create payment links and check transactions, balances and invoices in your Paymob account.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع ومراجعة العمليات والأرصدة والفواتير في حسابك لدى Paymob."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "qurangallery-shamela-mcp",
+      "type": "mcp-server",
+      "name": "Quran Gallery Classical Islamic Library MCP",
+      "summary": {
+        "en": "Free remote MCP server of Quran Gallery: search classical Islamic books (Shamela) and cite verbatim Arabic by edition, volume and page.",
+        "ar": "خادم MCP مجاني عن بُعد من Quran Gallery، يتيح البحث في كتب التراث الإسلامي بالمكتبة الشاملة واقتباس نصوصها العربية حرفيًا مع توثيق الطبعة والمجلد والصفحة."
+      },
+      "summary_plain": {
+        "en": "Lets your AI quote classical Islamic books word for word, with the real book, volume and page.",
+        "ar": "يتيح لأداة الذكاء الاصطناعي اقتباس كتب التراث الإسلامي حرفيًا، مع توثيق الكتاب والمجلد والصفحة بدقة."
+      },
+      "url": "https://qurangallery.com/mcp",
+      "publisher": "Quran Gallery",
+      "official": true,
+      "official_evidence": "https://qurangallery.com/mcp",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "islamic",
+        "citations",
+        "classical-texts"
+      ],
+      "audience": [
+        "business",
+        "researcher"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "gemini"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -898,6 +1242,83 @@
         "en": "Lets your AI assistant read and search the Quran, with translations and tafsir from Quran.com.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي قراءة القرآن والبحث فيه، مع ترجمات معانيه وتفسيره من Quran.com."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "rtlpdf-arabic-pdf-mcp",
+      "type": "mcp-server",
+      "name": "RTL PDF Arabic PDF MCP",
+      "summary": {
+        "en": "Remote MCP server of RTL PDF: lays out Arabic, Urdu and Persian text as a correctly shaped right-to-left PDF and checks the text first.",
+        "ar": "خادم MCP عن بُعد من RTL PDF، ينسّق النصوص العربية والأردية والفارسية في ملفات PDF من اليمين إلى اليسار، مع وصل الحروف بشكل صحيح وفحص النص مسبقًا."
+      },
+      "summary_plain": {
+        "en": "Ask your AI assistant to turn Arabic text into a clean PDF with joined letters and the right reading order.",
+        "ar": "اطلب من مساعد الذكاء الاصطناعي تحويل نص عربي إلى ملف PDF منسّق بحروف متصلة وترتيب قراءة صحيح."
+      },
+      "url": "https://rtlpdf.com",
+      "publisher": "RTL PDF",
+      "official": true,
+      "official_evidence": "https://registry.modelcontextprotocol.io/v0/servers?search=rtlpdf",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "pdf",
+        "rtl",
+        "documents"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "arabic-documents"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "salla-merchant-mcp",
+      "type": "mcp-server",
+      "name": "Salla Merchant MCP",
+      "summary": {
+        "en": "Salla's official remote MCP server for merchants: read orders, sales and stock, and update products and prices, with OAuth sign-in.",
+        "ar": "خادم MCP رسمي عن بُعد لتجّار Salla، يتيح قراءة الطلبات والمبيعات والمخزون وتحديث المنتجات والأسعار، مع تسجيل الدخول عبر OAuth."
+      },
+      "summary_plain": {
+        "en": "Connect your Salla store to Claude or ChatGPT and ask about orders, sales and stock in plain words.",
+        "ar": "اربط متجرك في Salla بـ Claude أو ChatGPT، واسأل عن الطلبات والمبيعات والمخزون بكلمات بسيطة."
+      },
+      "url": "https://salla.com/en/tools/ai-prompts/connect-ai",
+      "publisher": "Salla",
+      "official": true,
+      "official_evidence": "https://salla.com/en/tools/ai-prompts/connect-ai",
+      "company": "salla",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "official-mcp",
+        "merchants"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1023,6 +1444,258 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "tabby-docs-mcp",
+      "type": "mcp-server",
+      "name": "Tabby docs MCP server",
+      "summary": {
+        "en": "Tabby's official hosted docs MCP server: search and read Tabby buy-now-pay-later docs and OpenAPI spec from your AI tool.",
+        "ar": "خادم MCP رسمي مستضاف لوثائق Tabby، يتيح البحث في وثائق الشراء الآن والدفع لاحقًا ومواصفات OpenAPI وقراءتها من أداة الذكاء الاصطناعي."
+      },
+      "summary_plain": {
+        "en": "Lets a developer's AI tool read Tabby's pay-later docs while it adds Tabby to a checkout.",
+        "ar": "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة الدفع لاحقًا من Tabby أثناء إضافتها إلى صفحة الدفع."
+      },
+      "url": "https://docs.tabby.ai/introduction/ai-tools",
+      "publisher": "Tabby",
+      "official": true,
+      "official_evidence": "https://docs.tabby.ai/introduction/ai-tools",
+      "company": "tabby",
+      "regions": [
+        "SA",
+        "AE",
+        "KW"
+      ],
+      "tags": [
+        "bnpl",
+        "payments",
+        "docs-mcp"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "payments",
+        "ecommerce"
+      ],
+      "tasks": [
+        "take-payments"
+      ],
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "cursor"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "taqnyat-docs-mcp",
+      "type": "mcp-server",
+      "name": "Taqnyat docs MCP",
+      "summary": {
+        "en": "Taqnyat's official docs MCP server: agents search and read docs for Taqnyat SMS, WhatsApp Business API, LiveChat and email products.",
+        "ar": "خادم MCP رسمي لوثائق Taqnyat، يتيح للوكلاء البحث في وثائق الرسائل النصية وواجهة برمجة التطبيقات (API) لخدمة WhatsApp Business ومنتجات LiveChat والبريد الإلكتروني وقراءتها."
+      },
+      "summary_plain": {
+        "en": "Lets a developer's AI tool read Taqnyat's SMS and WhatsApp docs while it builds customer messaging.",
+        "ar": "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة Taqnyat للرسائل النصية وWhatsApp أثناء بناء خدمة لمراسلة العملاء."
+      },
+      "url": "https://docs.taqnyat.sa/llms.txt",
+      "publisher": "Taqnyat",
+      "official": true,
+      "official_evidence": "https://docs.taqnyat.sa/llms.txt",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "whatsapp",
+        "sms",
+        "docs-mcp"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "telecom"
+      ],
+      "tasks": [
+        "customer-messaging"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "uae-company-registry-mcp",
+      "type": "mcp-server",
+      "name": "UAE Company Registry MCP",
+      "summary": {
+        "en": "Remote MCP server by The Company Atlas: search UAE trade-licence companies by English or Arabic name, emirate, legal type and status.",
+        "ar": "خادم MCP عن بُعد من The Company Atlas، يتيح البحث عن الشركات المرخّصة تجاريًا في الإمارات بالاسم العربي أو الإنجليزي والإمارة والشكل القانوني والحالة."
+      },
+      "summary_plain": {
+        "en": "Look up UAE companies by name from Claude, with their licence type, status and activities.",
+        "ar": "ابحث عن الشركات الإماراتية بالاسم من Claude، واطّلع على نوع رخصتها وحالتها وأنشطتها."
+      },
+      "url": "https://github.com/TheCompanyAtlas/uae-company-mcp",
+      "repo": "TheCompanyAtlas/uae-company-mcp",
+      "publisher": "The Company Atlas",
+      "official": true,
+      "official_evidence": "https://github.com/TheCompanyAtlas/uae-company-mcp",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "company-data",
+        "due-diligence",
+        "official-mcp"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "uae-einvoice-mcp",
+      "type": "mcp-server",
+      "name": "uae-einvoice-mcp",
+      "summary": {
+        "en": "A community MCP server for UAE e-invoicing (PINT AE): TRN/TIN checks, the 51-field checklist, UBL XML stubs and Schematron validation.",
+        "ar": "خادم MCP مجتمعي للفوترة الإلكترونية في الإمارات وفق PINT AE، يوفّر فحص TRN/TIN وقائمة تحقق من 51 حقلًا وقوالب أولية بصيغة UBL XML والتحقق باستخدام Schematron."
+      },
+      "summary_plain": {
+        "en": "Helps an AI check that a UAE invoice has every field the new e-invoicing rules need.",
+        "ar": "يساعد أداة الذكاء الاصطناعي على التأكد من أن الفاتورة الإماراتية تتضمن كل الحقول التي تتطلبها قواعد الفوترة الإلكترونية الجديدة."
+      },
+      "url": "https://github.com/mirzaabubakr/uae-einvoice-mcp",
+      "repo": "mirzaabubakr/uae-einvoice-mcp",
+      "publisher": "mirzaabubakr",
+      "official": false,
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "e-invoicing",
+        "vat",
+        "peppol"
+      ],
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "usefulapi-daftra-mcp",
+      "type": "mcp-server",
+      "name": "UsefulAPI Daftra MCP server",
+      "summary": {
+        "en": "A hosted third-party MCP server for Daftra accounting: read clients, invoices, expenses and suppliers, and create invoices and expenses.",
+        "ar": "خادم MCP مستضاف من طرف ثالث لنظام Daftra المحاسبي، يتيح قراءة بيانات العملاء والفواتير والمصروفات والمورّدين وإنشاء الفواتير والمصروفات."
+      },
+      "summary_plain": {
+        "en": "Connect your Daftra accounting to Claude or ChatGPT to read and create invoices and expenses.",
+        "ar": "اربط حسابك المحاسبي في Daftra بـ Claude أو ChatGPT للاطلاع على الفواتير والمصروفات وإنشائها."
+      },
+      "url": "https://usefulapi.io/daftra/",
+      "repo": "m190/usefulapi-mcp",
+      "publisher": "UsefulAPI",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA",
+        "EG"
+      ],
+      "tags": [
+        "accounting",
+        "invoices",
+        "connector"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "wafeq-mcp",
+      "type": "mcp-server",
+      "name": "Wafeq MCP server",
+      "summary": {
+        "en": "Wafeq's official remote MCP server: 122 read and 158 write tools for invoices, bills, contacts and reports, with OAuth and approval steps.",
+        "ar": "خادم MCP رسمي عن بُعد من Wafeq، يوفّر 122 أداة للقراءة و158 أداة للكتابة للفواتير وفواتير المشتريات وجهات الاتصال والتقارير، مع مصادقة OAuth وخطوات للموافقة."
+      },
+      "summary_plain": {
+        "en": "Connect Wafeq accounting to Claude or ChatGPT, ask about your books and let it draft invoices and bills.",
+        "ar": "اربط حسابك المحاسبي في Wafeq بـ Claude أو ChatGPT، واسأل عن حساباتك واطلب إعداد مسودات فواتير البيع والشراء."
+      },
+      "url": "https://docs.wafeq.com/accounting/mcp",
+      "publisher": "Wafeq",
+      "official": true,
+      "official_evidence": "https://docs.wafeq.com/accounting/mcp-developers",
+      "company": "wafeq",
+      "regions": [
+        "SA",
+        "AE"
+      ],
+      "tags": [
+        "accounting",
+        "official-mcp",
+        "invoices"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "wasl-mcp",
       "type": "mcp-server",
       "name": "wasl",
@@ -1105,6 +1778,89 @@
         "en": "Lets your AI assistant create Saudi e-invoices that follow ZATCA rules.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية سعودية متوافقة مع متطلبات ZATCA."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "zid-open-apis-mcp",
+      "type": "mcp-server",
+      "name": "Zid Open APIs MCP",
+      "summary": {
+        "en": "Zid's official docs MCP server (npm zid-open-apis-mcp): lets partners ask their AI IDE about the Zid API docs and integration steps.",
+        "ar": "خادم MCP رسمي لوثائق Zid عبر حزمة zid-open-apis-mcp على npm، يتيح للشركاء سؤال بيئة التطوير المدعومة بالذكاء الاصطناعي عن وثائق واجهة برمجة التطبيقات (API) وخطوات الربط."
+      },
+      "summary_plain": {
+        "en": "Lets a developer's AI tool answer questions from Zid's API docs while building a Zid app.",
+        "ar": "يتيح لأداة الذكاء الاصطناعي لدى المطوّر الإجابة عن أسئلته بالرجوع إلى أدلة الربط مع Zid أثناء بناء تطبيق لها."
+      },
+      "url": "https://docs.zid.sa/our-custom-mcp-server-1363315m0",
+      "publisher": "Zid",
+      "official": true,
+      "official_evidence": "https://docs.zid.sa/our-custom-mcp-server-1363315m0",
+      "company": "zid",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "docs-mcp",
+        "developer-tools"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "cursor"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "zid-store-mcp",
+      "type": "mcp-server",
+      "name": "zid-mcp",
+      "summary": {
+        "en": "A community read-only MCP server for Zid stores: sales summary, low stock, abandoned carts, orders and customers, with masked personal data.",
+        "ar": "خادم MCP مجتمعي للقراءة فقط لمتاجر Zid، يوفّر ملخص المبيعات والمنتجات منخفضة المخزون والسلال المتروكة والطلبات والعملاء، مع إخفاء البيانات الشخصية."
+      },
+      "summary_plain": {
+        "en": "Ask Claude about your Zid store's sales, low stock and abandoned carts, in Arabic or English.",
+        "ar": "اسأل Claude بالعربية أو الإنجليزية عن مبيعات متجرك في Zid والمنتجات التي أوشكت على النفاد والسلال المتروكة."
+      },
+      "url": "https://github.com/alycheaib/zid-mcp",
+      "repo": "alycheaib/zid-mcp",
+      "publisher": "alycheaib",
+      "official": false,
+      "license": "MIT",
+      "company": "zid",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "e-commerce",
+        "merchants",
+        "read-only"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "ecommerce"
+      ],
+      "tasks": [
+        "run-online-store"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -2015,6 +2771,86 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "zatca-toolkit",
+      "type": "package",
+      "name": "zatca-toolkit",
+      "summary": {
+        "en": "A TypeScript library and MCP server to generate, sign, validate and submit ZATCA Phase 2 e-invoices, tested against ZATCA's samples.",
+        "ar": "مكتبة TypeScript وخادم MCP لإنشاء فواتير المرحلة الثانية من الفوترة الإلكترونية لدى هيئة الزكاة والضريبة والجمارك وتوقيعها والتحقق منها وإرسالها، مع اختبارها باستخدام عينات الهيئة."
+      },
+      "summary_plain": {
+        "en": "A developer tool that makes and checks Saudi ZATCA e-invoices, also from an AI assistant.",
+        "ar": "أداة للمطوّرين تنشئ الفواتير الإلكترونية السعودية وتتحقق من توافقها مع متطلبات هيئة الزكاة والضريبة والجمارك، ويمكن استخدامها أيضًا من مساعد الذكاء الاصطناعي."
+      },
+      "url": "https://github.com/SalmanKhan957/zatca-toolkit",
+      "repo": "SalmanKhan957/zatca-toolkit",
+      "publisher": "SalmanKhan957",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "zatca",
+        "e-invoicing",
+        "typescript"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "business-software"
+      ],
+      "tasks": [
+        "e-invoicing"
+      ],
+      "works_with": [
+        "code",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-docx-pptx-skills",
+      "type": "plugin",
+      "name": "Arabic Word & PowerPoint (RTL)",
+      "summary": {
+        "en": "A Claude plugin with skills that build Arabic Word and PowerPoint files with correct right-to-left tables, numbering, cover and contents.",
+        "ar": "إضافة في Claude تضم مهارات لإنشاء ملفات Word وPowerPoint بالعربية، مع ضبط الجداول والترقيم والغلاف والفهرس من اليمين إلى اليسار."
+      },
+      "summary_plain": {
+        "en": "Makes Claude produce Arabic Word and PowerPoint files that read right to left correctly the first time.",
+        "ar": "تجعل Claude ينشئ ملفات Word وPowerPoint بالعربية باتجاه صحيح من اليمين إلى اليسار من أول مرة."
+      },
+      "url": "https://github.com/EngDawood/arabic-docx-pptx-skills",
+      "repo": "EngDawood/arabic-docx-pptx-skills",
+      "publisher": "EngDawood",
+      "official": false,
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "docx",
+        "pptx",
+        "rtl"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "arabic-documents"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "arabic-ready",
       "type": "plugin",
       "name": "arabic-ready",
@@ -2092,6 +2928,176 @@
         "gemini"
       ],
       "company": "salla",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arab-agent-skills",
+      "type": "skill",
+      "name": "Arab Agent Skills",
+      "summary": {
+        "en": "Source-backed agent skills for the Arab world: MENA payments, BNPL, e-invoicing, marketing, sales, support, open data and Arabic copy.",
+        "ar": "مهارات وكلاء موثّقة بالمصادر للعالم العربي: المدفوعات، والشراء الآن والدفع لاحقًا، والفوترة الإلكترونية، والتسويق، والمبيعات، والدعم، والبيانات المفتوحة، والكتابة العربية."
+      },
+      "summary_plain": {
+        "en": "A pack of skills that teaches your AI about MENA markets, payments, marketing and Arabic writing.",
+        "ar": "مجموعة مهارات تعرّف أداة الذكاء الاصطناعي لديك بأسواق منطقة الشرق الأوسط وشمال أفريقيا ومدفوعاتها والتسويق والكتابة بالعربية."
+      },
+      "url": "https://github.com/ArabAgentSkills/Skills",
+      "repo": "ArabAgentSkills/Skills",
+      "publisher": "Arab Agent Skills",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "marketing",
+        "payments",
+        "localization"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "write-arabic-content",
+        "take-payments",
+        "e-invoicing",
+        "find-resources"
+      ],
+      "works_with": [
+        "claude",
+        "cursor"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-advertising-skill",
+      "type": "skill",
+      "name": "Arabic Copywriting & Advertising Skill",
+      "summary": {
+        "en": "An agent skill for Arabic advertising: audience, insight, big idea, headlines, body copy, CTAs and campaign plans, based on Arabic ad books.",
+        "ar": "مهارة وكيل للإعلانات العربية تستند إلى كتب عربية في الإعلان، وتغطي الجمهور وفهم دوافعه والفكرة الرئيسية والعناوين والنصوص ودعوات اتخاذ الإجراء وخطط الحملات."
+      },
+      "summary_plain": {
+        "en": "Helps your AI plan Arabic ad campaigns and write headlines, slogans and ad copy.",
+        "ar": "تساعد أداة الذكاء الاصطناعي لديك على تخطيط حملات إعلانية بالعربية وكتابة عناوينها وشعاراتها ونصوصها."
+      },
+      "url": "https://github.com/specailm5/arabic-copywriting-skill",
+      "repo": "specailm5/arabic-copywriting-skill",
+      "publisher": "specailm5",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "advertising",
+        "copywriting",
+        "marketing"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "marketing"
+      ],
+      "tasks": [
+        "write-arabic-content",
+        "manage-ads"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-video-subtitles-skill",
+      "type": "skill",
+      "name": "Arabic Subtitling and Captioning Guidelines",
+      "summary": {
+        "en": "An agent skill and Claude Code plugin with Arabic subtitle and caption rules (Netflix TTSG) and automated quality checks.",
+        "ar": "مهارة وكيل وإضافة في Claude Code تتضمن قواعد الترجمة النصية والنصوص المصاحبة للفيديو بالعربية وفق دليل Netflix TTSG، مع فحوص آلية للجودة."
+      },
+      "summary_plain": {
+        "en": "Helps your AI write and check Arabic video subtitles to professional streaming standards.",
+        "ar": "تساعد أداة الذكاء الاصطناعي لديك على كتابة ترجمات الفيديو بالعربية وتدقيقها وفق معايير منصات البث الاحترافية."
+      },
+      "url": "https://github.com/EngDawood/arabic-video-subtitles-skill",
+      "repo": "EngDawood/arabic-video-subtitles-skill",
+      "publisher": "EngDawood",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "subtitles",
+        "video",
+        "translation"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "media"
+      ],
+      "tasks": [
+        "translate",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "claude",
+        "cursor"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "arabic-copywriting-clarity",
+      "type": "skill",
+      "name": "arabic-copywriting",
+      "summary": {
+        "en": "An agent skill for clear, correct Arabic marketing and product copy: no translationese, grammar and punctuation rules, and a built-in linter.",
+        "ar": "مهارة وكيل لكتابة نصوص عربية واضحة وسليمة للتسويق والمنتجات، بعيدًا عن أسلوب الترجمة الحرفية، مع قواعد للنحو والترقيم وأداة تدقيق مدمجة."
+      },
+      "summary_plain": {
+        "en": "Helps your AI write Arabic marketing text that reads naturally and has no translation mistakes.",
+        "ar": "تساعد أداة الذكاء الاصطناعي لديك على كتابة نصوص تسويقية عربية طبيعية وخالية من أخطاء الترجمة."
+      },
+      "url": "https://github.com/Al-mudather/arabic-copywriting",
+      "repo": "Al-mudather/arabic-copywriting",
+      "publisher": "Al-mudather",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "writing",
+        "copywriting",
+        "marketing"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "marketing",
+        "media"
+      ],
+      "tasks": [
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "claude",
+        "cursor"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -2175,6 +3181,46 @@
         "en": "Helps Claude write and translate natural, correct Arabic, in standard Arabic or a local dialect.",
         "ar": "يساعد Claude على الكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى أو بلهجة محلية."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "karem-arabic-presentation",
+      "type": "skill",
+      "name": "Karem Arabic Presentation",
+      "summary": {
+        "en": "A Claude Code skill that turns content into animated single-file HTML presentations with full Arabic right-to-left and bilingual support.",
+        "ar": "مهارة في Claude Code تحوّل المحتوى إلى عروض تقديمية متحركة في ملف HTML واحد، مع دعم كامل للعربية من اليمين إلى اليسار والعروض ثنائية اللغة."
+      },
+      "summary_plain": {
+        "en": "Turns your notes into a polished Arabic or bilingual slide presentation.",
+        "ar": "تحوّل ملاحظاتك إلى عرض شرائح متقن بالعربية أو بلغتين."
+      },
+      "url": "https://github.com/karem505/karem-arabic-presentation",
+      "repo": "karem505/karem-arabic-presentation",
+      "publisher": "karem505",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "presentations",
+        "rtl",
+        "bilingual"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "arabic-documents"
+      ],
+      "works_with": [
+        "claude"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },

@@ -1,0 +1,22 @@
+id: wafeq-zatca-api
+type: api
+name: "Wafeq ZATCA E-invoicing API"
+summary:
+  en: "Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting."
+  ar: "واجهة API رسمية مستقلة من Wafeq للمرحلة الثانية من الفوترة الإلكترونية (ZATCA): الإبلاغ عن الفواتير واعتمادها بصيغة PDF/A-3، دون نظام Wafeq المحاسبي."
+summary_plain:
+  en: "A service that sends your invoices to ZATCA so they meet Saudi e-invoicing rules."
+  ar: "خدمة ترسل فواتيرك إلى هيئة الزكاة والضريبة والجمارك لتستوفي متطلبات الفوترة الإلكترونية في السعودية."
+url: https://docs.wafeq.com/zatca
+publisher: "Wafeq"
+official: true
+official_evidence: https://docs.wafeq.com/zatca
+company: wafeq
+regions: [SA]
+tags: [zatca, e-invoicing, vat]
+audience: [developer, business]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

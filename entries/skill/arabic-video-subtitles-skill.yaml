@@ -1,0 +1,22 @@
+id: arabic-video-subtitles-skill
+type: skill
+name: "Arabic Subtitling and Captioning Guidelines"
+summary:
+  en: "An agent skill and Claude Code plugin with Arabic subtitle and caption rules (Netflix TTSG) and automated quality checks."
+  ar: "مهارة وكيل وإضافة في Claude Code تتضمن قواعد الترجمة النصية والنصوص المصاحبة للفيديو بالعربية وفق دليل Netflix TTSG، مع فحوص آلية للجودة."
+summary_plain:
+  en: "Helps your AI write and check Arabic video subtitles to professional streaming standards."
+  ar: "تساعد أداة الذكاء الاصطناعي لديك على كتابة ترجمات الفيديو بالعربية وتدقيقها وفق معايير منصات البث الاحترافية."
+url: https://github.com/EngDawood/arabic-video-subtitles-skill
+repo: EngDawood/arabic-video-subtitles-skill
+publisher: "EngDawood"
+official: false
+license: MIT
+regions: [MENA]
+tags: [subtitles, video, translation]
+audience: [business]
+industries: [media]
+tasks: [translate, write-arabic-content]
+works_with: [claude, cursor]
+added: 2026-12-10
+last_checked: 2026-12-10

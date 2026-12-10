@@ -1,0 +1,22 @@
+id: zid-open-apis-mcp
+type: mcp-server
+name: "Zid Open APIs MCP"
+summary:
+  en: "Zid's official docs MCP server (npm zid-open-apis-mcp): lets partners ask their AI IDE about the Zid API docs and integration steps."
+  ar: "خادم MCP رسمي لوثائق Zid عبر حزمة zid-open-apis-mcp على npm، يتيح للشركاء سؤال بيئة التطوير المدعومة بالذكاء الاصطناعي عن وثائق واجهة برمجة التطبيقات (API) وخطوات الربط."
+summary_plain:
+  en: "Lets a developer's AI tool answer questions from Zid's API docs while building a Zid app."
+  ar: "يتيح لأداة الذكاء الاصطناعي لدى المطوّر الإجابة عن أسئلته بالرجوع إلى أدلة الربط مع Zid أثناء بناء تطبيق لها."
+url: https://docs.zid.sa/our-custom-mcp-server-1363315m0
+publisher: "Zid"
+official: true
+official_evidence: https://docs.zid.sa/our-custom-mcp-server-1363315m0
+company: zid
+regions: [SA]
+tags: [e-commerce, docs-mcp, developer-tools]
+audience: [developer]
+industries: [ecommerce]
+tasks: [run-online-store]
+works_with: [cursor]
+added: 2026-12-10
+last_checked: 2026-12-10

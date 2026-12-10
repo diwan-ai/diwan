@@ -1,0 +1,21 @@
+id: arabybot-mcp
+type: mcp-server
+name: "ArabyBot MCP"
+summary:
+  en: "ArabyBot's official remote MCP server: run WhatsApp, Instagram and Messenger chatbots, broadcasts, store and ads from your AI assistant."
+  ar: "خادم MCP رسمي عن بُعد من ArabyBot، يتيح إدارة روبوتات المحادثة على WhatsApp وInstagram وMessenger والرسائل الجماعية والمتجر والإعلانات من مساعد الذكاء الاصطناعي."
+summary_plain:
+  en: "Run your ArabyBot WhatsApp and Instagram customer messaging from Claude or ChatGPT."
+  ar: "أدِر مراسلات عملائك في ArabyBot عبر WhatsApp وInstagram من Claude أو ChatGPT."
+url: https://arabybot.com/claude-chatgpt?lang=en
+publisher: "ArabyBot"
+official: true
+official_evidence: https://arabybot.com/claude-chatgpt?lang=en
+regions: [EG, SA, AE]
+tags: [whatsapp, chatbot, official-mcp]
+audience: [business]
+industries: [telecom, marketing]
+tasks: [customer-messaging, manage-ads]
+works_with: [claude, chatgpt]
+added: 2026-12-10
+last_checked: 2026-12-10

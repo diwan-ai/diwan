@@ -1,0 +1,21 @@
+id: uae-einvoice-mcp
+type: mcp-server
+name: "uae-einvoice-mcp"
+summary:
+  en: "A community MCP server for UAE e-invoicing (PINT AE): TRN/TIN checks, the 51-field checklist, UBL XML stubs and Schematron validation."
+  ar: "خادم MCP مجتمعي للفوترة الإلكترونية في الإمارات وفق PINT AE، يوفّر فحص TRN/TIN وقائمة تحقق من 51 حقلًا وقوالب أولية بصيغة UBL XML والتحقق باستخدام Schematron."
+summary_plain:
+  en: "Helps an AI check that a UAE invoice has every field the new e-invoicing rules need."
+  ar: "يساعد أداة الذكاء الاصطناعي على التأكد من أن الفاتورة الإماراتية تتضمن كل الحقول التي تتطلبها قواعد الفوترة الإلكترونية الجديدة."
+url: https://github.com/mirzaabubakr/uae-einvoice-mcp
+repo: mirzaabubakr/uae-einvoice-mcp
+publisher: "mirzaabubakr"
+official: false
+regions: [AE]
+tags: [e-invoicing, vat, peppol]
+audience: [developer, business]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

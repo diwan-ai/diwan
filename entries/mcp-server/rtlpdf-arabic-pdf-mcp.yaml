@@ -1,0 +1,20 @@
+id: rtlpdf-arabic-pdf-mcp
+type: mcp-server
+name: "RTL PDF Arabic PDF MCP"
+summary:
+  en: "Remote MCP server of RTL PDF: lays out Arabic, Urdu and Persian text as a correctly shaped right-to-left PDF and checks the text first."
+  ar: "خادم MCP عن بُعد من RTL PDF، ينسّق النصوص العربية والأردية والفارسية في ملفات PDF من اليمين إلى اليسار، مع وصل الحروف بشكل صحيح وفحص النص مسبقًا."
+summary_plain:
+  en: "Ask your AI assistant to turn Arabic text into a clean PDF with joined letters and the right reading order."
+  ar: "اطلب من مساعد الذكاء الاصطناعي تحويل نص عربي إلى ملف PDF منسّق بحروف متصلة وترتيب قراءة صحيح."
+url: https://rtlpdf.com
+publisher: "RTL PDF"
+official: true
+official_evidence: https://registry.modelcontextprotocol.io/v0/servers?search=rtlpdf
+regions: [MENA]
+tags: [pdf, rtl, documents]
+audience: [business]
+industries: [language-tech]
+tasks: [arabic-documents]
+added: 2026-12-10
+last_checked: 2026-12-10

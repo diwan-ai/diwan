@@ -1,0 +1,22 @@
+id: arabic-copywriting-clarity
+type: skill
+name: "arabic-copywriting"
+summary:
+  en: "An agent skill for clear, correct Arabic marketing and product copy: no translationese, grammar and punctuation rules, and a built-in linter."
+  ar: "مهارة وكيل لكتابة نصوص عربية واضحة وسليمة للتسويق والمنتجات، بعيدًا عن أسلوب الترجمة الحرفية، مع قواعد للنحو والترقيم وأداة تدقيق مدمجة."
+summary_plain:
+  en: "Helps your AI write Arabic marketing text that reads naturally and has no translation mistakes."
+  ar: "تساعد أداة الذكاء الاصطناعي لديك على كتابة نصوص تسويقية عربية طبيعية وخالية من أخطاء الترجمة."
+url: https://github.com/Al-mudather/arabic-copywriting
+repo: Al-mudather/arabic-copywriting
+publisher: "Al-mudather"
+official: false
+license: MIT
+regions: [MENA]
+tags: [writing, copywriting, marketing]
+audience: [business]
+industries: [marketing, media]
+tasks: [write-arabic-content]
+works_with: [claude, cursor]
+added: 2026-12-10
+last_checked: 2026-12-10

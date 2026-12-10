@@ -1,0 +1,22 @@
+id: lean-docs-mcp
+type: mcp-server
+name: "Lean documentation MCP"
+summary:
+  en: "Lean Technologies' official docs MCP server: lets coding agents search Lean's open banking and payments guides and API reference."
+  ar: "خادم MCP رسمي لوثائق Lean Technologies، يتيح لوكلاء البرمجة البحث في أدلة Lean للخدمات المصرفية المفتوحة والمدفوعات ومرجع واجهة برمجة التطبيقات (API)."
+summary_plain:
+  en: "Lets a developer's AI tool read Lean's open banking docs while it writes the integration."
+  ar: "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة Lean للخدمات المصرفية المفتوحة أثناء برمجة الربط معها."
+url: https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp
+publisher: "Lean Technologies"
+official: true
+official_evidence: https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp
+company: lean-technologies
+regions: [AE, SA]
+tags: [open-banking, payments, docs-mcp]
+audience: [developer]
+industries: [payments]
+tasks: [take-payments]
+works_with: [cursor, claude, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

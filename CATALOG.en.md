@@ -1,6 +1,6 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 58.
+> Generated from `entries/`. Do not edit by hand. Entries: 83.
 
 [العربية](CATALOG.md)
 
@@ -38,7 +38,7 @@
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. | OALL | ✅ Official | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | A leaderboard that ranks open speech recognition models on Arabic in many dialects. | Elm Company | ✅ Official | SA, MENA |
 
-## Packages and libraries (16)
+## Packages and libraries (17)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -58,43 +58,68 @@
 | [RTLCSS](https://github.com/MohammadYounes/rtlcss) | Turns left-to-right CSS into right-to-left CSS. | MohammadYounes | Community | GLOBAL |
 | [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl) | A Storybook add-on to switch components between left-to-right and right-to-left. | literalpie | Community | GLOBAL |
 | [tailwindcss-rtl](https://github.com/20lives/tailwindcss-rtl) | A Tailwind CSS plugin that adds RTL and logical-direction utilities for bidirectional layouts in Tailwind v3 and v4. | 20lives | Community | GLOBAL |
+| [zatca-toolkit](https://github.com/SalmanKhan957/zatca-toolkit) | A TypeScript library and MCP server to generate, sign, validate and submit ZATCA Phase 2 e-invoices, tested against ZATCA's samples. | SalmanKhan957 | Community | SA |
 
-## Agent skills (3)
+## Agent skills (8)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [Arab Agent Skills](https://github.com/ArabAgentSkills/Skills) | Source-backed agent skills for the Arab world: MENA payments, BNPL, e-invoicing, marketing, sales, support, open data and Arabic copy. | Arab Agent Skills | Community | MENA |
+| [Arabic Copywriting & Advertising Skill](https://github.com/specailm5/arabic-copywriting-skill) | An agent skill for Arabic advertising: audience, insight, big idea, headlines, body copy, CTAs and campaign plans, based on Arabic ad books. | specailm5 | Community | MENA |
+| [Arabic Subtitling and Captioning Guidelines](https://github.com/EngDawood/arabic-video-subtitles-skill) | An agent skill and Claude Code plugin with Arabic subtitle and caption rules (Netflix TTSG) and automated quality checks. | EngDawood | Community | MENA |
+| [arabic-copywriting](https://github.com/Al-mudather/arabic-copywriting) | An agent skill for clear, correct Arabic marketing and product copy: no translationese, grammar and punctuation rules, and a built-in linter. | Al-mudather | Community | MENA |
 | [claude-arabic-docs](https://github.com/muhmoosa/claude-arabic-docs) | A Claude skill and fix script so Arabic and other RTL Word and PDF files show right-to-left in Word, Google Docs and LibreOffice. | muhmoosa | Community | GLOBAL |
 | [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing) | A Claude skill for natural, correct Arabic writing and translation, in MSA and Egyptian, Levantine, Gulf and Maghrebi dialects. | ahmeddabak | Community | MENA |
+| [Karem Arabic Presentation](https://github.com/karem505/karem-arabic-presentation) | A Claude Code skill that turns content into animated single-file HTML presentations with full Arabic right-to-left and bilingual support. | karem505 | Community | MENA |
 | [Zid AI Agent Skill](https://github.com/zidsa/zid-agent-skill) | Zid's official agent skill for building Zid apps: OAuth flow, per-store tokens, Merchant API, rate limits and errors. | Zid | ✅ Official | SA |
 
-## Plugins (2)
+## Plugins (3)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [Arabic Word & PowerPoint (RTL)](https://github.com/EngDawood/arabic-docx-pptx-skills) | A Claude plugin with skills that build Arabic Word and PowerPoint files with correct right-to-left tables, numbering, cover and contents. | EngDawood | Community | MENA |
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts. | jubyuhanna-create | Community | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks. | Salla | ✅ Official | SA |
 
-## MCP servers (10)
+## MCP servers (27)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [ArabyBot MCP](https://arabybot.com/claude-chatgpt?lang=en) | ArabyBot's official remote MCP server: run WhatsApp, Instagram and Messenger chatbots, broadcasts, store and ads from your AI assistant. | ArabyBot | ✅ Official | EG, SA, AE |
+| [Awsel Qoyod connector](https://awsel.app/qoyod/) | A paid third-party remote MCP connector for Qoyod accounting: 27 tools that turn chat invoices into Qoyod drafts, with OAuth and approval. | Awsel | Community | SA |
+| [datasaudi-mcp](https://github.com/mohsinmshabbir/datasaudi-mcp) | A keyless community MCP server for 277 official GASTAT datasets from DataSaudi: GDP, inflation, trade, population and prices, in English or Arabic. | mohsinmshabbir | Community | SA |
 | [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English. | ibnsaleem29 | Community | MENA |
+| [Lean documentation MCP](https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp) | Lean Technologies' official docs MCP server: lets coding agents search Lean's open banking and payments guides and API reference. | Lean Technologies | ✅ Official | AE, SA |
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health. | mahdi-salmanzade | Community | AE |
+| [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first. | kuwaitdevs | Community | KW, SA, AE, QA, BH, OM |
 | [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing. | NBrain | Community | SA, AE |
+| [Omran Intelligence MCP](https://omranintelligence.com/ai/) | Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources. | Omran Intelligence | ✅ Official | SA |
 | [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | Paymob's official MCP server: payment links, transactions, balances and invoices, with OAuth sign-in. | Paymob | ✅ Official | EG |
+| [Quran Gallery Classical Islamic Library MCP](https://qurangallery.com/mcp) | Free remote MCP server of Quran Gallery: search classical Islamic books (Shamela) and cite verbatim Arabic by edition, volume and page. | Quran Gallery | ✅ Official | MENA |
 | [Quran MCP (quran.ai)](https://github.com/quran/quran-mcp) | Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology. | Quran.com (Quran Foundation) | ✅ Official | MENA |
+| [RTL PDF Arabic PDF MCP](https://rtlpdf.com) | Remote MCP server of RTL PDF: lays out Arabic, Urdu and Persian text as a correctly shaped right-to-left PDF and checks the text first. | RTL PDF | ✅ Official | MENA |
+| [Salla Merchant MCP](https://salla.com/en/tools/ai-prompts/connect-ai) | Salla's official remote MCP server for merchants: read orders, sales and stock, and update products and prices, with OAuth sign-in. | Salla | ✅ Official | SA |
 | [Salla Partners MCP](https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md) | Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in. | Salla | ✅ Official | SA |
 | [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | A community MCP server that gives AI agents access to curated Saudi official open data. | raheb77 | Community | SA |
 | [Stream MCP Server](https://docs.streampay.sa/docs/guides/mcp-server) | Official hosted MCP server of Stream, a Saudi payment platform: payment links, customers, products, invoices and refunds. | Stream (streampay.sa) | ✅ Official | SA |
+| [Tabby docs MCP server](https://docs.tabby.ai/introduction/ai-tools) | Tabby's official hosted docs MCP server: search and read Tabby buy-now-pay-later docs and OpenAPI spec from your AI tool. | Tabby | ✅ Official | SA, AE, KW |
+| [Taqnyat docs MCP](https://docs.taqnyat.sa/llms.txt) | Taqnyat's official docs MCP server: agents search and read docs for Taqnyat SMS, WhatsApp Business API, LiveChat and email products. | Taqnyat | ✅ Official | SA |
+| [UAE Company Registry MCP](https://github.com/TheCompanyAtlas/uae-company-mcp) | Remote MCP server by The Company Atlas: search UAE trade-licence companies by English or Arabic name, emirate, legal type and status. | The Company Atlas | ✅ Official | AE |
+| [uae-einvoice-mcp](https://github.com/mirzaabubakr/uae-einvoice-mcp) | A community MCP server for UAE e-invoicing (PINT AE): TRN/TIN checks, the 51-field checklist, UBL XML stubs and Schematron validation. | mirzaabubakr | Community | AE |
+| [UsefulAPI Daftra MCP server](https://usefulapi.io/daftra/) | A hosted third-party MCP server for Daftra accounting: read clients, invoices, expenses and suppliers, and create invoices and expenses. | UsefulAPI | Community | SA, EG |
+| [Wafeq MCP server](https://docs.wafeq.com/accounting/mcp) | Wafeq's official remote MCP server: 122 read and 158 write tools for invoices, bills, contacts and reports, with OAuth and approval steps. | Wafeq | ✅ Official | SA, AE |
 | [wasl](https://github.com/Moshe-ship/wasl) | A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects. | Moshe-ship | Community | MENA |
 | [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices. | DoubleH10 | Community | SA |
+| [Zid Open APIs MCP](https://docs.zid.sa/our-custom-mcp-server-1363315m0) | Zid's official docs MCP server (npm zid-open-apis-mcp): lets partners ask their AI IDE about the Zid API docs and integration steps. | Zid | ✅ Official | SA |
+| [zid-mcp](https://github.com/alycheaib/zid-mcp) | A community read-only MCP server for Zid stores: sales summary, low stock, abandoned carts, orders and customers, with masked personal data. | alycheaib | Community | SA |
 
-## Agent-ready APIs (2)
+## Agent-ready APIs (3)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api) | A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates. | Islamic Network | ✅ Official | MENA |
 | [Quran Foundation API](https://api-docs.quran.foundation) | Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. | Quran Foundation | ✅ Official | MENA |
+| [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting. | Wafeq | ✅ Official | SA |
 
 ## Other lists (6)
 

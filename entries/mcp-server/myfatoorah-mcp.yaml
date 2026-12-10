@@ -1,0 +1,22 @@
+id: myfatoorah-mcp
+type: mcp-server
+name: "MyFatoorah MCP"
+summary:
+  en: "A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first."
+  ar: "خادم MCP مجتمعي لواجهة برمجة التطبيقات (API) للمدفوعات في MyFatoorah، يدعم وسائل الدفع والفواتير وحالة الدفع واسترداد المبالغ، مع البدء ببيئة تجريبية."
+summary_plain:
+  en: "Lets an AI assistant create MyFatoorah payment invoices and check payments for a GCC business."
+  ar: "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير دفع عبر MyFatoorah والتحقق من المدفوعات لمنشأة في دول مجلس التعاون الخليجي."
+url: https://github.com/kuwaitdevs/myfatoorah-mcp
+repo: kuwaitdevs/myfatoorah-mcp
+publisher: "kuwaitdevs"
+official: false
+license: MIT
+regions: [KW, SA, AE, QA, BH, OM]
+tags: [payments, invoices, fintech]
+audience: [developer, business]
+industries: [payments]
+tasks: [take-payments]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

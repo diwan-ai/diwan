@@ -1,0 +1,22 @@
+id: usefulapi-daftra-mcp
+type: mcp-server
+name: "UsefulAPI Daftra MCP server"
+summary:
+  en: "A hosted third-party MCP server for Daftra accounting: read clients, invoices, expenses and suppliers, and create invoices and expenses."
+  ar: "خادم MCP مستضاف من طرف ثالث لنظام Daftra المحاسبي، يتيح قراءة بيانات العملاء والفواتير والمصروفات والمورّدين وإنشاء الفواتير والمصروفات."
+summary_plain:
+  en: "Connect your Daftra accounting to Claude or ChatGPT to read and create invoices and expenses."
+  ar: "اربط حسابك المحاسبي في Daftra بـ Claude أو ChatGPT للاطلاع على الفواتير والمصروفات وإنشائها."
+url: https://usefulapi.io/daftra/
+repo: m190/usefulapi-mcp
+publisher: "UsefulAPI"
+official: false
+license: MIT
+regions: [SA, EG]
+tags: [accounting, invoices, connector]
+audience: [business]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [claude, chatgpt, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

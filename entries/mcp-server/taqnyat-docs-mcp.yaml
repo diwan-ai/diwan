@@ -1,0 +1,21 @@
+id: taqnyat-docs-mcp
+type: mcp-server
+name: "Taqnyat docs MCP"
+summary:
+  en: "Taqnyat's official docs MCP server: agents search and read docs for Taqnyat SMS, WhatsApp Business API, LiveChat and email products."
+  ar: "خادم MCP رسمي لوثائق Taqnyat، يتيح للوكلاء البحث في وثائق الرسائل النصية وواجهة برمجة التطبيقات (API) لخدمة WhatsApp Business ومنتجات LiveChat والبريد الإلكتروني وقراءتها."
+summary_plain:
+  en: "Lets a developer's AI tool read Taqnyat's SMS and WhatsApp docs while it builds customer messaging."
+  ar: "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة Taqnyat للرسائل النصية وWhatsApp أثناء بناء خدمة لمراسلة العملاء."
+url: https://docs.taqnyat.sa/llms.txt
+publisher: "Taqnyat"
+official: true
+official_evidence: https://docs.taqnyat.sa/llms.txt
+regions: [SA]
+tags: [whatsapp, sms, docs-mcp]
+audience: [developer]
+industries: [telecom]
+tasks: [customer-messaging]
+works_with: [any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

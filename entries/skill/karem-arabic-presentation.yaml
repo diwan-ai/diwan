@@ -1,0 +1,22 @@
+id: karem-arabic-presentation
+type: skill
+name: "Karem Arabic Presentation"
+summary:
+  en: "A Claude Code skill that turns content into animated single-file HTML presentations with full Arabic right-to-left and bilingual support."
+  ar: "مهارة في Claude Code تحوّل المحتوى إلى عروض تقديمية متحركة في ملف HTML واحد، مع دعم كامل للعربية من اليمين إلى اليسار والعروض ثنائية اللغة."
+summary_plain:
+  en: "Turns your notes into a polished Arabic or bilingual slide presentation."
+  ar: "تحوّل ملاحظاتك إلى عرض شرائح متقن بالعربية أو بلغتين."
+url: https://github.com/karem505/karem-arabic-presentation
+repo: karem505/karem-arabic-presentation
+publisher: "karem505"
+official: false
+license: MIT
+regions: [MENA]
+tags: [presentations, rtl, bilingual]
+audience: [business]
+industries: [general]
+tasks: [arabic-documents]
+works_with: [claude]
+added: 2026-12-10
+last_checked: 2026-12-10

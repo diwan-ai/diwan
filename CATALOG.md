@@ -2,7 +2,7 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 58.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 83.
 
 [English](CATALOG.en.md)
 
@@ -40,7 +40,7 @@
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | لوحة صدارة مفتوحة ترتّب نماذج اللغة الكبيرة ذات الأوزان المتاحة وفق معايير تقييم عربية. | OALL | ✅ رسمي | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | لوحة صدارة ترتّب نماذج التعرّف على الكلام المفتوحة بحسب أدائها في العربية بلهجات متعددة. | Elm Company | ✅ رسمي | SA, MENA |
 
-## الحزم والمكتبات (16)
+## الحزم والمكتبات (17)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -60,43 +60,68 @@
 | [RTLCSS](https://github.com/MohammadYounes/rtlcss) | يحوّل تنسيقات CSS من اليسار إلى اليمين إلى تنسيقات من اليمين إلى اليسار. | MohammadYounes | مجتمعي | GLOBAL |
 | [storybook-addon-rtl](https://github.com/literalpie/storybook-addon-rtl) | إضافة لـ Storybook لتبديل اتجاه المكوّنات بين اليسار إلى اليمين واليمين إلى اليسار. | literalpie | مجتمعي | GLOBAL |
 | [tailwindcss-rtl](https://github.com/20lives/tailwindcss-rtl) | إضافة لـTailwind CSS توفّر أدوات للكتابة من اليمين إلى اليسار والاتجاهات المنطقية، لبناء تخطيطات ثنائية الاتجاه في الإصدارين v3 وv4. | 20lives | مجتمعي | GLOBAL |
+| [zatca-toolkit](https://github.com/SalmanKhan957/zatca-toolkit) | مكتبة TypeScript وخادم MCP لإنشاء فواتير المرحلة الثانية من الفوترة الإلكترونية لدى هيئة الزكاة والضريبة والجمارك وتوقيعها والتحقق منها وإرسالها، مع اختبارها باستخدام عينات الهيئة. | SalmanKhan957 | مجتمعي | SA |
 
-## مهارات الوكلاء (3)
+## مهارات الوكلاء (8)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [Arab Agent Skills](https://github.com/ArabAgentSkills/Skills) | مهارات وكلاء موثّقة بالمصادر للعالم العربي: المدفوعات، والشراء الآن والدفع لاحقًا، والفوترة الإلكترونية، والتسويق، والمبيعات، والدعم، والبيانات المفتوحة، والكتابة العربية. | Arab Agent Skills | مجتمعي | MENA |
+| [Arabic Copywriting & Advertising Skill](https://github.com/specailm5/arabic-copywriting-skill) | مهارة وكيل للإعلانات العربية تستند إلى كتب عربية في الإعلان، وتغطي الجمهور وفهم دوافعه والفكرة الرئيسية والعناوين والنصوص ودعوات اتخاذ الإجراء وخطط الحملات. | specailm5 | مجتمعي | MENA |
+| [Arabic Subtitling and Captioning Guidelines](https://github.com/EngDawood/arabic-video-subtitles-skill) | مهارة وكيل وإضافة في Claude Code تتضمن قواعد الترجمة النصية والنصوص المصاحبة للفيديو بالعربية وفق دليل Netflix TTSG، مع فحوص آلية للجودة. | EngDawood | مجتمعي | MENA |
+| [arabic-copywriting](https://github.com/Al-mudather/arabic-copywriting) | مهارة وكيل لكتابة نصوص عربية واضحة وسليمة للتسويق والمنتجات، بعيدًا عن أسلوب الترجمة الحرفية، مع قواعد للنحو والترقيم وأداة تدقيق مدمجة. | Al-mudather | مجتمعي | MENA |
 | [claude-arabic-docs](https://github.com/muhmoosa/claude-arabic-docs) | مهارة وكيل لـClaude وبرنامج نصي للإصلاح يضمنان عرض ملفات Word وPDF بالعربية وغيرها من اللغات التي تُكتب من اليمين إلى اليسار بالاتجاه الصحيح في Word وGoogle Docs وLibreOffice. | muhmoosa | مجتمعي | GLOBAL |
 | [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing) | مهارة وكيل لـClaude للكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى واللهجات المصرية والشامية والخليجية والمغاربية. | ahmeddabak | مجتمعي | MENA |
+| [Karem Arabic Presentation](https://github.com/karem505/karem-arabic-presentation) | مهارة في Claude Code تحوّل المحتوى إلى عروض تقديمية متحركة في ملف HTML واحد، مع دعم كامل للعربية من اليمين إلى اليسار والعروض ثنائية اللغة. | karem505 | مجتمعي | MENA |
 | [Zid AI Agent Skill](https://github.com/zidsa/zid-agent-skill) | مهارة وكيل رسمية من Zid لبناء تطبيقاتها، تشمل خطوات OAuth، ورموز الوصول لكل متجر، وواجهة برمجة التطبيقات (API) للتجار، وحدود الطلبات والأخطاء. | Zid | ✅ رسمي | SA |
 
-## الإضافات (2)
+## الإضافات (3)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [Arabic Word & PowerPoint (RTL)](https://github.com/EngDawood/arabic-docx-pptx-skills) | إضافة في Claude تضم مهارات لإنشاء ملفات Word وPowerPoint بالعربية، مع ضبط الجداول والترقيم والغلاف والفهرس من اليمين إلى اليسار. | EngDawood | مجتمعي | MENA |
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | إضافة ومهارة وكيل لـClaude Code لإخراج العربية بصورة صحيحة، تشمل وصل الحروف والكتابة من اليمين إلى اليسار والنصوص ثنائية الاتجاه والخطوط، في الويب وPDF وWord والرسوم البيانية. | jubyuhanna-create | مجتمعي | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | إضافة رسمية من Salla لـClaude Code وCursor وCodex وGemini CLI، تضم 29 مهارة لبناء تطبيقات Salla وقوالبها وإشعارات الويب. | Salla | ✅ رسمي | SA |
 
-## خوادم MCP (10)
+## خوادم MCP (27)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [ArabyBot MCP](https://arabybot.com/claude-chatgpt?lang=en) | خادم MCP رسمي عن بُعد من ArabyBot، يتيح إدارة روبوتات المحادثة على WhatsApp وInstagram وMessenger والرسائل الجماعية والمتجر والإعلانات من مساعد الذكاء الاصطناعي. | ArabyBot | ✅ رسمي | EG, SA, AE |
+| [Awsel Qoyod connector](https://awsel.app/qoyod/) | موصّل MCP مدفوع عن بُعد من طرف ثالث لنظام Qoyod المحاسبي، يوفّر 27 أداة لتحويل الفواتير المرسلة في المحادثة إلى مسودات في Qoyod، مع مصادقة OAuth والموافقة. | Awsel | مجتمعي | SA |
+| [datasaudi-mcp](https://github.com/mohsinmshabbir/datasaudi-mcp) | خادم MCP مجتمعي لا يتطلب مفتاح وصول، يتيح 277 مجموعة بيانات رسمية للهيئة العامة للإحصاء من DataSaudi عن الناتج المحلي الإجمالي والتضخم والتجارة والسكان والأسعار، بالعربية أو الإنجليزية. | mohsinmshabbir | مجتمعي | SA |
 | [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | خادم MCP مجتمعي للبحث في الأحاديث النبوية على Dorar.net، يوفّر الأسانيد والتخريج والشروح وأحكام العلماء بالعربية والإنجليزية. | ibnsaleem29 | مجتمعي | MENA |
+| [Lean documentation MCP](https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp) | خادم MCP رسمي لوثائق Lean Technologies، يتيح لوكلاء البرمجة البحث في أدلة Lean للخدمات المصرفية المفتوحة والمدفوعات ومرجع واجهة برمجة التطبيقات (API). | Lean Technologies | ✅ رسمي | AE, SA |
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة. | mahdi-salmanzade | مجتمعي | AE |
+| [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | خادم MCP مجتمعي لواجهة برمجة التطبيقات (API) للمدفوعات في MyFatoorah، يدعم وسائل الدفع والفواتير وحالة الدفع واسترداد المبالغ، مع البدء ببيئة تجريبية. | kuwaitdevs | مجتمعي | KW, SA, AE, QA, BH, OM |
 | [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات. | NBrain | مجتمعي | SA, AE |
+| [Omran Intelligence MCP](https://omranintelligence.com/ai/) | خادم MCP رسمي مجاني للقراءة فقط من Omran Intelligence، يوفّر أسعار بيع العقارات وإيجاراتها والمشاريع وتقييمات الصناديق في السعودية حسب الحي، مع المصادر. | Omran Intelligence | ✅ رسمي | SA |
 | [Paymob MCP server](https://developers.paymob.com/paymob-docs/ai-solutions/model-context-protocol-mcp) | خادم MCP رسمي من Paymob لروابط الدفع، والمعاملات، والأرصدة، والفواتير، مع تسجيل الدخول عبر OAuth. | Paymob | ✅ رسمي | EG |
+| [Quran Gallery Classical Islamic Library MCP](https://qurangallery.com/mcp) | خادم MCP مجاني عن بُعد من Quran Gallery، يتيح البحث في كتب التراث الإسلامي بالمكتبة الشاملة واقتباس نصوصها العربية حرفيًا مع توثيق الطبعة والمجلد والصفحة. | Quran Gallery | ✅ رسمي | MENA |
 | [Quran MCP (quran.ai)](https://github.com/quran/quran-mcp) | خادم MCP رسمي من Quran.com يوفّر نص القرآن الكريم بعدة قراءات، وأكثر من 50 ترجمة لمعانيه، والتفسير والبحث والتحليل الصرفي للكلمات. | Quran.com (Quran Foundation) | ✅ رسمي | MENA |
+| [RTL PDF Arabic PDF MCP](https://rtlpdf.com) | خادم MCP عن بُعد من RTL PDF، ينسّق النصوص العربية والأردية والفارسية في ملفات PDF من اليمين إلى اليسار، مع وصل الحروف بشكل صحيح وفحص النص مسبقًا. | RTL PDF | ✅ رسمي | MENA |
+| [Salla Merchant MCP](https://salla.com/en/tools/ai-prompts/connect-ai) | خادم MCP رسمي عن بُعد لتجّار Salla، يتيح قراءة الطلبات والمبيعات والمخزون وتحديث المنتجات والأسعار، مع تسجيل الدخول عبر OAuth. | Salla | ✅ رسمي | SA |
 | [Salla Partners MCP](https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md) | خادم MCP رسمي عن بُعد من Salla لشركاء التطبيقات، لإنشاء تطبيقات Salla وإعدادها وربطها ونشرها، مع تسجيل الدخول عبر OAuth. | Salla | ✅ رسمي | SA |
 | [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | خادم MCP مجتمعي يتيح لوكلاء الذكاء الاصطناعي الوصول إلى بيانات سعودية رسمية مفتوحة ومنتقاة. | raheb77 | مجتمعي | SA |
 | [Stream MCP Server](https://docs.streampay.sa/docs/guides/mcp-server) | خادم MCP رسمي مستضاف من Stream، وهي منصة دفع سعودية، لإدارة روابط الدفع والعملاء والمنتجات والفواتير وعمليات استرداد المدفوعات. | Stream (streampay.sa) | ✅ رسمي | SA |
+| [Tabby docs MCP server](https://docs.tabby.ai/introduction/ai-tools) | خادم MCP رسمي مستضاف لوثائق Tabby، يتيح البحث في وثائق الشراء الآن والدفع لاحقًا ومواصفات OpenAPI وقراءتها من أداة الذكاء الاصطناعي. | Tabby | ✅ رسمي | SA, AE, KW |
+| [Taqnyat docs MCP](https://docs.taqnyat.sa/llms.txt) | خادم MCP رسمي لوثائق Taqnyat، يتيح للوكلاء البحث في وثائق الرسائل النصية وواجهة برمجة التطبيقات (API) لخدمة WhatsApp Business ومنتجات LiveChat والبريد الإلكتروني وقراءتها. | Taqnyat | ✅ رسمي | SA |
+| [UAE Company Registry MCP](https://github.com/TheCompanyAtlas/uae-company-mcp) | خادم MCP عن بُعد من The Company Atlas، يتيح البحث عن الشركات المرخّصة تجاريًا في الإمارات بالاسم العربي أو الإنجليزي والإمارة والشكل القانوني والحالة. | The Company Atlas | ✅ رسمي | AE |
+| [uae-einvoice-mcp](https://github.com/mirzaabubakr/uae-einvoice-mcp) | خادم MCP مجتمعي للفوترة الإلكترونية في الإمارات وفق PINT AE، يوفّر فحص TRN/TIN وقائمة تحقق من 51 حقلًا وقوالب أولية بصيغة UBL XML والتحقق باستخدام Schematron. | mirzaabubakr | مجتمعي | AE |
+| [UsefulAPI Daftra MCP server](https://usefulapi.io/daftra/) | خادم MCP مستضاف من طرف ثالث لنظام Daftra المحاسبي، يتيح قراءة بيانات العملاء والفواتير والمصروفات والمورّدين وإنشاء الفواتير والمصروفات. | UsefulAPI | مجتمعي | SA, EG |
+| [Wafeq MCP server](https://docs.wafeq.com/accounting/mcp) | خادم MCP رسمي عن بُعد من Wafeq، يوفّر 122 أداة للقراءة و158 أداة للكتابة للفواتير وفواتير المشتريات وجهات الاتصال والتقارير، مع مصادقة OAuth وخطوات للموافقة. | Wafeq | ✅ رسمي | SA, AE |
 | [wasl](https://github.com/Moshe-ship/wasl) | خادم MCP عربي مجتمعي لمواقيت الصلاة، والقرآن، والحديث، والترجمة، واللهجات. | Moshe-ship | مجتمعي | MENA |
 | [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | خادم MCP مجتمعي للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية، يتيح لوكلاء الذكاء الاصطناعي إنشاء فواتير متوافقة معها. | DoubleH10 | مجتمعي | SA |
+| [Zid Open APIs MCP](https://docs.zid.sa/our-custom-mcp-server-1363315m0) | خادم MCP رسمي لوثائق Zid عبر حزمة zid-open-apis-mcp على npm، يتيح للشركاء سؤال بيئة التطوير المدعومة بالذكاء الاصطناعي عن وثائق واجهة برمجة التطبيقات (API) وخطوات الربط. | Zid | ✅ رسمي | SA |
+| [zid-mcp](https://github.com/alycheaib/zid-mcp) | خادم MCP مجتمعي للقراءة فقط لمتاجر Zid، يوفّر ملخص المبيعات والمنتجات منخفضة المخزون والسلال المتروكة والطلبات والعملاء، مع إخفاء البيانات الشخصية. | alycheaib | مجتمعي | SA |
 
-## واجهات برمجة التطبيقات الجاهزة للوكلاء (2)
+## واجهات برمجة التطبيقات الجاهزة للوكلاء (3)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
 | [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api) | واجهة برمجة التطبيقات (API) مجانية ومتاحة للجميع من Islamic Network، وفق نمط REST، لمواقيت الصلاة والتقويم الهجري والقبلة بحسب المدينة أو الإحداثيات. | Islamic Network | ✅ رسمي | MENA |
 | [Quran Foundation API](https://api-docs.quran.foundation) | واجهات برمجة التطبيقات (API) الرسمية من Quran.com لنص القرآن الكريم وترجمات معانيه والتفسير والتلاوات، إلى جانب واجهات المستخدمين. تتطلب تسجيل تطبيق مجاني للمطورين. | Quran Foundation | ✅ رسمي | MENA |
+| [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | واجهة API رسمية مستقلة من Wafeq للمرحلة الثانية من الفوترة الإلكترونية (ZATCA): الإبلاغ عن الفواتير واعتمادها بصيغة PDF/A-3، دون نظام Wafeq المحاسبي. | Wafeq | ✅ رسمي | SA |
 
 ## قوائم أخرى (6)
 

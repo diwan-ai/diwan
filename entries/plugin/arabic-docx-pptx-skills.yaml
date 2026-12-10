@@ -1,0 +1,21 @@
+id: arabic-docx-pptx-skills
+type: plugin
+name: "Arabic Word & PowerPoint (RTL)"
+summary:
+  en: "A Claude plugin with skills that build Arabic Word and PowerPoint files with correct right-to-left tables, numbering, cover and contents."
+  ar: "إضافة في Claude تضم مهارات لإنشاء ملفات Word وPowerPoint بالعربية، مع ضبط الجداول والترقيم والغلاف والفهرس من اليمين إلى اليسار."
+summary_plain:
+  en: "Makes Claude produce Arabic Word and PowerPoint files that read right to left correctly the first time."
+  ar: "تجعل Claude ينشئ ملفات Word وPowerPoint بالعربية باتجاه صحيح من اليمين إلى اليسار من أول مرة."
+url: https://github.com/EngDawood/arabic-docx-pptx-skills
+repo: EngDawood/arabic-docx-pptx-skills
+publisher: "EngDawood"
+official: false
+regions: [MENA]
+tags: [docx, pptx, rtl]
+audience: [business]
+industries: [general]
+tasks: [arabic-documents]
+works_with: [claude]
+added: 2026-12-10
+last_checked: 2026-12-10

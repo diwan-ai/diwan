@@ -1,0 +1,20 @@
+id: awsel-qoyod-connector
+type: mcp-server
+name: "Awsel Qoyod connector"
+summary:
+  en: "A paid third-party remote MCP connector for Qoyod accounting: 27 tools that turn chat invoices into Qoyod drafts, with OAuth and approval."
+  ar: "موصّل MCP مدفوع عن بُعد من طرف ثالث لنظام Qoyod المحاسبي، يوفّر 27 أداة لتحويل الفواتير المرسلة في المحادثة إلى مسودات في Qoyod، مع مصادقة OAuth والموافقة."
+summary_plain:
+  en: "Send a photo of an invoice to Claude or ChatGPT and it saves a draft invoice in your Qoyod account."
+  ar: "أرسل صورة فاتورة إلى Claude أو ChatGPT ليحفظها كمسودة فاتورة في حسابك على Qoyod."
+url: https://awsel.app/qoyod/
+publisher: "Awsel"
+official: false
+regions: [SA]
+tags: [accounting, invoices, connector]
+audience: [business]
+industries: [business-software]
+tasks: [e-invoicing]
+works_with: [claude, chatgpt]
+added: 2026-12-10
+last_checked: 2026-12-10
