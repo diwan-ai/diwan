@@ -45,7 +45,7 @@ const NOT_NAMES = new Set(["AI", "LLM", "LLMs", "NLP", "API", "APIs", "TBA", "UA
 export function namesIn(en) {
   const names = new Set();
   for (const raw of String(en).split(/\s+/)) {
-    const w = raw.replace(/^[("'«\[]+|[)"'»\],:;!?.]+$/g, "");
+    const w = raw.replace(/^[("'«\[]+|[)"'»\],:;!?.]+$/g, "").replace(/['’]s$/, ""); // TII's -> TII
     if (w.length < 2 || NOT_NAMES.has(w)) continue;
     if (/^v?\d+(\.\d+)+$/.test(w)) { names.add(w); continue; } // a version: 1.2.0
     if (!/[A-Za-z]/.test(w)) continue; // other numbers may be written in another way

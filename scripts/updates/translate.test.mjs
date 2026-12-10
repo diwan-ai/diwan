@@ -77,3 +77,8 @@ test("applyArabic writes the Arabic, marks ar_machine and keeps the rest", () =>
   assert.equal(obj.origin, "robot");
   assert.ok(out.startsWith("id: hf-qcri-m2cqa-s\n"));
 });
+
+test("namesIn drops an English possessive 's", () => {
+  assert.ok(namesIn("Discover TII's Falcon-ASR models").includes("TII"));
+  assert.ok(!namesIn("Discover TII's Falcon-ASR models").includes("TII's"));
+});

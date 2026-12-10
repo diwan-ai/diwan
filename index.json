@@ -6000,19 +6000,20 @@
         "id": "sitemap-core42-news-core42-unveils-compass-one-folding-ai-into-a-single-sovereign-intell-h8emja",
         "kind": "company-update",
         "title": {
-          "ar": "",
+          "ar": "Core42 تكشف عن Compass One، منصة ذكاء سيادية واحدة تجمع قدرات الذكاء الاصطناعي",
           "en": "Core42 Unveils Compass One, Folding AI into a Single Sovereign Intelligence Platform"
         },
         "date": "2026-12-07",
         "company": "core42",
         "url": "https://www.core42.ai/resources/news/core42-unveils-compass-one-folding-ai-into-a-single-sovereign-intelligence-platform",
         "summary": {
-          "ar": "",
+          "ar": "أعلنت Core42، إحدى شركات G42 المتخصصة في السحابة السيادية والبنية التحتية للذكاء الاصطناعي، إطلاق Compass One، الجيل التالي من منصة Compass، خلال معرض GITEX GLOBAL…",
           "en": "Core42, a G42 company specializing in sovereign enabled cloud and AI infrastructure, today announced the introduction of Compass One, the next generation of its Compass platform, at GITEX GLOBAL…"
         },
         "origin": "robot",
         "source": "sitemap-core42-news",
-        "checked": "2026-12-10"
+        "checked": "2026-12-10",
+        "ar_machine": true
       },
       {
         "id": "ifm-k2-horizon-uno-plus",
@@ -6271,7 +6272,7 @@
         "id": "hf-camel-lab-barec-x",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "مختبر CAMeL في جامعة نيويورك أبوظبي (NYU Abu Dhabi) ينشر BAREC-X على Hugging Face",
           "en": "CAMeL Lab, NYU Abu Dhabi publishes BAREC-X on Hugging Face"
         },
         "date": "2026-10-23",
@@ -6279,12 +6280,13 @@
         "version": "BAREC-X",
         "url": "https://huggingface.co/datasets/CAMeL-Lab/BAREC-X",
         "summary": {
-          "ar": "",
+          "ar": "مجموعة بيانات جديدة CAMeL-Lab/BAREC-X على Hugging Face، موسومة باللغة العربية.",
           "en": "New dataset CAMeL-Lab/BAREC-X on Hugging Face, tagged Arabic."
         },
         "origin": "robot",
         "source": "hf-camel-lab",
-        "checked": "2026-12-10"
+        "checked": "2026-12-10",
+        "ar_machine": true
       },
       {
         "id": "mcp-dubai-0-4-0",
@@ -6347,19 +6349,20 @@
         "id": "sitemap-tii-news-tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-v-y5z5js",
         "kind": "company-update",
         "title": {
-          "ar": "",
+          "ar": "معهد الابتكار التكنولوجي (TII) يطلق Falcon-Emirati ونماذج عربية جديدة للتعرّف على الكلام وقراءة النصوص في الصور",
           "en": "TII Launches Falcon-Emirati Alongside New Arabic AI Models for Speech and Visual Text Understanding"
         },
         "date": "2026-10-06",
         "company": "tii",
         "url": "https://www.tii.ae/news/tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-visual-text",
         "summary": {
-          "ar": "",
+          "ar": "تعرّف على نماذج Falcon-Emirati وFalcon-ASR وFalcon-OCR-Arabic من معهد الابتكار التكنولوجي (TII)، التي تطوّر الذكاء الاصطناعي باللهجة الإماراتية والتعرّف على الكلام واستخراج النصوص.",
           "en": "Discover TII's Falcon-Emirati, Falcon-ASR and Falcon-OCR-Arabic models, advancing Emirati Arabic AI, speech recognition and text extraction."
         },
         "origin": "robot",
         "source": "sitemap-tii-news",
-        "checked": "2026-12-10"
+        "checked": "2026-12-10",
+        "ar_machine": true
       },
       {
         "id": "qcri-aramega-ssum",
@@ -6383,7 +6386,7 @@
         "id": "hf-inception42-jais-3-0-9b-uno",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "Inception تنشر Jais-3-0.9B-Uno على Hugging Face",
           "en": "Inception publishes Jais-3-0.9B-Uno on Hugging Face"
         },
         "date": "2026-09-29",
@@ -6391,12 +6394,13 @@
         "version": "Jais-3-0.9B-Uno",
         "url": "https://huggingface.co/inception42/Jais-3-0.9B-Uno",
         "summary": {
-          "ar": "",
+          "ar": "نموذج جديد لتوليد النصوص inception42/Jais-3-0.9B-Uno على Hugging Face، والعربية ضمن لغاته.",
           "en": "New text generation model inception42/Jais-3-0.9B-Uno on Hugging Face, with Arabic in its language list."
         },
         "origin": "robot",
         "source": "hf-inception42",
-        "checked": "2026-12-10"
+        "checked": "2026-12-10",
+        "ar_machine": true
       }
     ]
   },
