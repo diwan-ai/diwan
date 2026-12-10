@@ -4505,8 +4505,8 @@
       },
       {
         "id": "chat-assistant",
-        "ar": "طوّر مساعد محادثة بالعربية",
-        "en": "Build an Arabic chat assistant"
+        "ar": "طوّر مساعد محادثة",
+        "en": "Build a chat assistant"
       },
       {
         "id": "train-models",
