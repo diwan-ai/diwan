@@ -1,0 +1,19 @@
+id: libtashkeel
+type: package
+name: "libtashkeel"
+summary:
+  en: "A cross-platform library that adds diacritics (tashkeel) to Arabic text, written in Rust with Python and C/C++ use, using models trained on MSA."
+  ar: "مكتبة متعددة المنصات لتشكيل النصوص العربية، مكتوبة بلغة Rust وتدعم الاستخدام مع Python وC/C++، وتعتمد على نماذج مدرّبة على العربية الفصحى المعاصرة."
+url: https://github.com/mush42/libtashkeel
+repo: mush42/libtashkeel
+publisher: "mush42"
+official: false
+license: MIT
+regions: [MENA]
+tags: [nlp, diacritization, tashkeel, rust, building-block]
+audience: [developer]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

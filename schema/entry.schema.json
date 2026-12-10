@@ -7,7 +7,7 @@
   "required": ["id", "type", "name", "summary", "url", "publisher", "official", "regions", "tags", "added", "last_checked", "audience", "industries", "tasks"],
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
-    "type": { "enum": ["model", "dataset", "benchmark", "package", "skill", "plugin", "mcp-server", "api", "list"] },
+    "type": { "enum": ["model", "dataset", "benchmark", "package", "skill", "plugin", "mcp-server", "api", "list", "guide"] },
     "name": { "type": "string", "minLength": 2, "maxLength": 80 },
     "summary": {
       "type": "object",

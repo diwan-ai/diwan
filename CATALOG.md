@@ -2,22 +2,26 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 83.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 99.
 
 [English](CATALOG.en.md)
 
-## النماذج (8)
+## النماذج (12)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [AceGPT v2](https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat) | نماذج لغوية عربية كبيرة مفتوحة من KAUST وCUHK-Shenzhen وSRIBD، بأحجام 8B و32B و70B، ولكل حجم نموذج أساسي وآخر للمحادثة. | FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD) | ✅ رسمي | MENA |
 | [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | نموذج بالعربية والإنجليزية مدرّب على اتباع التعليمات، طوّرته SDAIA أولًا وتنشره HUMAIN حاليًا. | HUMAIN (SDAIA) | ✅ رسمي | SA |
 | [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2) | نموذج لتمثيل الجمل العربية بمتجهات، مدرّب على ثلاثيات نصية عربية للبحث الدلالي واسترجاع المعلومات. | Omartificial Intelligence Space | ✅ رسمي | MENA |
+| [BiMediX2](https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127) | نموذج طبي من MBZUAI بالعربية والإنجليزية يقرأ النصوص والصور الطبية، بأحجام من 4B إلى 70B، بترخيص للاستخدام غير التجاري. | MBZUAI | ✅ رسمي | AE |
 | [Command R7B Arabic](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) | نموذج من Cohere Labs بالعربية والإنجليزية يضم 7 مليارات معلمة، للمحادثة والتوليد المعزّز بالاسترجاع واستخدام الأدوات، بأوزان مفتوحة بترخيص غير تجاري. | Cohere Labs | ✅ رسمي | MENA |
 | [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | نماذج عربية من TII بأحجام 3B و7B و34B، مبنية على بنية Falcon-H1 الهجينة. | TII | ✅ رسمي | AE |
 | [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) | نموذج من QCRI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة بأوزان مفتوحة، ضمن مشروع Fanar القطري. | QCRI (Qatar Computing Research Institute) | ✅ رسمي | QA |
 | [Jais model family](https://huggingface.co/IFM) | عائلة نماذج Jais بالعربية والإنجليزية، تشمل إصدارات Jais-3 وJais-ASR، وينشرها IFM التابع لـ MBZUAI. | MBZUAI Institute of Foundation Models | ✅ رسمي | AE |
+| [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | نماذج لغوية كبيرة مفتوحة للاستخدام السريري من M42 في أبوظبي، بحجمَي 8B و70B ومبنية على Llama 3، بالإنجليزية فقط وغير جاهزة للاستخدام السريري الفعلي. | M42 | مجتمعي | AE |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | نموذج من SILMA AI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة ومبني على Google Gemma 2. | SILMA AI | ✅ رسمي | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | نموذج من SILMA AI لتمثيل النصوص العربية بمتجهات، مبني على AraBERT للبحث الدلالي وقياس التشابه. | SILMA AI | ✅ رسمي | SA |
+| [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | نموذج استدلال مفتوح للاتصالات بحجم 27B من معهد المستقبل الرقمي في جامعة خليفة، لتشخيص مشكلات الشبكات وإصلاحها وتحليل الأعطال. | Khalifa University Digital Future Institute (KU-DFI) | مجتمعي | AE |
 
 ## مجموعات البيانات (4)
 
@@ -28,19 +32,23 @@
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | مدوّنة لتحويل النص إلى كلام بالعربية الفصحى من MBZUAI، تضم نحو 12 ساعة بصوت متحدث واحد. | MBZUAI | ✅ رسمي | AE |
 | [Masader](https://github.com/ARBML/masader) | أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية. | ARBML | ✅ رسمي | MENA |
 
-## معايير التقييم ولوحات الصدارة (7)
+## معايير التقييم ولوحات الصدارة (11)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
 | [Arabic Broad Leaderboard (ABL)](https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard) | لوحة صدارة من SILMA AI ترتّب النماذج اللغوية الكبيرة بحسب أدائها في مجموعة واسعة من المهارات والمهام بالعربية. | SILMA AI | ✅ رسمي | MENA |
+| [Arabic Information Retrieval (AIR) Leaderboard](https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard) | لوحة صدارة من Navid AI ترتّب نماذج الاسترجاع وإعادة الترتيب للبحث بالعربية والتوليد المعزّز بالاسترجاع. | Navid AI | ✅ رسمي | MENA |
 | [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) | قائمة بمعايير تقييم نماذج اللغة العربية الكبيرة، يشرف عليها Technology Innovation Institute. | TII | ✅ رسمي | AE, MENA |
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | معيار تقييم يضم 14,575 سؤال اختيار من متعدد بالعربية ضمن 40 مهمة، مأخوذة من اختبارات مدرسية في أنحاء العالم العربي. | MBZUAI | ✅ رسمي | MENA |
+| [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | لوحة صدارة من Inception ترتّب نماذج المحادثة العربية في مهام توليد تراعي السياق الثقافي وفق درجة 3C3H، مع لوحة أخرى لاتباع التعليمات بالعربية. | Inception | ✅ رسمي | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | معيار تقييم مجتمعي ولوحة صدارة للنماذج اللغوية الكبيرة بالعربية، يضم 78 مهمة ومجموعات اختبار محجوبة، وتستضيفه KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ رسمي | SA, MENA |
+| [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | مؤشر مفتوح من ديوان يقيّم جاهزية كبرى الشركات والحكومات في المنطقة لوكلاء الذكاء الاصطناعي، استنادًا إلى معلومات عامة مع رابط لكل نقطة. | Diwan | ✅ رسمي | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | تقييم شامل من Stanford لأداء نماذج اللغة في مهام باللغة العربية. | Stanford CRFM | ✅ رسمي | MENA |
+| [MedArabiQ](https://github.com/nyuad-cai/MedArabiQ) | معيار تقييم من جامعة نيويورك أبوظبي يضم 7 مهام طبية بالعربية، منها الاختيار من متعدد وإكمال الفراغات وأسئلة المرضى والأطباء، للاستخدام البحثي فقط. | NYU Abu Dhabi (nyuad-cai) | مجتمعي | AE |
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | لوحة صدارة مفتوحة ترتّب نماذج اللغة الكبيرة ذات الأوزان المتاحة وفق معايير تقييم عربية. | OALL | ✅ رسمي | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | لوحة صدارة ترتّب نماذج التعرّف على الكلام المفتوحة بحسب أدائها في العربية بلهجات متعددة. | Elm Company | ✅ رسمي | SA, MENA |
 
-## الحزم والمكتبات (17)
+## الحزم والمكتبات (19)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -50,7 +58,9 @@
 | [CATT (catt-tashkeel)](https://github.com/abjadai/catt) | الشيفرة الرسمية وحزمة pip لنماذج CATT، التي تستخدم بنية المحوّلات لتشكيل النصوص العربية. | Abjad | ✅ رسمي | SA, MENA |
 | [charabia](https://github.com/meilisearch/charabia) | أداة تقسيم النصوص التي يعتمد عليها البحث في Meilisearch، وتشمل توحيد صيغ الكتابة العربية. | Meilisearch | ✅ رسمي | GLOBAL |
 | [farasapy](https://github.com/MagedSaeed/farasapy) | واجهة Python لأدوات Farasa من QCRI، لتجزئة النصوص العربية واستخراج جذور الكلمات ووسم أقسام الكلام والتعرّف على الكيانات المسماة والتشكيل. | Maged Saeed | مجتمعي | MENA |
+| [GArabic](https://github.com/AbdullahDiaa/garabic) | مكتبة بلغة Go لمعالجة النصوص العربية: توحيد صيغ النص، وإزالة التشكيل، وتحويل الأرقام إلى كلمات، وتهيئة أشكال الحروف العربية لعرضها في الصور. | AbdullahDiaa | مجتمعي | MENA |
 | [klaam](https://github.com/ARBML/klaam) | التعرّف على الكلام العربي وتصنيفه، وتحويل النص إلى كلام. | ARBML | ✅ رسمي | MENA |
+| [libtashkeel](https://github.com/mush42/libtashkeel) | مكتبة متعددة المنصات لتشكيل النصوص العربية، مكتوبة بلغة Rust وتدعم الاستخدام مع Python وC/C++، وتعتمد على نماذج مدرّبة على العربية الفصحى المعاصرة. | mush42 | مجتمعي | MENA |
 | [Maha](https://github.com/TRoboto/Maha) | مكتبة Python لمعالجة النصوص العربية، تشمل التنظيف وتوحيد الصيغ وتحليل الأرقام والتواريخ والأوقات. | TRoboto | مجتمعي | MENA |
 | [Mishkal](https://github.com/linuxscout/mishkal) | أداة Python لتشكيل النصوص العربية، تتوفّر كمكتبة وعبر سطر الأوامر وواجهة ويب. | linuxscout (Taha Zerrouki) | مجتمعي | MENA |
 | [PyArabic](https://github.com/linuxscout/pyarabic) | مكتبة بلغة Python للمعالجة الأساسية للنصوص العربية: الحروف، والتشكيل، وتوحيد صيغ الكتابة. | linuxscout | مجتمعي | MENA |
@@ -122,6 +132,17 @@
 | [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api) | واجهة برمجة التطبيقات (API) مجانية ومتاحة للجميع من Islamic Network، وفق نمط REST، لمواقيت الصلاة والتقويم الهجري والقبلة بحسب المدينة أو الإحداثيات. | Islamic Network | ✅ رسمي | MENA |
 | [Quran Foundation API](https://api-docs.quran.foundation) | واجهات برمجة التطبيقات (API) الرسمية من Quran.com لنص القرآن الكريم وترجمات معانيه والتفسير والتلاوات، إلى جانب واجهات المستخدمين. تتطلب تسجيل تطبيق مجاني للمطورين. | Quran Foundation | ✅ رسمي | MENA |
 | [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | واجهة API رسمية مستقلة من Wafeq للمرحلة الثانية من الفوترة الإلكترونية (ZATCA): الإبلاغ عن الفواتير واعتمادها بصيغة PDF/A-3، دون نظام Wafeq المحاسبي. | Wafeq | ✅ رسمي | SA |
+
+## أدلة وأُطر (6)
+
+| الاسم | الوصف | الناشر | الحالة | المنطقة |
+|---|---|---|---|---|
+| [National Artificial Intelligence Strategy for Qatar](https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf) | استراتيجية قطر الوطنية للذكاء الاصطناعي لعام 2019، أعدّها QCRI، وتضم 6 ركائز تشمل المواهب والبيانات والأعمال والأخلاقيات، مع توصيات. | Qatar Computing Research Institute (QCRI) | ✅ رسمي | QA |
+| [SDAIA AI Adoption Framework](https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf) | إطار سدايا لعام 2025 لمساعدة الجهات الحكومية والخاصة في السعودية على تبنّي الذكاء الاصطناعي، يشمل التوجهات والممكّنات والنتائج. | Saudi Data and AI Authority (SDAIA) | ✅ رسمي | SA |
+| [SDAIA AI Ethics Principles](https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf) | مبادئ أخلاقيات الذكاء الاصطناعي من سدايا، إصدار 2025: 7 مبادئ وضوابط لكل من يطوّر أنظمة الذكاء الاصطناعي أو ينشرها أو يستخدمها في السعودية. | Saudi Data and AI Authority (SDAIA) | ✅ رسمي | SA |
+| [SDAIA Generative AI Guidelines for Government](https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf) | إرشادات سدايا لعام 2025 للاستخدام الآمن للذكاء الاصطناعي التوليدي في الجهات الحكومية السعودية، تحدّد الأدوار وتضم قائمة تحقق، مع إصدار آخر موجّه للعموم. | Saudi Data and AI Authority (SDAIA) | ✅ رسمي | SA |
+| [UAE AI Ethics Principles and Guidelines](https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf) | مبادئ وإرشادات أخلاقيات الذكاء الاصطناعي من مكتب الذكاء الاصطناعي في الإمارات، صدرت في ديسمبر 2022 لتطوير الذكاء الاصطناعي واستخدامه بمسؤولية. | UAE Artificial Intelligence Office | ✅ رسمي | AE |
+| [UAE Guide to Leading Generative AI Applications](https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf) | دليل مكتب الذكاء الاصطناعي في الإمارات الصادر في مايو 2026 لأبرز أدوات الذكاء الاصطناعي التوليدي، مثل ChatGPT وMidjourney وElevenLabs، مع أمثلة لاستخدام كل أداة. | UAE Artificial Intelligence Office | ✅ رسمي | AE |
 
 ## قوائم أخرى (6)
 

@@ -1,0 +1,20 @@
+id: medarabiq
+type: benchmark
+name: "MedArabiQ"
+summary:
+  en: "A benchmark of seven Arabic medical tasks (multiple choice, fill-in-the-blank, patient-doctor questions) from NYU Abu Dhabi. Research use only."
+  ar: "معيار تقييم من جامعة نيويورك أبوظبي يضم 7 مهام طبية بالعربية، منها الاختيار من متعدد وإكمال الفراغات وأسئلة المرضى والأطباء، للاستخدام البحثي فقط."
+url: https://github.com/nyuad-cai/MedArabiQ
+repo: nyuad-cai/MedArabiQ
+publisher: "NYU Abu Dhabi (nyuad-cai)"
+official: false
+license: "NYU non-commercial research licence"
+company: nyu-abu-dhabi
+regions: [AE]
+tags: [medical, evaluation, llm]
+audience: [researcher]
+industries: [health]
+tasks: [evaluate-models]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

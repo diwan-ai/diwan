@@ -1,0 +1,23 @@
+id: diwan-agent-ready-index
+type: benchmark
+name: "Diwan Agent-Ready Index"
+summary:
+  en: "Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point."
+  ar: "مؤشر مفتوح من ديوان يقيّم جاهزية كبرى الشركات والحكومات في المنطقة لوكلاء الذكاء الاصطناعي، استنادًا إلى معلومات عامة مع رابط لكل نقطة."
+summary_plain:
+  en: "See how ready your company and its peers are for AI agents, and what to fix first."
+  ar: "تعرّف على جاهزية شركتك والشركات المماثلة لوكلاء الذكاء الاصطناعي، وما ينبغي تحسينه أولًا."
+url: https://diwan-ai.github.io/en/agent-ready-index/
+repo: diwan-ai/agent-ready-index
+publisher: "Diwan"
+official: true
+official_evidence: https://github.com/diwan-ai/agent-ready-index
+license: MIT
+company: diwan
+regions: [MENA]
+tags: [agent-ready, index, mcp, llms-txt]
+audience: [leader]
+industries: [general]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

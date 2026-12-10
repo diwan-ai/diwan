@@ -1,0 +1,21 @@
+id: sdaia-ai-adoption-framework
+type: guide
+name: "SDAIA AI Adoption Framework"
+summary:
+  en: "SDAIA's 2025 framework to help government and private entities in Saudi Arabia adopt AI, with directions, enablers and outcomes."
+  ar: "إطار سدايا لعام 2025 لمساعدة الجهات الحكومية والخاصة في السعودية على تبنّي الذكاء الاصطناعي، يشمل التوجهات والممكّنات والنتائج."
+summary_plain:
+  en: "A Saudi government guide that shows your organisation how to plan and adopt AI step by step."
+  ar: "دليل حكومي سعودي يوضّح لمؤسستك كيفية التخطيط لتبنّي الذكاء الاصطناعي وتطبيقه خطوة بخطوة."
+url: https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf
+publisher: "Saudi Data and AI Authority (SDAIA)"
+official: true
+official_evidence: https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx
+company: sdaia
+regions: [SA]
+tags: [ai-adoption, framework, government, private-sector]
+audience: [leader]
+industries: [general, government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

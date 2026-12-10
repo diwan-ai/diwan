@@ -1,21 +1,25 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 83.
+> Generated from `entries/`. Do not edit by hand. Entries: 99.
 
 [العربية](CATALOG.md)
 
-## Models (8)
+## Models (12)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [AceGPT v2](https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat) | Open Arabic LLMs in 8B, 32B and 70B sizes, each with a base and a chat model, from KAUST, CUHK-Shenzhen and SRIBD. | FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD) | ✅ Official | MENA |
 | [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | An Arabic-English instruction model first built by SDAIA and now published by HUMAIN. | HUMAIN (SDAIA) | ✅ Official | SA |
 | [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2) | An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval. | Omartificial Intelligence Space | ✅ Official | MENA |
+| [BiMediX2](https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127) | MBZUAI's Arabic-English medical model that reads text and medical images, in sizes from 4B to 70B. Non-commercial licence. | MBZUAI | ✅ Official | AE |
 | [Command R7B Arabic](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) | A 7B Arabic-English model from Cohere Labs for chat, RAG and tool use; open weights under a non-commercial license. | Cohere Labs | ✅ Official | MENA |
 | [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design. | TII | ✅ Official | AE |
 | [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) | A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights. | QCRI (Qatar Computing Research Institute) | ✅ Official | QA |
 | [Jais model family](https://huggingface.co/IFM) | The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM. | MBZUAI Institute of Foundation Models | ✅ Official | AE |
+| [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use. | M42 | Community | AE |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2. | SILMA AI | ✅ Official | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity. | SILMA AI | ✅ Official | SA |
+| [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis. | Khalifa University Digital Future Institute (KU-DFI) | Community | AE |
 
 ## Datasets (4)
 
@@ -26,19 +30,23 @@
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI. | MBZUAI | ✅ Official | AE |
 | [Masader](https://github.com/ARBML/masader) | The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes. | ARBML | ✅ Official | MENA |
 
-## Benchmarks and leaderboards (7)
+## Benchmarks and leaderboards (11)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [Arabic Broad Leaderboard (ABL)](https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard) | A leaderboard from SILMA AI that ranks LLMs on a broad set of Arabic skills and tasks. | SILMA AI | ✅ Official | MENA |
+| [Arabic Information Retrieval (AIR) Leaderboard](https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard) | Navid AI's leaderboard that ranks retrieval and reranking models for Arabic search and RAG (retrieval-augmented generation). | Navid AI | ✅ Official | MENA |
 | [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) | A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute. | TII | ✅ Official | AE, MENA |
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world. | MBZUAI | ✅ Official | MENA |
+| [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board. | Inception | ✅ Official | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ Official | SA, MENA |
+| [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point. | Diwan | ✅ Official | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | Stanford's holistic evaluation of language models on Arabic tasks. | Stanford CRFM | ✅ Official | MENA |
+| [MedArabiQ](https://github.com/nyuad-cai/MedArabiQ) | A benchmark of seven Arabic medical tasks (multiple choice, fill-in-the-blank, patient-doctor questions) from NYU Abu Dhabi. Research use only. | NYU Abu Dhabi (nyuad-cai) | Community | AE |
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. | OALL | ✅ Official | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | A leaderboard that ranks open speech recognition models on Arabic in many dialects. | Elm Company | ✅ Official | SA, MENA |
 
-## Packages and libraries (17)
+## Packages and libraries (19)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -48,7 +56,9 @@
 | [CATT (catt-tashkeel)](https://github.com/abjadai/catt) | Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text. | Abjad | ✅ Official | SA, MENA |
 | [charabia](https://github.com/meilisearch/charabia) | The tokenizer behind Meilisearch search. It includes Arabic normalisation. | Meilisearch | ✅ Official | GLOBAL |
 | [farasapy](https://github.com/MagedSaeed/farasapy) | A Python wrapper for QCRI's Farasa toolkit: Arabic segmentation, stemming, POS tagging, NER and diacritization. | Maged Saeed | Community | MENA |
+| [GArabic](https://github.com/AbdullahDiaa/garabic) | A Go library for Arabic text: normalize text, remove diacritics, turn numbers into words and shape Arabic letters for images. | AbdullahDiaa | Community | MENA |
 | [klaam](https://github.com/ARBML/klaam) | Arabic speech recognition, classification and text-to-speech. | ARBML | ✅ Official | MENA |
+| [libtashkeel](https://github.com/mush42/libtashkeel) | A cross-platform library that adds diacritics (tashkeel) to Arabic text, written in Rust with Python and C/C++ use, using models trained on MSA. | mush42 | Community | MENA |
 | [Maha](https://github.com/TRoboto/Maha) | A Python library for Arabic text processing: cleaning, normalization, and parsing of numbers, dates and times. | TRoboto | Community | MENA |
 | [Mishkal](https://github.com/linuxscout/mishkal) | A Python tool that adds diacritics (tashkeel) to Arabic text, with a library, command line and web interface. | linuxscout (Taha Zerrouki) | Community | MENA |
 | [PyArabic](https://github.com/linuxscout/pyarabic) | A Python library for basic Arabic text work: letters, diacritics, normalisation. | linuxscout | Community | MENA |
@@ -120,6 +130,17 @@
 | [AlAdhan Prayer Times API](https://aladhan.com/prayer-times-api) | A free public REST API by Islamic Network for prayer times, Hijri calendar and qibla, by city or coordinates. | Islamic Network | ✅ Official | MENA |
 | [Quran Foundation API](https://api-docs.quran.foundation) | Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. | Quran Foundation | ✅ Official | MENA |
 | [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting. | Wafeq | ✅ Official | SA |
+
+## Guides and frameworks (6)
+
+| Name | Summary | Publisher | Status | Region |
+|---|---|---|---|---|
+| [National Artificial Intelligence Strategy for Qatar](https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf) | Qatar's national AI strategy (2019), written by QCRI: six pillars, from talent and data to business and ethics, with recommendations. | Qatar Computing Research Institute (QCRI) | ✅ Official | QA |
+| [SDAIA AI Adoption Framework](https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf) | SDAIA's 2025 framework to help government and private entities in Saudi Arabia adopt AI, with directions, enablers and outcomes. | Saudi Data and AI Authority (SDAIA) | ✅ Official | SA |
+| [SDAIA AI Ethics Principles](https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf) | SDAIA's AI Ethics Principles (2025 edition): seven principles and controls for anyone who builds, deploys or uses AI systems in Saudi Arabia. | Saudi Data and AI Authority (SDAIA) | ✅ Official | SA |
+| [SDAIA Generative AI Guidelines for Government](https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf) | SDAIA's 2025 guidelines for the safe use of generative AI in Saudi government entities, with roles and a checklist. A public edition also exists. | Saudi Data and AI Authority (SDAIA) | ✅ Official | SA |
+| [UAE AI Ethics Principles and Guidelines](https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf) | The UAE AI Office's AI Ethics Principles and Guidelines (December 2022) for the responsible development and use of AI. | UAE Artificial Intelligence Office | ✅ Official | AE |
+| [UAE Guide to Leading Generative AI Applications](https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf) | The UAE AI Office's May 2026 guide to leading generative AI tools, such as ChatGPT, Midjourney and ElevenLabs, with use cases for each. | UAE Artificial Intelligence Office | ✅ Official | AE |
 
 ## Other lists (6)
 

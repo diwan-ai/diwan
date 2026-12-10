@@ -1,0 +1,21 @@
+id: sdaia-ai-ethics-principles
+type: guide
+name: "SDAIA AI Ethics Principles"
+summary:
+  en: "SDAIA's AI Ethics Principles (2025 edition): seven principles and controls for anyone who builds, deploys or uses AI systems in Saudi Arabia."
+  ar: "مبادئ أخلاقيات الذكاء الاصطناعي من سدايا، إصدار 2025: 7 مبادئ وضوابط لكل من يطوّر أنظمة الذكاء الاصطناعي أو ينشرها أو يستخدمها في السعودية."
+summary_plain:
+  en: "The Saudi rules of good practice for AI: fairness, privacy, safety, transparency and who is responsible."
+  ar: "قواعد الممارسة السليمة للذكاء الاصطناعي في السعودية: العدالة والخصوصية والسلامة والشفافية وتحديد المسؤوليات."
+url: https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf
+publisher: "Saudi Data and AI Authority (SDAIA)"
+official: true
+official_evidence: https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx
+company: sdaia
+regions: [SA]
+tags: [ai-ethics, governance, responsible-ai]
+audience: [leader]
+industries: [general, government]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

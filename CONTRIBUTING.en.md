@@ -22,7 +22,7 @@ Set `official: true` only when the owner published the resource on its own domai
 
 ## How to add an entry
 
-1. Pick the type folder in `entries/` (model, dataset, benchmark, package, skill, plugin, mcp-server, api or list).
+1. Pick the type folder in `entries/` (model, dataset, benchmark, package, skill, plugin, mcp-server, api, list or guide).
 2. Copy an existing file, rename it to your `id`, and fill in every field.
 3. Optional: add `logo` with a direct https link to the publisher's logo image. Leave it out and the website finds a logo itself.
 4. Run `npm install` then `npm run build`. Fix any error it prints.

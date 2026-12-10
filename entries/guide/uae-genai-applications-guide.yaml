@@ -1,0 +1,21 @@
+id: uae-genai-applications-guide
+type: guide
+name: "UAE Guide to Leading Generative AI Applications"
+summary:
+  en: "The UAE AI Office's May 2026 guide to leading generative AI tools, such as ChatGPT, Midjourney and ElevenLabs, with use cases for each."
+  ar: "دليل مكتب الذكاء الاصطناعي في الإمارات الصادر في مايو 2026 لأبرز أدوات الذكاء الاصطناعي التوليدي، مثل ChatGPT وMidjourney وElevenLabs، مع أمثلة لاستخدام كل أداة."
+summary_plain:
+  en: "A short official guide to the best-known AI tools and what your team can do with each one."
+  ar: "دليل رسمي مختصر لأشهر أدوات الذكاء الاصطناعي وما يمكن لفريقك إنجازه بكل أداة."
+url: https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf
+publisher: "UAE Artificial Intelligence Office"
+official: true
+official_evidence: https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf
+company: uae-ai-office
+regions: [AE]
+tags: [generative-ai, ai-adoption, use-cases]
+audience: [leader, business]
+industries: [general]
+tasks: [plan-ai-adoption]
+added: 2026-12-10
+last_checked: 2026-12-10

@@ -4,14 +4,18 @@
 
 ## Models
 
+- [AceGPT v2](https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat): Open Arabic LLMs in 8B, 32B and 70B sizes, each with a base and a chat model, from KAUST, CUHK-Shenzhen and SRIBD. (official)
 - [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview): An Arabic-English instruction model first built by SDAIA and now published by HUMAIN. (official)
 - [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2): An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval. (official)
+- [BiMediX2](https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127): MBZUAI's Arabic-English medical model that reads text and medical images, in sizes from 4B to 70B. Non-commercial licence. (official)
 - [Command R7B Arabic](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025): A 7B Arabic-English model from Cohere Labs for chat, RAG and tool use; open weights under a non-commercial license. (official)
 - [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic): Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design. (official)
 - [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct): A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights. (official)
 - [Jais model family](https://huggingface.co/IFM): The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM. (official)
+- [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B): Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use.
 - [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0): A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2. (official)
 - [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1): An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity. (official)
+- [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1): An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis.
 
 ## Datasets
 
@@ -23,10 +27,14 @@
 ## Benchmarks and leaderboards
 
 - [Arabic Broad Leaderboard (ABL)](https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard): A leaderboard from SILMA AI that ranks LLMs on a broad set of Arabic skills and tasks. (official)
+- [Arabic Information Retrieval (AIR) Leaderboard](https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard): Navid AI's leaderboard that ranks retrieval and reranking models for Arabic search and RAG (retrieval-augmented generation). (official)
 - [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks): A list of benchmarks for evaluating Arabic LLMs, kept by the Technology Innovation Institute. (official)
 - [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU): A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world. (official)
+- [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards): Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board. (official)
 - [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam): A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA. (official)
+- [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/): Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point. (official)
 - [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html): Stanford's holistic evaluation of language models on Arabic tasks. (official)
+- [MedArabiQ](https://github.com/nyuad-cai/MedArabiQ): A benchmark of seven Arabic medical tasks (multiple choice, fill-in-the-blank, patient-doctor questions) from NYU Abu Dhabi. Research use only.
 - [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard): An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. (official)
 - [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard): A leaderboard that ranks open speech recognition models on Arabic in many dialects. (official)
 
@@ -38,7 +46,9 @@
 - [CATT (catt-tashkeel)](https://github.com/abjadai/catt): Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text. (official)
 - [charabia](https://github.com/meilisearch/charabia): The tokenizer behind Meilisearch search. It includes Arabic normalisation. (official)
 - [farasapy](https://github.com/MagedSaeed/farasapy): A Python wrapper for QCRI's Farasa toolkit: Arabic segmentation, stemming, POS tagging, NER and diacritization.
+- [GArabic](https://github.com/AbdullahDiaa/garabic): A Go library for Arabic text: normalize text, remove diacritics, turn numbers into words and shape Arabic letters for images.
 - [klaam](https://github.com/ARBML/klaam): Arabic speech recognition, classification and text-to-speech. (official)
+- [libtashkeel](https://github.com/mush42/libtashkeel): A cross-platform library that adds diacritics (tashkeel) to Arabic text, written in Rust with Python and C/C++ use, using models trained on MSA.
 - [Maha](https://github.com/TRoboto/Maha): A Python library for Arabic text processing: cleaning, normalization, and parsing of numbers, dates and times.
 - [Mishkal](https://github.com/linuxscout/mishkal): A Python tool that adds diacritics (tashkeel) to Arabic text, with a library, command line and web interface.
 - [PyArabic](https://github.com/linuxscout/pyarabic): A Python library for basic Arabic text work: letters, diacritics, normalisation.
@@ -103,6 +113,15 @@
 - [Quran Foundation API](https://api-docs.quran.foundation): Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. (official)
 - [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca): Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting. (official)
 
+## Guides and frameworks
+
+- [National Artificial Intelligence Strategy for Qatar](https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf): Qatar's national AI strategy (2019), written by QCRI: six pillars, from talent and data to business and ethics, with recommendations. (official)
+- [SDAIA AI Adoption Framework](https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf): SDAIA's 2025 framework to help government and private entities in Saudi Arabia adopt AI, with directions, enablers and outcomes. (official)
+- [SDAIA AI Ethics Principles](https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf): SDAIA's AI Ethics Principles (2025 edition): seven principles and controls for anyone who builds, deploys or uses AI systems in Saudi Arabia. (official)
+- [SDAIA Generative AI Guidelines for Government](https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf): SDAIA's 2025 guidelines for the safe use of generative AI in Saudi government entities, with roles and a checklist. A public edition also exists. (official)
+- [UAE AI Ethics Principles and Guidelines](https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf): The UAE AI Office's AI Ethics Principles and Guidelines (December 2022) for the responsible development and use of AI. (official)
+- [UAE Guide to Leading Generative AI Applications](https://ai.gov.ae/wp-content/uploads/2026/05/Leading-Generative-AI-Applications-EN.pdf): The UAE AI Office's May 2026 guide to leading generative AI tools, such as ChatGPT, Midjourney and ElevenLabs, with use cases for each. (official)
+
 ## Other lists
 
 - [Awesome Arabic Claude Skills](https://github.com/EngDawood/awesome-arabic-claude-skills): Arabic skills for Claude Code and AI agents (RTL, subtitles, copywriting) and a section for Arabic MCP servers.
@@ -114,23 +133,25 @@
 
 ## By audience
 
-- Use AI in my work: Wafeq ZATCA E-invoicing API, Awesome Arabic Claude Skills, ArabyBot MCP, Awsel Qoyod connector, datasaudi-mcp, Dorar Hadith MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Omran Intelligence MCP, Paymob MCP server, Quran Gallery Classical Islamic Library MCP, Quran MCP (quran.ai), RTL PDF Arabic PDF MCP, Salla Merchant MCP, Saudi Open Data MCP, Stream MCP Server, UAE Company Registry MCP, uae-einvoice-mcp, UsefulAPI Daftra MCP server, Wafeq MCP server, wasl, zatca-mcp, zid-mcp, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, Arabic Copywriting & Advertising Skill, Arabic Subtitling and Captioning Guidelines, arabic-copywriting, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
-- Build software: AlAdhan Prayer Times API, Quran Foundation API, Wafeq ZATCA E-invoicing API, Awesome Arabic Claude Skills, Awesome Arabic NLP, Awesome Arabic Speakers, awesome-arabic, Awesome-Arabic-AI, Dorar Hadith MCP, Lean documentation MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Salla Partners MCP, Saudi Open Data MCP, Stream MCP Server, Tabby docs MCP server, Taqnyat docs MCP, uae-einvoice-mcp, wasl, zatca-mcp, Zid Open APIs MCP, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), charabia, farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, zatca-toolkit, arabic-ready, Salla Partners Agent Kit, Arab Agent Skills, Zid AI Agent Skill
-- Build or test models: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, Awesome-Arabic-AI, datasaudi-mcp, Omran Intelligence MCP, Quran Gallery Classical Islamic Library MCP, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, CAMeL Tools, klaam
+- Use AI in my work: Wafeq ZATCA E-invoicing API, UAE Guide to Leading Generative AI Applications, Awesome Arabic Claude Skills, ArabyBot MCP, Awsel Qoyod connector, datasaudi-mcp, Dorar Hadith MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Omran Intelligence MCP, Paymob MCP server, Quran Gallery Classical Islamic Library MCP, Quran MCP (quran.ai), RTL PDF Arabic PDF MCP, Salla Merchant MCP, Saudi Open Data MCP, Stream MCP Server, UAE Company Registry MCP, uae-einvoice-mcp, UsefulAPI Daftra MCP server, Wafeq MCP server, wasl, zatca-mcp, zid-mcp, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, Arabic Copywriting & Advertising Skill, Arabic Subtitling and Captioning Guidelines, arabic-copywriting, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
+- Build software: AlAdhan Prayer Times API, Quran Foundation API, Wafeq ZATCA E-invoicing API, Arabic Information Retrieval (AIR) Leaderboard, Awesome Arabic Claude Skills, Awesome Arabic NLP, Awesome Arabic Speakers, awesome-arabic, Awesome-Arabic-AI, Dorar Hadith MCP, Lean documentation MCP, MCP-Dubai, MyFatoorah MCP, NBrain ZATCA MCP, Paymob MCP server, Quran MCP (quran.ai), Salla Partners MCP, Saudi Open Data MCP, Stream MCP Server, Tabby docs MCP server, Taqnyat docs MCP, uae-einvoice-mcp, wasl, zatca-mcp, Zid Open APIs MCP, AceGPT v2, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, Med42-v2, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, TelecomGPT-R1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), charabia, farasapy, GArabic, klaam, libtashkeel, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, zatca-toolkit, arabic-ready, Salla Partners Agent Kit, Arab Agent Skills, Zid AI Agent Skill
+- Build or test models: Arabic Broad Leaderboard (ABL), Arabic Information Retrieval (AIR) Leaderboard, Arabic LLM Benchmarks, ArabicMMLU, AraGen Leaderboard, BALSAM, HELM Arabic, MedArabiQ, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, Awesome-Arabic-AI, datasaudi-mcp, Omran Intelligence MCP, Quran Gallery Classical Islamic Library MCP, AceGPT v2, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, BiMediX2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, Med42-v2, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, TelecomGPT-R1, CAMeL Tools, klaam
+- Make my company agent-ready: AraGen Leaderboard, Diwan Agent-Ready Index, National Artificial Intelligence Strategy for Qatar, SDAIA AI Adoption Framework, SDAIA AI Ethics Principles, SDAIA Generative AI Guidelines for Government, UAE AI Ethics Principles and Guidelines, UAE Guide to Leading Generative AI Applications
 
 ## By industry
 
 - E-commerce: Salla Merchant MCP, Salla Partners MCP, Tabby docs MCP server, Zid Open APIs MCP, zid-mcp, Salla Partners Agent Kit, Zid AI Agent Skill
 - Payments and fintech: Lean documentation MCP, MyFatoorah MCP, Paymob MCP server, Stream MCP Server, Tabby docs MCP server
 - Marketing and advertising: ArabyBot MCP, Arabic Copywriting & Advertising Skill, arabic-copywriting
-- Government and public services: datasaudi-mcp, MCP-Dubai, Saudi Open Data MCP
+- Government and public services: National Artificial Intelligence Strategy for Qatar, SDAIA AI Adoption Framework, SDAIA AI Ethics Principles, SDAIA Generative AI Guidelines for Government, UAE AI Ethics Principles and Guidelines, datasaudi-mcp, MCP-Dubai, Saudi Open Data MCP
 - Education: ArabicMMLU
+- Health: MedArabiQ, BiMediX2, Med42-v2
 - Media and content: Arabic Subtitling and Captioning Guidelines, arabic-copywriting, claude-arabic-writing
 - Islamic content: AlAdhan Prayer Times API, Quran Foundation API, Dorar Hadith MCP, Quran Gallery Classical Islamic Library MCP, Quran MCP (quran.ai), wasl, Alfanous
 - Business software and accounting: Wafeq ZATCA E-invoicing API, Awsel Qoyod connector, NBrain ZATCA MCP, uae-einvoice-mcp, UsefulAPI Daftra MCP server, Wafeq MCP server, zatca-mcp, zatca-toolkit
-- Telecom and messaging: ArabyBot MCP, Taqnyat docs MCP
-- Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, RTL PDF Arabic PDF MCP, wasl, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
-- All industries: Awesome Arabic Claude Skills, Awesome Arabic Speakers, Omran Intelligence MCP, UAE Company Registry MCP, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
+- Telecom and messaging: ArabyBot MCP, Taqnyat docs MCP, TelecomGPT-R1
+- Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic Information Retrieval (AIR) Leaderboard, Arabic LLM Benchmarks, ArabicMMLU, AraGen Leaderboard, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, RTL PDF Arabic PDF MCP, wasl, AceGPT v2, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, GArabic, klaam, libtashkeel, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
+- All industries: Diwan Agent-Ready Index, National Artificial Intelligence Strategy for Qatar, SDAIA AI Adoption Framework, SDAIA AI Ethics Principles, UAE AI Ethics Principles and Guidelines, UAE Guide to Leading Generative AI Applications, Awesome Arabic Claude Skills, Awesome Arabic Speakers, Omran Intelligence MCP, UAE Company Registry MCP, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
 
 ## Updates: releases and company news
 

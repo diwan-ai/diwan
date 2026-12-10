@@ -24,7 +24,7 @@
 
 ## كيف تضيف مُدخَلًا؟
 
-1. اختر مجلد النوع المناسب داخل `entries/` (`model` أو `dataset` أو `benchmark` أو `package` أو `skill` أو `plugin` أو `mcp-server` أو `api` أو `list`).
+1. اختر مجلد النوع المناسب داخل `entries/` (`model` أو `dataset` أو `benchmark` أو `package` أو `skill` أو `plugin` أو `mcp-server` أو `api` أو `list` أو `guide`).
 2. انسخ ملفًا موجودًا، وغيّر اسمه ليطابق قيمة `id` الخاصة بمُدخَلك، واملأ جميع الحقول.
 3. اختياري: أضف الحقل `logo` برابط https مباشر لصورة شعار الجهة الناشرة. إذا تركته، يجد الموقع شعارًا بنفسه.
 4. شغّل `npm install` ثم `npm run build`. أصلح أي خطأ يظهر.
