@@ -3,5 +3,7 @@ name:
   en: "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
   ar: "جامعة محمد بن زايد للذكاء الاصطناعي"
 country: AE
+website: https://mbzuai.ac.ae/
+github: ifm-ai
 huggingface: MBZUAI
 sector: education

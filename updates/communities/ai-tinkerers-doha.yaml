@@ -1,0 +1,21 @@
+id: ai-tinkerers-doha
+name:
+  ar: AI Tinkerers Doha
+  en: AI Tinkerers Doha
+kind: other
+cities:
+  - Doha
+countries:
+  - QA
+languages:
+  - en
+url: https://doha.aitinkerers.org
+summary:
+  ar: عروض مباشرة وجلسات تقنية معمّقة يقدّمها مطوّرو الذكاء الاصطناعي في QSTP بالدوحة.
+  en: Live demos and technical deep dives by AI builders at QSTP, Doha.
+status: active
+activity_date: 2026-11-16
+activity_url: https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-5
+activity_note: https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-5 (event on 2026-11-16; next 2027-01-18)
+origin: seed
+checked: 2026-12-10

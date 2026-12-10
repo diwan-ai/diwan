@@ -1,0 +1,15 @@
+id: salla-merchant-mcp-official-registry
+kind: company-update
+title:
+  ar: Salla تنشر خادم MCP للتجار في سجل MCP الرسمي
+  en: Salla publishes its merchant MCP server to the official MCP Registry
+date: 2026-11-08
+company: salla
+entry: salla-merchant-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/dev.salla%2Fmerchant/versions
+summary:
+  ar: أدرجت Salla الإصدار dev.salla/merchant 1.0.0، وهو خادم MCP عن بُعد على mcp.salla.dev لإدارة متجر Salla من أي تطبيق ذكاء اصطناعي، بما يشمل الطلبات والمبيعات والمخزون والمنتجات والأسعار وتصميم المتجر.
+  en: Salla listed dev.salla/merchant 1.0.0, a remote MCP server at mcp.salla.dev to run a Salla store from any AI app (orders, sales, stock, products, prices, store design).
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

@@ -1,0 +1,22 @@
+id: ai-tinkerers-casablanca
+name:
+  ar: AI Tinkerers Casablanca
+  en: AI Tinkerers Casablanca
+kind: other
+cities:
+  - Casablanca
+countries:
+  - MA
+languages:
+  - fr
+  - en
+url: https://casablanca.aitinkerers.org
+summary:
+  ar: فرع لمطوّري الذكاء الاصطناعي في المغرب، نظّم محليًا هاكاثون وكلاء الذكاء الاصطناعي العالمي.
+  en: AI builder chapter in Morocco; ran the global agents hackathon locally.
+status: active
+activity_date: 2026-09-12
+activity_url: https://casablanca.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon
+activity_note: https://casablanca.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon (agent hackathon on 2026-09-12)
+origin: seed
+checked: 2026-12-10

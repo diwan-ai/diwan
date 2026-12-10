@@ -1,0 +1,14 @@
+id: arabic-copywriting-skill-1-0-0
+kind: release
+title:
+  ar: مهارة وكيل لكتابة المحتوى العربي v1.0.0
+  en: Arabic copywriting agent skill v1.0.0
+date: 2026-11-09
+entry: arabic-copywriting-clarity
+url: https://github.com/Al-mudather/arabic-copywriting/releases/tag/v1.0.0
+summary:
+  ar: إصدار موسوم بـ v1.0.0 لمهارة كتابة المحتوى العربي وتحريره في Claude Code وCodex وCursor، تضم قواعد للوضوح ومرجعًا نحويًا ومدقّقًا عربيًا مدمجًا.
+  en: Tagged v1.0.0 of an Arabic copywriting and editing skill for Claude Code, Codex and Cursor, with clarity rules, a grammar reference and a built-in Arabic linter.
+origin: seed
+source: gh-al-mudather-arabic-copywriting
+checked: 2026-12-10

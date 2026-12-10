@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/diwan-ai/diwan/schema/news.schema.json",
+  "title": "Diwan news item: a release or a company update (updates/news/<id>.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "date", "url", "summary", "origin", "source", "checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,95}$", "description": "robot ids are <source>-<version or guid>" },
+    "kind": { "enum": ["release", "company-update"] },
+    "title": { "$ref": "event.schema.json#/$defs/text" },
+    "date": { "type": "string", "format": "date", "description": "the date of the release or post, never the fetch date" },
+    "company": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+    "entry": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+    "version": { "type": "string" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://", "description": "the primary source" },
+    "summary": { "$ref": "event.schema.json#/$defs/text" },
+    "origin": { "enum": ["seed", "robot"] },
+    "source": { "type": "string", "description": "the id of the source in updates/sources.yaml" },
+    "checked": { "type": "string", "format": "date" }
+  }
+}

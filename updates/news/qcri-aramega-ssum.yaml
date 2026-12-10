@@ -1,0 +1,14 @@
+id: qcri-aramega-ssum
+kind: company-update
+title:
+  ar: QCRI ينشر AraMega-SSum لنماذج اللغة الصوتية العربية
+  en: QCRI publishes AraMega-SSum for Arabic speech LLMs
+date: 2026-10-01
+company: qcri
+url: https://huggingface.co/datasets/QCRI/AraMega-SSum
+summary:
+  ar: تربط مجموعة بيانات AraMega-SSum الجمل الإخبارية العربية المنطوقة بملخصات من سطر واحد، وهي نتاج ورقة بحثية من QCRI حول ضبط نماذج اللغة الكبيرة الصوتية العربية محدودة الموارد بالتعليمات، ضمن IJCNLP-AACL 2026.
+  en: AraMega-SSum pairs spoken Arabic news sentences with one-line summaries; it comes from QCRI's paper on instruction tuning for low-resource Arabic SpeechLLMs (IJCNLP-AACL 2026).
+origin: seed
+source: hf-qcri
+checked: 2026-12-10

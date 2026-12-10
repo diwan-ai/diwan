@@ -1,0 +1,14 @@
+id: arabybot-mcp-registry
+kind: release
+title:
+  ar: خادم MCP من ArabyBot في السجل الرسمي
+  en: ArabyBot MCP server in the official registry
+date: 2026-12-04
+entry: arabybot-mcp
+url: https://registry.modelcontextprotocol.io/v0.1/servers/com.arabybot%2Farabybot/versions
+summary:
+  ar: نشرت ArabyBot الحزمة com.arabybot/arabybot بالإصدار 1.0.0 لإدارة حساب ArabyBot عبر مساعد ذكاء اصطناعي، بما يشمل WhatsApp وInstagram وMessenger والمتجر ووكلاء الذكاء الاصطناعي.
+  en: ArabyBot published com.arabybot/arabybot 1.0.0 to run an ArabyBot account (WhatsApp, Instagram, Messenger, store, AI agents) from an AI assistant.
+origin: seed
+source: mcp-registry-official
+checked: 2026-12-10

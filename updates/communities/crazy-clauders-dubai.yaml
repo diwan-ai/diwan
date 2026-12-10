@@ -1,0 +1,21 @@
+id: crazy-clauders-dubai
+name:
+  ar: Crazy Clauders (مجتمع Claude في دبي)
+  en: Crazy Clauders (Dubai Claude community)
+kind: luma
+cities:
+  - Dubai
+countries:
+  - AE
+languages:
+  - en
+url: https://luma.com/jetdyfyw
+summary:
+  ar: يعرّف نفسه بأنه «أول مجتمع Claude في دبي»؛ يجمع مؤسسين ومسؤولي تشغيل يتشاركون تطبيقات عملية للأتمتة باستخدام Claude.
+  en: "Self-described 'Dubai's 1st Claude Community': founders and operators sharing practical automation with Claude."
+status: active
+activity_date: 2026-08-25
+activity_url: https://luma.com/jetdyfyw
+activity_note: https://luma.com/jetdyfyw (Meetup 4.0 on 2026-08-25, 70 guests)
+origin: seed
+checked: 2026-12-10

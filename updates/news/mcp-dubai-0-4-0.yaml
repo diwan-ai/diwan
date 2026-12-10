@@ -1,0 +1,14 @@
+id: mcp-dubai-0-4-0
+kind: release
+title:
+  ar: "MCP-Dubai v0.4.0: إضافة 29 أداة"
+  en: "MCP-Dubai v0.4.0: 29 new tools"
+date: 2026-10-20
+entry: mcp-dubai
+url: https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.4.0
+summary:
+  ar: يرتفع عدد أدوات خادم MCP الخاص بدبي والإمارات من 91 إلى 120 أداة، مع تصحيح القواعد المتعلقة بالإمارات وإصلاحات أمنية؛ لم تُحذف أي أداة أو يُغيّر اسمها.
+  en: The Dubai/UAE MCP server goes from 91 to 120 tools, with corrected UAE rules and security fixes; no tools removed or renamed.
+origin: seed
+source: gh-mahdi-salmanzade-mcp-dubai
+checked: 2026-12-10

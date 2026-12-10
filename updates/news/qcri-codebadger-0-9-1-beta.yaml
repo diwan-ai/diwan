@@ -1,0 +1,14 @@
+id: qcri-codebadger-0-9-1-beta
+kind: release
+title:
+  ar: "تحديث أمني لخادم MCP من QCRI: codebadger v0.9.1-beta"
+  en: QCRI codebadger MCP server v0.9.1-beta (security release)
+date: 2026-11-26
+company: qcri
+url: https://github.com/qcri/codebadger/releases/tag/v0.9.1-beta
+summary:
+  ar: يضيف codebadger من QCRI، وهو خادم MCP يتيح لوكلاء الذكاء الاصطناعي الوصول إلى مخطط علاقات الشيفرة في المشروع، حماية من هجمات إعادة ربط DNS على المسار /mcp؛ ويُنصح من يشغّلونه محليًا بالتحديث.
+  en: QCRI's codebadger, an MCP server that gives AI agents code-graph access to a codebase, adds DNS-rebinding protection on /mcp; users who run it locally should upgrade.
+origin: seed
+source: gh-qcri-codebadger
+checked: 2026-12-10

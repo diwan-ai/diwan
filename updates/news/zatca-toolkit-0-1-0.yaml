@@ -1,0 +1,14 @@
+id: zatca-toolkit-0-1-0
+kind: release
+title:
+  ar: "الإصدار الأول من zatca-toolkit: v0.1.0"
+  en: "zatca-toolkit v0.1.0: first release"
+date: 2026-11-11
+entry: zatca-toolkit
+url: https://github.com/SalmanKhan957/zatca-toolkit/releases/tag/v0.1.0
+summary:
+  ar: الإصدار الأول من حزمة أدوات مكتوبة بالكامل بلغة TypeScript لإنشاء الفواتير الإلكترونية السعودية وتوقيعها والتحقق منها وإرسالها وفق المرحلة 2 من متطلبات ZATCA (فاتورة)؛ ويتوفر لها خادم MCP في السجل بالإصدار 0.1.1 بتاريخ 2026-11-14.
+  en: First release of a pure TypeScript toolkit to build, sign, validate and submit Saudi ZATCA (Fatoora) Phase 2 e-invoices; an MCP server for it is in the registry (0.1.1, 2026-11-14).
+origin: seed
+source: gh-salmankhan957-zatca-toolkit
+checked: 2026-12-10

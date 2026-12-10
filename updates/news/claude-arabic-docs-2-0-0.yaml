@@ -1,0 +1,14 @@
+id: claude-arabic-docs-2-0-0
+kind: release
+title:
+  ar: "claude-arabic-docs v2.0.0: دعم Word وGoogle Docs وPDF"
+  en: "claude-arabic-docs v2.0.0: Word, Google Docs and PDF"
+date: 2026-11-25
+entry: claude-arabic-docs
+url: https://github.com/muhmoosa/claude-arabic-docs/releases/tag/v2.0.0
+summary:
+  ar: إعادة تطوير مهارة Claude للمستندات العربية من اليمين إلى اليسار، مع اختبارها في Word وGoogle Docs وLibreOffice وخفض استهلاك الرموز بنحو 60% في كل استخدام.
+  en: Rewrite of the Claude skill for right-to-left Arabic documents, tested in Word, Google Docs and LibreOffice, using about 60% fewer tokens per use.
+origin: seed
+source: gh-muhmoosa-claude-arabic-docs
+checked: 2026-12-10

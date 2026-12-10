@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/diwan-ai/diwan/schema/community.schema.json",
+  "title": "Diwan community (updates/communities/<id>.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kind", "countries", "languages", "url", "summary", "status", "activity_date", "origin", "checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,95}$" },
+    "name": { "$ref": "event.schema.json#/$defs/text" },
+    "kind": { "enum": ["luma", "meetup", "github", "huggingface", "mailing-list", "discord", "telegram", "other"], "description": "where the community lives" },
+    "cities": { "type": "array", "items": { "type": "string" } },
+    "countries": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" }, "description": "empty = online, no one country" },
+    "languages": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z]{2}$" } },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "summary": { "$ref": "event.schema.json#/$defs/text" },
+    "status": { "enum": ["active", "inactive"], "description": "inactive = no activity for 6 months (set only from the source)" },
+    "activity_date": { "type": "string", "format": "date", "description": "date of the newest activity we saw (an event, a commit, a post); may be an announced future event" },
+    "activity_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "activity_note": { "type": "string" },
+    "origin": { "enum": ["seed", "robot"] },
+    "source": { "type": "string" },
+    "checked": { "type": "string", "format": "date" }
+  }
+}

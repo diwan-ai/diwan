@@ -3427,6 +3427,8 @@
         "ar": "جامعة محمد بن زايد للذكاء الاصطناعي"
       },
       "country": "AE",
+      "website": "https://mbzuai.ac.ae/",
+      "github": "ifm-ai",
       "huggingface": "MBZUAI",
       "sector": "education"
     },
@@ -3876,6 +3878,1024 @@
         "id": "code",
         "ar": "شيفرتك البرمجية",
         "en": "Your own code"
+      }
+    ]
+  },
+  "updates": {
+    "events": [
+      {
+        "id": "ai-tinkerers-agents-everywhere-hackathon-2026",
+        "title": {
+          "ar": "وكلاء في كل مكان: روبوتات وقنوات والمزيد — هاكاثون AI Tinkerers العالمي",
+          "en": "Agents, Everywhere: Bots, Channels & More - AI Tinkerers Global Hackathon"
+        },
+        "kind": "hackathon",
+        "starts": "2026-09-12",
+        "attendance": "offline",
+        "city": "Dubai",
+        "country": "AE",
+        "url": "https://dubai.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
+        "organizer": "AI Tinkerers (Dubai, Abu Dhabi and Casablanca chapters) with OpenAI",
+        "community": "ai-tinkerers-dubai",
+        "summary": {
+          "ar": "هاكاثون عالمي ليوم واحد لبناء وكلاء الذكاء الاصطناعي، تنظّمه فروع AI Tinkerers بالتزامن، ومنها دبي وأبوظبي والدار البيضاء.",
+          "en": "One-day global agent-building hackathon run in parallel by AI Tinkerers chapters, including Dubai, Abu Dhabi and Casablanca."
+        },
+        "origin": "seed",
+        "source_url": "https://casablanca.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "claude-code-build-day-casablanca-2026",
+        "title": {
+          "ar": "الدار البيضاء | يوم التطوير باستخدام Claude Code",
+          "en": "Casablanca | Claude Code Build Day"
+        },
+        "kind": "hackathon",
+        "starts": "2026-10-22",
+        "attendance": "offline",
+        "city": "Casablanca",
+        "country": "MA",
+        "url": "https://luma.com/claude-xxo8",
+        "organizer": "Claude Community Events (Morocco)",
+        "community": "claude-community-mena",
+        "summary": {
+          "ar": "أول فعالية لمجتمع Claude في المغرب: يوم تطبيقي للمطوّرين الذين يستخدمون Claude Code أو واجهة برمجة التطبيقات (API) أو يبنون وكلاء الذكاء الاصطناعي.",
+          "en": "First Claude community event in Morocco: a hands-on build day for developers using Claude Code, the API, or building agents."
+        },
+        "origin": "seed",
+        "source_url": "https://api.lu.ma/url?url=claude-xxo8",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "arabicnlp-2026",
+        "title": {
+          "ar": "ArabicNLP 2026 — المؤتمر الرابع لمعالجة اللغة العربية",
+          "en": "ArabicNLP 2026 (Fourth Arabic NLP Conference)"
+        },
+        "kind": "conference",
+        "starts": "2026-10-24",
+        "ends": "2026-10-29",
+        "attendance": "offline",
+        "city": "Budapest",
+        "country": "HU",
+        "url": "https://arabicnlp2026.sigarab.org/",
+        "organizer": "SIGARAB (ACL Special Interest Group on Arabic NLP)",
+        "community": "sigarab",
+        "summary": {
+          "ar": "مؤتمر لمعالجة اللغة العربية يُقام بالتزامن وفي موقع EMNLP 2026؛ يشمل النماذج اللغوية العربية الكبيرة و15 مهمة مشتركة، منها AISA-ArabicFC لاستدعاء الدوال بالعربية لوكلاء الذكاء الاصطناعي، وHalluScoring لتقييم هلوسة النماذج في الإجابة عن الأسئلة بالعربية.",
+          "en": "Arabic NLP conference co-located with EMNLP 2026; topics include Arabic LLMs, and 15 shared tasks include AISA-ArabicFC (Arabic function calling for agentic AI) and HalluScoring (LLM hallucination in Arabic QA)."
+        },
+        "origin": "seed",
+        "source_url": "https://arabicnlp2026.sigarab.org/shared-tasks",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "claude-community-dubai-future-week-2026",
+        "title": {
+          "ar": "Claude شريكك المؤسس في Dubai Future Week",
+          "en": "Claude As Your Co-Founder at Dubai Future Week"
+        },
+        "kind": "workshop",
+        "starts": "2026-11-19",
+        "attendance": "offline",
+        "city": "Dubai",
+        "country": "AE",
+        "url": "https://luma.com/claude-w6t1",
+        "organizer": "Claude Community Events (UAE)",
+        "community": "claude-community-mena",
+        "summary": {
+          "ar": "ورشة مجتمعية تطبيقية حول بناء شركة ناشئة باستخدام Claude، تُقام في New Economy Academy Dubai خلال Dubai Future Week؛ أُقيمت أيضًا في 18 نوفمبر.",
+          "en": "Practical community workshop on building a startup with Claude, held at New Economy Academy Dubai during Dubai Future Week (also ran 18 Nov)."
+        },
+        "origin": "seed",
+        "source_url": "https://api.lu.ma/url?url=claude-w6t1",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "tabby-agents-llms-night-riyadh-2026",
+        "title": {
+          "ar": "أمسية الوكلاء والنماذج اللغوية الكبيرة بالرياض (Tabby × AI & ML Saudi Arabia)",
+          "en": "Agents & LLMs Night Riyadh (Tabby x AI & ML Saudi Arabia)"
+        },
+        "kind": "webinar",
+        "starts": "2026-11-25",
+        "attendance": "online",
+        "city": "Riyadh",
+        "country": "SA",
+        "url": "https://luma.com/vws2f4ec",
+        "organizer": "Tabby Engineering with AI & ML Saudi Arabia",
+        "company": "tabby",
+        "summary": {
+          "ar": "أمسية بالعربية تُبث عبر YouTube حول تشغيل النماذج اللغوية الكبيرة في بيئات الإنتاج، والمقارنة بين الاستضافة السحابية والذاتية، وتوسيع استخدام وكلاء الذكاء الاصطناعي في التقنية المالية.",
+          "en": "Online Arabic evening, streamed on YouTube, on running LLMs in production, cloud vs self-hosting, and AI agents at scale in fintech."
+        },
+        "origin": "seed",
+        "source_url": "https://api.lu.ma/url?url=vws2f4ec",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "gitex-global-2026-agentix",
+        "title": {
+          "ar": "GITEX Global 2026 بمشاركة GITEX AgentiX",
+          "en": "GITEX Global 2026 (with GITEX AgentiX)"
+        },
+        "kind": "conference",
+        "starts": "2026-12-07",
+        "ends": "2026-12-11",
+        "attendance": "offline",
+        "city": "Dubai",
+        "country": "AE",
+        "url": "https://www.gitex.com/gitex-agentix",
+        "organizer": "GITEX / Dubai World Trade Centre",
+        "summary": {
+          "ar": "يضم GITEX Global 2026 معرض GITEX AgentiX المتخصص في الذكاء الاصطناعي متعدد الوكلاء وذاتي التوجيه للشركات والجهات الحكومية؛ القمة في 7 ديسمبر في DWTC، والمعرض من 8 إلى 11 ديسمبر في مدينة إكسبو دبي.",
+          "en": "GITEX Global 2026 runs a dedicated GITEX AgentiX show on multi-agent and self-directing AI for enterprise and government (Summit 7 Dec at DWTC, expo 8-11 Dec at Expo City Dubai)."
+        },
+        "origin": "seed",
+        "source_url": "https://www.gitex.com/gitex-agentix",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "dubai-ai-hub-knowledge-lab-3",
+        "title": {
+          "ar": "Dubai AI Hub — مختبر المعرفة 3: أحاديث ونقاشات نهاية العام",
+          "en": "Dubai AI Hub - Knowledge Lab #3: AI Year-End Talks and Discussion"
+        },
+        "kind": "meetup",
+        "starts": "2026-12-12",
+        "attendance": "offline",
+        "city": "Dubai",
+        "country": "AE",
+        "url": "https://luma.com/i0iu10c6",
+        "organizer": "Dubai AI Hub",
+        "community": "dubai-ai-hub",
+        "summary": {
+          "ar": "أحاديث ونقاشات نهاية العام لمطوّري الذكاء الاصطناعي في دبي حول مستجدات 2026 في وكلاء البرمجة والوكلاء الذين يعملون لفترات طويلة.",
+          "en": "Year-end talks and discussion for Dubai AI builders on what changed in 2026 with coding agents and long-running agents."
+        },
+        "origin": "seed",
+        "source_url": "https://api.lu.ma/url?url=i0iu10c6",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-dubai-dec-2026",
+        "title": {
+          "ar": "AI Tinkerers Dubai — يوم عروض ديسمبر",
+          "en": "AI Tinkerers Dubai - December Demo Day"
+        },
+        "kind": "meetup",
+        "starts": "2026-12-13",
+        "attendance": "offline",
+        "city": "Dubai",
+        "country": "AE",
+        "url": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day",
+        "organizer": "AI Tinkerers Dubai",
+        "community": "ai-tinkerers-dubai",
+        "summary": {
+          "ar": "لقاء عروض مباشرة للمطوّرين، يركّز على وكلاء يكتبون الاختبارات ويراجعون الشيفرة، وتقييم مخرجات النماذج.",
+          "en": "Live-demo meetup for builders; this round focuses on agents writing tests, agents reviewing code, and evals for model output."
+        },
+        "origin": "seed",
+        "source_url": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "claude-community-cairo-2026-12",
+        "title": {
+          "ar": "القاهرة | Claude للجميع",
+          "en": "Cairo | Claude for Everyone"
+        },
+        "kind": "meetup",
+        "starts": "2026-12-25",
+        "attendance": "offline",
+        "city": "Cairo",
+        "country": "EG",
+        "url": "https://luma.com/claude-cairo-1",
+        "organizer": "Claude Community Events (Cairo)",
+        "community": "claude-community-mena",
+        "summary": {
+          "ar": "أول لقاء لمجتمع Claude في مصر، مع عروض مباشرة لمستخدمين في مصر يوظّفون Claude في عملهم؛ لا يتطلب معرفة بالبرمجة.",
+          "en": "First Claude Community meetup in Egypt, with live demos of people in Egypt using Claude at work; no code needed."
+        },
+        "origin": "seed",
+        "source_url": "https://api.lu.ma/url?url=claude-cairo-1",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-doha-round-6",
+        "title": {
+          "ar": "AI Tinkerers Doha — اللقاء السادس",
+          "en": "AI Tinkerers Doha - Round 6"
+        },
+        "kind": "meetup",
+        "starts": "2027-01-18",
+        "attendance": "offline",
+        "city": "Doha",
+        "country": "QA",
+        "url": "https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-6",
+        "organizer": "AI Tinkerers Doha",
+        "community": "ai-tinkerers-doha",
+        "summary": {
+          "ar": "من 3 إلى 4 عروض تقنية مباشرة يقدّمها مطوّرو ذكاء اصطناعي محليون في QSTP Tech 2 بالدوحة؛ الحضور بالاختيار وبحد أقصى 150 شخصًا.",
+          "en": "3-4 live technical demos by local AI builders at QSTP Tech 2, Doha; curated attendance (max 150)."
+        },
+        "origin": "seed",
+        "source_url": "https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-6",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "vardial-2027-amiya",
+        "title": {
+          "ar": "VarDial 2027 — مهمة AMIYA المشتركة للنمذجة بالعربية بلهجتك",
+          "en": "VarDial 2027 - AMIYA shared task (Arabic Modeling In Your Accent)"
+        },
+        "kind": "workshop",
+        "starts": "2027-03-09",
+        "ends": "2027-03-14",
+        "attendance": "hybrid",
+        "city": "Athens",
+        "country": "GR",
+        "url": "https://aclsigvar.org/vardial2027/shared-task",
+        "organizer": "VarDial workshop (ACL SIGVAR), co-located with EACL 2027",
+        "summary": {
+          "ar": "مهمة مشتركة للنماذج اللغوية الكبيرة المدرّبة أو المكيّفة للهجات العربية؛ يُغلق التسجيل في 15 ديسمبر 2026، وتُتاح مجموعة الاختبار في 1 يناير 2027، وآخر موعد للأوراق 15 يناير 2027؛ الورشة حضورية وعن بُعد.",
+          "en": "Shared task on LLMs trained or adapted for dialectal Arabic; registration closes 15 Dec 2026, test set 1 Jan 2027, papers due 15 Jan 2027; workshop is hybrid."
+        },
+        "origin": "seed",
+        "source_url": "https://www.aclweb.org/portal/node/14663",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "abjadnlp-2027",
+        "title": {
+          "ar": "AbjadNLP 2027 — الورشة الثالثة لمعالجة اللغات المكتوبة بالحرف العربي",
+          "en": "AbjadNLP 2027 - 3rd Workshop on NLP for Languages Using Arabic Script"
+        },
+        "kind": "workshop",
+        "starts": "2027-05-09",
+        "ends": "2027-05-14",
+        "attendance": "offline",
+        "city": "Macau",
+        "country": "MO",
+        "url": "https://abjadnlp.com/abjad2027.html",
+        "organizer": "AbjadNLP organisers (SIGARAB), co-located with COLING 2027",
+        "community": "sigarab",
+        "summary": {
+          "ar": "ورشة ليوم كامل يُحدّد لاحقًا ضمن الفترة 9-14 مايو، تشمل النماذج اللغوية الكبيرة والذكاء الاصطناعي التوليدي و9 مهام مشتركة؛ آخر موعد للتقديم المباشر للأوراق 5 يناير 2027.",
+          "en": "Full-day workshop (exact day within 9-14 May TBA) with an 'LLMs & Generative AI' topic and 9 shared tasks; direct paper deadline 5 Jan 2027."
+        },
+        "origin": "seed",
+        "source_url": "https://abjadnlp.com/abjad2027.html",
+        "checked": "2026-12-10"
+      }
+    ],
+    "communities": [
+      {
+        "id": "ai-tinkerers-abu-dhabi",
+        "name": {
+          "ar": "AI Tinkerers Abu Dhabi",
+          "en": "AI Tinkerers Abu Dhabi"
+        },
+        "kind": "other",
+        "cities": [
+          "Abu Dhabi"
+        ],
+        "countries": [
+          "AE"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://abu-dhabi.aitinkerers.org",
+        "summary": {
+          "ar": "لقاءات تقنية وهاكاثونات لمطوّري الذكاء الاصطناعي التوليدي ووكلاء الذكاء الاصطناعي في أبوظبي.",
+          "en": "Technical meetups and hackathons for generative-AI and agent builders in Abu Dhabi."
+        },
+        "status": "active",
+        "activity_date": "2026-09-12",
+        "activity_url": "https://abu-dhabi.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
+        "activity_note": "https://abu-dhabi.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon (agent hackathon on 2026-09-12)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-cairo",
+        "name": {
+          "ar": "AI Tinkerers Cairo",
+          "en": "AI Tinkerers Cairo"
+        },
+        "kind": "other",
+        "cities": [
+          "Cairo"
+        ],
+        "countries": [
+          "EG"
+        ],
+        "languages": [
+          "en",
+          "ar"
+        ],
+        "url": "https://cairo.aitinkerers.org",
+        "summary": {
+          "ar": "لقاءات لعرض منتجات يبنيها مطوّرون في القاهرة باستخدام النماذج الأساسية والذكاء الاصطناعي التوليدي.",
+          "en": "Demo meetups for people building foundation-model and generative-AI products in Cairo."
+        },
+        "status": "active",
+        "activity_date": "2026-07-01",
+        "activity_url": "https://cairo.aitinkerers.org/p/ai-tinkerers-cairo-inaugural-meetup",
+        "activity_note": "https://cairo.aitinkerers.org/p/ai-tinkerers-cairo-inaugural-meetup (inaugural meetup on 2026-07-01)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-casablanca",
+        "name": {
+          "ar": "AI Tinkerers Casablanca",
+          "en": "AI Tinkerers Casablanca"
+        },
+        "kind": "other",
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "MA"
+        ],
+        "languages": [
+          "fr",
+          "en"
+        ],
+        "url": "https://casablanca.aitinkerers.org",
+        "summary": {
+          "ar": "فرع لمطوّري الذكاء الاصطناعي في المغرب، نظّم محليًا هاكاثون وكلاء الذكاء الاصطناعي العالمي.",
+          "en": "AI builder chapter in Morocco; ran the global agents hackathon locally."
+        },
+        "status": "active",
+        "activity_date": "2026-09-12",
+        "activity_url": "https://casablanca.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
+        "activity_note": "https://casablanca.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon (agent hackathon on 2026-09-12)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-doha",
+        "name": {
+          "ar": "AI Tinkerers Doha",
+          "en": "AI Tinkerers Doha"
+        },
+        "kind": "other",
+        "cities": [
+          "Doha"
+        ],
+        "countries": [
+          "QA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://doha.aitinkerers.org",
+        "summary": {
+          "ar": "عروض مباشرة وجلسات تقنية معمّقة يقدّمها مطوّرو الذكاء الاصطناعي في QSTP بالدوحة.",
+          "en": "Live demos and technical deep dives by AI builders at QSTP, Doha."
+        },
+        "status": "active",
+        "activity_date": "2026-11-16",
+        "activity_url": "https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-5",
+        "activity_note": "https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-5 (event on 2026-11-16; next 2027-01-18)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-dubai",
+        "name": {
+          "ar": "AI Tinkerers Dubai",
+          "en": "AI Tinkerers Dubai"
+        },
+        "kind": "other",
+        "cities": [
+          "Dubai"
+        ],
+        "countries": [
+          "AE"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://dubai.aitinkerers.org",
+        "summary": {
+          "ar": "لقاءات عروض مباشرة للمطوّرين فقط حول تطبيقات النماذج اللغوية الكبيرة ووكلاء الذكاء الاصطناعي؛ يُشترط للحضور وجود نشاط على GitHub.",
+          "en": "Builder-only live-demo meetups on LLM apps and agents; GitHub activity required to attend."
+        },
+        "status": "active",
+        "activity_date": "2026-12-13",
+        "activity_url": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day",
+        "activity_note": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day (event on 2026-12-13)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ai-tinkerers-riyadh",
+        "name": {
+          "ar": "AI Tinkerers Riyadh",
+          "en": "AI Tinkerers Riyadh"
+        },
+        "kind": "luma",
+        "cities": [
+          "Riyadh"
+        ],
+        "countries": [
+          "SA"
+        ],
+        "languages": [
+          "en",
+          "ar"
+        ],
+        "url": "https://riyadh.aitinkerers.org",
+        "summary": {
+          "ar": "لقاءات وورش تطبيقية لمطوّري الذكاء الاصطناعي في الرياض، منها ورش Claude Code.",
+          "en": "Hands-on AI builder meetups and workshops in Riyadh, e.g. Claude Code workshops."
+        },
+        "status": "active",
+        "activity_date": "2026-08-15",
+        "activity_url": "https://luma.com/g41sq21u",
+        "activity_note": "https://luma.com/g41sq21u (Claude Code workshop on 2026-08-15)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "arbml",
+        "name": {
+          "ar": "ARBML",
+          "en": "ARBML"
+        },
+        "kind": "github",
+        "cities": [],
+        "countries": [],
+        "languages": [
+          "ar",
+          "en"
+        ],
+        "url": "https://github.com/ARBML",
+        "summary": {
+          "ar": "مجتمع لمعالجة اللغة العربية بمشاريع مفتوحة المصدر، منها فهرس مجموعات البيانات Masader، وبيانات CIDAR لضبط النماذج على التعليمات العربية، وأدوات أخرى.",
+          "en": "Open-source Arabic NLP community: Masader dataset catalogue, CIDAR Arabic instruction-tuning data, tools."
+        },
+        "status": "active",
+        "activity_date": "2026-12-09",
+        "activity_url": "https://github.com/ARBML/masader",
+        "activity_note": "https://github.com/ARBML/masader (repo pushed 2026-12-09; PR #741 merged 2026-10-05)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "claude-community-mena",
+        "name": {
+          "ar": "Claude Community Events (فروع منطقة الشرق الأوسط وشمال أفريقيا)",
+          "en": "Claude Community Events (MENA chapters)"
+        },
+        "kind": "luma",
+        "cities": [
+          "Dubai",
+          "Cairo",
+          "Casablanca"
+        ],
+        "countries": [
+          "AE",
+          "EG",
+          "MA"
+        ],
+        "languages": [
+          "en",
+          "ar"
+        ],
+        "url": "https://luma.com/claudecommunity",
+        "summary": {
+          "ar": "لقاءات محلية وأيام تطوير يديرها متطوّعون حول Claude وClaude Code ووكلاء الذكاء الاصطناعي؛ تقويم عالمي يشمل فعاليات في الإمارات ومصر والمغرب.",
+          "en": "Local volunteer-run meetups and build days about Claude, Claude Code and agents; global calendar with UAE, Egypt and Morocco events."
+        },
+        "status": "active",
+        "activity_date": "2026-11-27",
+        "activity_url": "https://luma.com/claude-ejvw",
+        "activity_note": "https://luma.com/claude-ejvw (Dubai, 2026-11-27); https://luma.com/claude-cairo-1 (Cairo, 2026-12-25)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "crazy-clauders-dubai",
+        "name": {
+          "ar": "Crazy Clauders (مجتمع Claude في دبي)",
+          "en": "Crazy Clauders (Dubai Claude community)"
+        },
+        "kind": "luma",
+        "cities": [
+          "Dubai"
+        ],
+        "countries": [
+          "AE"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://luma.com/jetdyfyw",
+        "summary": {
+          "ar": "يعرّف نفسه بأنه «أول مجتمع Claude في دبي»؛ يجمع مؤسسين ومسؤولي تشغيل يتشاركون تطبيقات عملية للأتمتة باستخدام Claude.",
+          "en": "Self-described 'Dubai's 1st Claude Community': founders and operators sharing practical automation with Claude."
+        },
+        "status": "active",
+        "activity_date": "2026-08-25",
+        "activity_url": "https://luma.com/jetdyfyw",
+        "activity_note": "https://luma.com/jetdyfyw (Meetup 4.0 on 2026-08-25, 70 guests)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "dubai-ai-hub",
+        "name": {
+          "ar": "Dubai AI Hub",
+          "en": "Dubai AI Hub"
+        },
+        "kind": "luma",
+        "cities": [
+          "Dubai"
+        ],
+        "countries": [
+          "AE"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://luma.com/dubai-ai-hub",
+        "summary": {
+          "ar": "مختبرات تطوير تشمل هاكاثونات لوكلاء الذكاء الاصطناعي وClaude Code، ومختبرات معرفة تناقش أحدث الأوراق البحثية، لمطوّري الذكاء الاصطناعي في دبي.",
+          "en": "Builder Labs (agent hackathons, Claude Code) and Knowledge Labs (frontier papers) for Dubai AI builders."
+        },
+        "status": "active",
+        "activity_date": "2026-08-08",
+        "activity_url": "https://luma.com/i0iu10c6",
+        "activity_note": "https://luma.com/i0iu10c6 (Knowledge Lab #3 on 2026-12-12; Voice Agents Hackathon 2026-08-08)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "global-ai-dubai",
+        "name": {
+          "ar": "Global AI Dubai",
+          "en": "Global AI Dubai"
+        },
+        "kind": "meetup",
+        "cities": [
+          "Dubai"
+        ],
+        "countries": [
+          "AE"
+        ],
+        "languages": [
+          "en"
+        ],
+        "url": "https://www.meetup.com/global-ai-dubai/",
+        "summary": {
+          "ar": "فرع Global AI Community ضمن منظومة Microsoft؛ ينظّم لقاءات لوكلاء الذكاء الاصطناعي وأيامًا على غرار AgentCon، إلى جانب فعاليات أوسع للذكاء الاصطناعي.",
+          "en": "Global AI Community chapter (Microsoft ecosystem); runs AI agents meetups and AgentCon-style days among broader AI events."
+        },
+        "status": "active",
+        "activity_date": "2026-11-24",
+        "activity_url": "https://www.meetup.com/global-ai-dubai/events/317324723/",
+        "activity_note": "https://www.meetup.com/global-ai-dubai/events/317324723/ (2026-11-24); agent-focused event https://www.meetup.com/global-ai-dubai/events/312765490/ (2026-01-25)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "oall",
+        "name": {
+          "ar": "Open Arabic LLM Leaderboard (OALL)",
+          "en": "Open Arabic LLM Leaderboard (OALL)"
+        },
+        "kind": "huggingface",
+        "cities": [],
+        "countries": [],
+        "languages": [
+          "ar",
+          "en"
+        ],
+        "url": "https://huggingface.co/OALL",
+        "summary": {
+          "ar": "لوحة صدارة مجتمعية لتقييم النماذج اللغوية العربية الكبيرة، تتيح للجميع تقديم نماذجهم.",
+          "en": "Community leaderboard that evaluates Arabic LLMs; takes public model submissions."
+        },
+        "status": "active",
+        "activity_date": "2026-11-03",
+        "activity_url": "https://huggingface.co/datasets/OALL/requests_v2",
+        "activity_note": "https://huggingface.co/datasets/OALL/requests_v2 (last modified 2026-11-03)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "sigarab",
+        "name": {
+          "ar": "قائمة SIGARAB البريدية (مجموعة ACL المتخصصة في معالجة اللغة العربية)",
+          "en": "SIGARAB mailing list (ACL SIG on Arabic NLP)"
+        },
+        "kind": "mailing-list",
+        "cities": [],
+        "countries": [],
+        "languages": [
+          "en"
+        ],
+        "url": "https://groups.google.com/g/sigarab",
+        "summary": {
+          "ar": "القائمة البريدية العامة الرئيسية لأبحاث معالجة اللغة العربية والنماذج اللغوية العربية الكبيرة؛ تنشر دعوات للأوراق البحثية ومهام مشتركة ومعايير تقييم وفرص عمل.",
+          "en": "Main public list for Arabic NLP and Arabic LLM research: calls for papers, shared tasks, benchmarks, jobs."
+        },
+        "status": "active",
+        "activity_date": "2026-12-09",
+        "activity_url": "https://groups.google.com/g/sigarab",
+        "activity_note": "https://groups.google.com/g/sigarab (AbjadNLP 2027 CfP posted 2026-12-09)",
+        "origin": "seed",
+        "checked": "2026-12-10"
+      }
+    ],
+    "news": [
+      {
+        "id": "omran-saudi-real-estate-mcp-registry",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP للعقارات السعودية من Omran Intelligence في السجل الرسمي",
+          "en": "Omran Intelligence Saudi real-estate MCP server in the official registry"
+        },
+        "date": "2026-12-09",
+        "entry": "omran-saudi-property-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.omranintelligence%2Fsaudi-real-estate/versions",
+        "summary": {
+          "ar": "نشرت Omran Intelligence الإصدار com.omranintelligence/saudi-real-estate 1.0.0، ويتيح أسعار الصفقات العقارية المسجلة في الصكوك والإيجارات والمشاريع والمعروض حسب الحي في السعودية، مع مصدر كل معلومة.",
+          "en": "Omran Intelligence published com.omranintelligence/saudi-real-estate 1.0.0: Saudi deed prices, rents, projects and supply by district, each with its source."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "quran-mcp-1-1-90",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP من Quran.com بإصدار 1.1.90",
+          "en": "Quran.com MCP server 1.1.90"
+        },
+        "date": "2026-12-09",
+        "company": "quran-foundation",
+        "entry": "quran-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions",
+        "summary": {
+          "ar": "نشرت Quran Foundation الإصدار 1.1.90 من خادم MCP الرسمي لنص القرآن وترجمته وتفسيره وإعرابه، باسم ai.quran/mcp في سجل MCP.",
+          "en": "Quran Foundation published version 1.1.90 of its official MCP server (Quran text, translation, tafsir, grammar) as ai.quran/mcp in the MCP Registry."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "ifm-k2-horizon-uno-plus",
+        "kind": "release",
+        "title": {
+          "ar": "معهد IFM في MBZUAI يطلق محوّلات Uno-Plus لتسريع K2-Horizon",
+          "en": "MBZUAI IFM releases Uno-Plus speed-up adapters for K2-Horizon"
+        },
+        "date": "2026-12-05",
+        "company": "mbzuai",
+        "url": "https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus",
+        "summary": {
+          "ar": "نشر معهد النماذج الأساسية في MBZUAI محوّلات Uno-Plus لفك الترميز التخميني لنماذج K2-Horizon، من 0.9B إلى 375B-A23B، وهي عائلته المفتوحة من النماذج اللغوية الكبيرة لوكلاء الذكاء الاصطناعي.",
+          "en": "MBZUAI's Institute of Foundation Models published Uno-Plus speculative-decoding adapters for the K2-Horizon models (0.9B to 375B-A23B), its open agentic LLM family."
+        },
+        "origin": "seed",
+        "source": "hf-ifm",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "nbrain-arabic-deterministic-rag-1-0-0",
+        "kind": "company-update",
+        "title": {
+          "ar": "NBrain تطلق خادم MCP عربيًا للتوليد الحتمي المعزّز بالاسترجاع",
+          "en": "NBrain releases an Arabic deterministic RAG MCP server"
+        },
+        "date": "2026-12-05",
+        "company": "nbrain",
+        "url": "https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases/tag/v1.0.0",
+        "summary": {
+          "ar": "الإصدار الأول من nbrain-arabic-deterministic-rag يوفّر توحيد النصوص العربية وتجزئتها وتثبيت الاستشهادات باستخدام SHA-256 عبر خادم MCP؛ نُشر إصدار السجل 1.1.0 في 2026-12-06.",
+          "en": "First release of nbrain-arabic-deterministic-rag: Arabic text normalization, a chunker and SHA-256 citation locking, exposed as an MCP server (registry version 1.1.0 on 2026-12-06)."
+        },
+        "origin": "seed",
+        "source": "gh-nbrain-studio-nbrain-arabic-deterministic-rag",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "nbrain-zatca-mcp-1-1-0",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP من NBrain ZATCA بإصدار v1.1.0",
+          "en": "NBrain ZATCA MCP server v1.1.0"
+        },
+        "date": "2026-12-05",
+        "company": "nbrain",
+        "entry": "nbrain-zatca-mcp",
+        "url": "https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0",
+        "summary": {
+          "ar": "يضيف الإصدار v1.1.0 أداة للرقم الضريبي TRN وفق PINT-AE في الإمارات، وتوصيفات لأدوات MCP في Claude، وصورة Docker على GHCR، ونشرًا سحابيًا بنقرة واحدة، بعد ساعات قليلة من v1.0.0.",
+          "en": "v1.1.0 adds a UAE PINT-AE TRN tool, Claude MCP tool annotations, a GHCR Docker image and one-click cloud deploy, a few hours after v1.0.0."
+        },
+        "origin": "seed",
+        "source": "gh-nbrain-studio-nbrain-zatca-mcp",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "arabybot-mcp-registry",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP من ArabyBot في السجل الرسمي",
+          "en": "ArabyBot MCP server in the official registry"
+        },
+        "date": "2026-12-04",
+        "entry": "arabybot-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.arabybot%2Farabybot/versions",
+        "summary": {
+          "ar": "نشرت ArabyBot الحزمة com.arabybot/arabybot بالإصدار 1.0.0 لإدارة حساب ArabyBot عبر مساعد ذكاء اصطناعي، بما يشمل WhatsApp وInstagram وMessenger والمتجر ووكلاء الذكاء الاصطناعي.",
+          "en": "ArabyBot published com.arabybot/arabybot 1.0.0 to run an ArabyBot account (WhatsApp, Instagram, Messenger, store, AI agents) from an AI assistant."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "cohere-transcribe-2",
+        "kind": "release",
+        "title": {
+          "ar": "Cohere Transcribe 2: نموذج تعرّف على الكلام بأوزان متاحة يدعم العربية",
+          "en": "Cohere Transcribe 2 open-weight speech model, with Arabic"
+        },
+        "date": "2026-12-04",
+        "company": "cohere",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "summary": {
+          "ar": "أطلقت Cohere Labs نموذج Cohere Transcribe 2 للتعرّف على الكلام بأوزان متاحة و2 مليار معلمة، يدعم 14 لغة منها العربية مع توقيت كل كلمة وتحديد اللغة، إلى جانب نسخة مصغّرة.",
+          "en": "Cohere Labs released Cohere Transcribe 2, a 2B open-weight speech recognition model for 14 languages including Arabic, with word timestamps and language detection (plus a nano size)."
+        },
+        "origin": "seed",
+        "source": "hf-coherelabs",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "qcri-codebadger-0-9-1-beta",
+        "kind": "release",
+        "title": {
+          "ar": "تحديث أمني لخادم MCP من QCRI: codebadger v0.9.1-beta",
+          "en": "QCRI codebadger MCP server v0.9.1-beta (security release)"
+        },
+        "date": "2026-11-26",
+        "company": "qcri",
+        "url": "https://github.com/qcri/codebadger/releases/tag/v0.9.1-beta",
+        "summary": {
+          "ar": "يضيف codebadger من QCRI، وهو خادم MCP يتيح لوكلاء الذكاء الاصطناعي الوصول إلى مخطط علاقات الشيفرة في المشروع، حماية من هجمات إعادة ربط DNS على المسار /mcp؛ ويُنصح من يشغّلونه محليًا بالتحديث.",
+          "en": "QCRI's codebadger, an MCP server that gives AI agents code-graph access to a codebase, adds DNS-rebinding protection on /mcp; users who run it locally should upgrade."
+        },
+        "origin": "seed",
+        "source": "gh-qcri-codebadger",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "claude-arabic-docs-2-0-0",
+        "kind": "release",
+        "title": {
+          "ar": "claude-arabic-docs v2.0.0: دعم Word وGoogle Docs وPDF",
+          "en": "claude-arabic-docs v2.0.0: Word, Google Docs and PDF"
+        },
+        "date": "2026-11-25",
+        "entry": "claude-arabic-docs",
+        "url": "https://github.com/muhmoosa/claude-arabic-docs/releases/tag/v2.0.0",
+        "summary": {
+          "ar": "إعادة تطوير مهارة Claude للمستندات العربية من اليمين إلى اليسار، مع اختبارها في Word وGoogle Docs وLibreOffice وخفض استهلاك الرموز بنحو 60% في كل استخدام.",
+          "en": "Rewrite of the Claude skill for right-to-left Arabic documents, tested in Word, Google Docs and LibreOffice, using about 60% fewer tokens per use."
+        },
+        "origin": "seed",
+        "source": "gh-muhmoosa-claude-arabic-docs",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "mbzuai-aracuisine",
+        "kind": "company-update",
+        "title": {
+          "ar": "MBZUAI تنشر AraCuisine لتقييم الاستدلال في الطهي بالعربية",
+          "en": "MBZUAI publishes AraCuisine, an Arabic culinary reasoning benchmark"
+        },
+        "date": "2026-11-24",
+        "company": "mbzuai",
+        "url": "https://huggingface.co/datasets/MBZUAI/AraCuisine",
+        "summary": {
+          "ar": "AraCuisine مجموعة بيانات تراعي السياق الثقافي، لضبط النماذج اللغوية الكبيرة على التعليمات وتقييم استدلالها في مجال الطهي بالعربية.",
+          "en": "AraCuisine is a culturally grounded instruction-tuning and benchmarking dataset for Arabic culinary reasoning by LLMs."
+        },
+        "origin": "seed",
+        "source": "hf-mbzuai",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "rtlpdf-arabic-pdf-mcp-1-0-1",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP من RTLPDF لملفات PDF العربية بإصدار 1.0.1",
+          "en": "RTLPDF Arabic PDF MCP server 1.0.1"
+        },
+        "date": "2026-11-20",
+        "entry": "rtlpdf-arabic-pdf-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions",
+        "summary": {
+          "ar": "نشرت RTLPDF خادم MCP لإنشاء ملفات PDF من اليمين إلى اليسار بحروف متصلة على نحو صحيح بالعربية والأردية والفارسية؛ صدر 1.0.0 في 2026-11-19، وتبعه 1.0.1 في اليوم التالي.",
+          "en": "RTLPDF published its MCP server for correctly shaped right-to-left PDFs (Arabic, Urdu, Persian); 1.0.0 on 2026-11-19, 1.0.1 a day later."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "awsel-qoyod-1-0-2",
+        "kind": "release",
+        "title": {
+          "ar": "موصّل Awsel Qoyod بالإصدار 1.0.2",
+          "en": "Awsel Qoyod connector 1.0.2"
+        },
+        "date": "2026-11-15",
+        "entry": "awsel-qoyod-connector",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/app.awsel%2Fqoyod/versions",
+        "summary": {
+          "ar": "يحوّل موصّل Qoyod عبر MCP من Awsel فواتير المحادثات إلى مسودات محاسبية في Qoyod، مع 27 أداة وتسجيل دخول عبر OAuth وموافقة بشرية؛ يأتي الإصدار 1.0.2 بعد 1.0.0 الصادر في 2026-10-27.",
+          "en": "Awsel's Qoyod MCP connector (27 tools, OAuth sign-in, human approval) turns chat invoices into Qoyod accounting drafts; 1.0.2 follows 1.0.0 on 2026-10-27."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "zatca-toolkit-0-1-0",
+        "kind": "release",
+        "title": {
+          "ar": "الإصدار الأول من zatca-toolkit: v0.1.0",
+          "en": "zatca-toolkit v0.1.0: first release"
+        },
+        "date": "2026-11-11",
+        "entry": "zatca-toolkit",
+        "url": "https://github.com/SalmanKhan957/zatca-toolkit/releases/tag/v0.1.0",
+        "summary": {
+          "ar": "الإصدار الأول من حزمة أدوات مكتوبة بالكامل بلغة TypeScript لإنشاء الفواتير الإلكترونية السعودية وتوقيعها والتحقق منها وإرسالها وفق المرحلة 2 من متطلبات ZATCA (فاتورة)؛ ويتوفر لها خادم MCP في السجل بالإصدار 0.1.1 بتاريخ 2026-11-14.",
+          "en": "First release of a pure TypeScript toolkit to build, sign, validate and submit Saudi ZATCA (Fatoora) Phase 2 e-invoices; an MCP server for it is in the registry (0.1.1, 2026-11-14)."
+        },
+        "origin": "seed",
+        "source": "gh-salmankhan957-zatca-toolkit",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "zid-ai-studio-beta",
+        "kind": "company-update",
+        "title": {
+          "ar": "Zid تطلق النسخة التجريبية العامة من Zid AI Studio",
+          "en": "Zid releases Zid AI Studio public beta"
+        },
+        "date": "2026-11-11",
+        "company": "zid",
+        "url": "https://github.com/zidsa/ai-studio-downloads/releases/tag/v0.1.0",
+        "summary": {
+          "ar": "أُطلقت النسخة التجريبية 0.1.0 من Zid AI Studio، وهو تطبيق للحاسوب لإنشاء قوالب متاجر Zid وتعديلها بالمحادثة، لأجهزة Mac بمعالجات Apple Silicon؛ وأضاف الإصدار 0.1.22 بتاريخ 2026-11-22 دعم أجهزة Mac بمعالجات Intel ونسخة اختبارية لنظام Windows.",
+          "en": "Zid AI Studio 0.1.0 beta, a desktop app to build and edit Zid storefront themes through conversation, is out for Apple Silicon Macs (0.1.22 on 2026-11-22 adds Intel Mac and a Windows test build)."
+        },
+        "origin": "seed",
+        "source": "gh-zidsa-ai-studio-downloads",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "uae-company-mcp-1-0-1",
+        "kind": "release",
+        "title": {
+          "ar": "خادم MCP لسجل الشركات الإماراتية بإصدار 1.0.1",
+          "en": "UAE company registry MCP server 1.0.1"
+        },
+        "date": "2026-11-10",
+        "entry": "uae-company-registry-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.TheCompanyAtlas%2Fuae-company/versions",
+        "summary": {
+          "ar": "الإصدار 1.0.1 من خادم MCP للبحث عن الشركات في الرخص التجارية الإماراتية، بالاسم العربي أو الإنجليزي أو الإمارة أو الشكل القانوني أو تاريخ التسجيل.",
+          "en": "Version 1.0.1 of the UAE trade-licence company search MCP server (search by English or Arabic name, emirate, legal type, registration date)."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "arabic-copywriting-skill-1-0-0",
+        "kind": "release",
+        "title": {
+          "ar": "مهارة وكيل لكتابة المحتوى العربي v1.0.0",
+          "en": "Arabic copywriting agent skill v1.0.0"
+        },
+        "date": "2026-11-09",
+        "entry": "arabic-copywriting-clarity",
+        "url": "https://github.com/Al-mudather/arabic-copywriting/releases/tag/v1.0.0",
+        "summary": {
+          "ar": "إصدار موسوم بـ v1.0.0 لمهارة كتابة المحتوى العربي وتحريره في Claude Code وCodex وCursor، تضم قواعد للوضوح ومرجعًا نحويًا ومدقّقًا عربيًا مدمجًا.",
+          "en": "Tagged v1.0.0 of an Arabic copywriting and editing skill for Claude Code, Codex and Cursor, with clarity rules, a grammar reference and a built-in Arabic linter."
+        },
+        "origin": "seed",
+        "source": "gh-al-mudather-arabic-copywriting",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "salla-merchant-mcp-official-registry",
+        "kind": "company-update",
+        "title": {
+          "ar": "Salla تنشر خادم MCP للتجار في سجل MCP الرسمي",
+          "en": "Salla publishes its merchant MCP server to the official MCP Registry"
+        },
+        "date": "2026-11-08",
+        "company": "salla",
+        "entry": "salla-merchant-mcp",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.salla%2Fmerchant/versions",
+        "summary": {
+          "ar": "أدرجت Salla الإصدار dev.salla/merchant 1.0.0، وهو خادم MCP عن بُعد على mcp.salla.dev لإدارة متجر Salla من أي تطبيق ذكاء اصطناعي، بما يشمل الطلبات والمبيعات والمخزون والمنتجات والأسعار وتصميم المتجر.",
+          "en": "Salla listed dev.salla/merchant 1.0.0, a remote MCP server at mcp.salla.dev to run a Salla store from any AI app (orders, sales, stock, products, prices, store design)."
+        },
+        "origin": "seed",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "uae-einvoice-mcp-0-2-2",
+        "kind": "release",
+        "title": {
+          "ar": "إصدار uae-einvoice-mcp v0.2.2",
+          "en": "uae-einvoice-mcp v0.2.2"
+        },
+        "date": "2026-10-24",
+        "entry": "uae-einvoice-mcp",
+        "url": "https://github.com/mirzaabubakr/uae-einvoice-mcp/releases/tag/v0.2.2",
+        "summary": {
+          "ar": "يضيف الإصدار v0.2.2 من خادم MCP للفوترة الإلكترونية الإماراتية وفق PINT AE فحوصات Schematron، والتحقق من نطاق التطبيق، وبيانات محدّثة لمتطلبات الإلزام.",
+          "en": "UAE e-invoicing (PINT AE) MCP server v0.2.2 adds Schematron checks, scope checks and updated mandate data."
+        },
+        "origin": "seed",
+        "source": "gh-mirzaabubakr-uae-einvoice-mcp",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "mcp-dubai-0-4-0",
+        "kind": "release",
+        "title": {
+          "ar": "MCP-Dubai v0.4.0: إضافة 29 أداة",
+          "en": "MCP-Dubai v0.4.0: 29 new tools"
+        },
+        "date": "2026-10-20",
+        "entry": "mcp-dubai",
+        "url": "https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.4.0",
+        "summary": {
+          "ar": "يرتفع عدد أدوات خادم MCP الخاص بدبي والإمارات من 91 إلى 120 أداة، مع تصحيح القواعد المتعلقة بالإمارات وإصلاحات أمنية؛ لم تُحذف أي أداة أو يُغيّر اسمها.",
+          "en": "The Dubai/UAE MCP server goes from 91 to 120 tools, with corrected UAE rules and security fixes; no tools removed or renamed."
+        },
+        "origin": "seed",
+        "source": "gh-mahdi-salmanzade-mcp-dubai",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "jais-voice-1-2-0",
+        "kind": "release",
+        "title": {
+          "ar": "Jais Voice 1.2.0: إملاء صوتي ووكيل محلي لنظام macOS",
+          "en": "Jais Voice 1.2.0: local voice dictation and agent for macOS"
+        },
+        "date": "2026-10-16",
+        "company": "mbzuai",
+        "entry": "jais",
+        "url": "https://github.com/ifm-ai/JaisVoice/releases/tag/v1.2.0",
+        "summary": {
+          "ar": "أطلق معهد IFM في MBZUAI الإصدار Jais Voice 1.2.0 للإملاء الصوتي ووكيل ذكاء اصطناعي مساعد يعملان محليًا على macOS، مع حزمة تطبيق أصغر وتعليمات نظام أقصر للمساعد.",
+          "en": "MBZUAI IFM released Jais Voice 1.2.0, a local macOS voice dictation and assistant agent, with a smaller app bundle and a shorter assistant system prompt."
+        },
+        "origin": "seed",
+        "source": "gh-ifm-ai-jaisvoice",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "qcri-aramega-ssum",
+        "kind": "company-update",
+        "title": {
+          "ar": "QCRI ينشر AraMega-SSum لنماذج اللغة الصوتية العربية",
+          "en": "QCRI publishes AraMega-SSum for Arabic speech LLMs"
+        },
+        "date": "2026-10-01",
+        "company": "qcri",
+        "url": "https://huggingface.co/datasets/QCRI/AraMega-SSum",
+        "summary": {
+          "ar": "تربط مجموعة بيانات AraMega-SSum الجمل الإخبارية العربية المنطوقة بملخصات من سطر واحد، وهي نتاج ورقة بحثية من QCRI حول ضبط نماذج اللغة الكبيرة الصوتية العربية محدودة الموارد بالتعليمات، ضمن IJCNLP-AACL 2026.",
+          "en": "AraMega-SSum pairs spoken Arabic news sentences with one-line summaries; it comes from QCRI's paper on instruction tuning for low-resource Arabic SpeechLLMs (IJCNLP-AACL 2026)."
+        },
+        "origin": "seed",
+        "source": "hf-qcri",
+        "checked": "2026-12-10"
       }
     ]
   }

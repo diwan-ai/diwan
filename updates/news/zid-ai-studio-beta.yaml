@@ -1,0 +1,14 @@
+id: zid-ai-studio-beta
+kind: company-update
+title:
+  ar: Zid تطلق النسخة التجريبية العامة من Zid AI Studio
+  en: Zid releases Zid AI Studio public beta
+date: 2026-11-11
+company: zid
+url: https://github.com/zidsa/ai-studio-downloads/releases/tag/v0.1.0
+summary:
+  ar: أُطلقت النسخة التجريبية 0.1.0 من Zid AI Studio، وهو تطبيق للحاسوب لإنشاء قوالب متاجر Zid وتعديلها بالمحادثة، لأجهزة Mac بمعالجات Apple Silicon؛ وأضاف الإصدار 0.1.22 بتاريخ 2026-11-22 دعم أجهزة Mac بمعالجات Intel ونسخة اختبارية لنظام Windows.
+  en: Zid AI Studio 0.1.0 beta, a desktop app to build and edit Zid storefront themes through conversation, is out for Apple Silicon Macs (0.1.22 on 2026-11-22 adds Intel Mac and a Windows test build).
+origin: seed
+source: gh-zidsa-ai-studio-downloads
+checked: 2026-12-10

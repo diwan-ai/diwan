@@ -1,0 +1,19 @@
+id: sigarab
+name:
+  ar: قائمة SIGARAB البريدية (مجموعة ACL المتخصصة في معالجة اللغة العربية)
+  en: SIGARAB mailing list (ACL SIG on Arabic NLP)
+kind: mailing-list
+cities: []
+countries: []
+languages:
+  - en
+url: https://groups.google.com/g/sigarab
+summary:
+  ar: القائمة البريدية العامة الرئيسية لأبحاث معالجة اللغة العربية والنماذج اللغوية العربية الكبيرة؛ تنشر دعوات للأوراق البحثية ومهام مشتركة ومعايير تقييم وفرص عمل.
+  en: "Main public list for Arabic NLP and Arabic LLM research: calls for papers, shared tasks, benchmarks, jobs."
+status: active
+activity_date: 2026-12-09
+activity_url: https://groups.google.com/g/sigarab
+activity_note: https://groups.google.com/g/sigarab (AbjadNLP 2027 CfP posted 2026-12-09)
+origin: seed
+checked: 2026-12-10

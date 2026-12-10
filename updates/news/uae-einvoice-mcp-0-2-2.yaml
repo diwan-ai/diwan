@@ -1,0 +1,14 @@
+id: uae-einvoice-mcp-0-2-2
+kind: release
+title:
+  ar: إصدار uae-einvoice-mcp v0.2.2
+  en: uae-einvoice-mcp v0.2.2
+date: 2026-10-24
+entry: uae-einvoice-mcp
+url: https://github.com/mirzaabubakr/uae-einvoice-mcp/releases/tag/v0.2.2
+summary:
+  ar: يضيف الإصدار v0.2.2 من خادم MCP للفوترة الإلكترونية الإماراتية وفق PINT AE فحوصات Schematron، والتحقق من نطاق التطبيق، وبيانات محدّثة لمتطلبات الإلزام.
+  en: UAE e-invoicing (PINT AE) MCP server v0.2.2 adds Schematron checks, scope checks and updated mandate data.
+origin: seed
+source: gh-mirzaabubakr-uae-einvoice-mcp
+checked: 2026-12-10

@@ -131,3 +131,58 @@
 - Telecom and messaging: ArabyBot MCP, Taqnyat docs MCP
 - Arabic language technology: Arabic Broad Leaderboard (ABL), Arabic LLM Benchmarks, ArabicMMLU, BALSAM, HELM Arabic, Open Arabic LLM Leaderboard (OALL), Open Universal Arabic ASR Leaderboard, 101 Billion Arabic Words Dataset, CIDAR, ClArTTS, Masader, Awesome Arabic NLP, Awesome Darija Arabic NLP Resources, awesome-arabic, Awesome-Arabic-AI, RTL PDF Arabic PDF MCP, wasl, ALLaM 7B Instruct (preview), Arabic Triplet Matryoshka V2, Command R7B Arabic, Falcon-H1-Arabic, Fanar-1-9B-Instruct, Jais model family, SILMA 9B Instruct, SILMA Embedding Matryoshka v0.1, Alfanous, Ar-PHP, CAMeL Tools, CATT (catt-tashkeel), farasapy, klaam, Maha, Mishkal, PyArabic, Python Arabic Reshaper, python-bidi, Qalsadi
 - All industries: Awesome Arabic Claude Skills, Awesome Arabic Speakers, Omran Intelligence MCP, UAE Company Registry MCP, charabia, RTLCSS, storybook-addon-rtl, tailwindcss-rtl, Arabic Word & PowerPoint (RTL), arabic-ready, Arab Agent Skills, claude-arabic-docs, claude-arabic-writing, Karem Arabic Presentation
+
+## Updates: releases and company news
+
+- 2026-12-09: [Omran Intelligence Saudi real-estate MCP server in the official registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.omranintelligence%2Fsaudi-real-estate/versions)
+- 2026-12-09: [Quran.com MCP server 1.1.90](https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions)
+- 2026-12-05: [MBZUAI IFM releases Uno-Plus speed-up adapters for K2-Horizon](https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus)
+- 2026-12-05: [NBrain releases an Arabic deterministic RAG MCP server](https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases/tag/v1.0.0)
+- 2026-12-05: [NBrain ZATCA MCP server v1.1.0](https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0)
+- 2026-12-04: [ArabyBot MCP server in the official registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.arabybot%2Farabybot/versions)
+- 2026-12-04: [Cohere Transcribe 2 open-weight speech model, with Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
+- 2026-11-26: [QCRI codebadger MCP server v0.9.1-beta (security release)](https://github.com/qcri/codebadger/releases/tag/v0.9.1-beta)
+- 2026-11-25: [claude-arabic-docs v2.0.0: Word, Google Docs and PDF](https://github.com/muhmoosa/claude-arabic-docs/releases/tag/v2.0.0)
+- 2026-11-24: [MBZUAI publishes AraCuisine, an Arabic culinary reasoning benchmark](https://huggingface.co/datasets/MBZUAI/AraCuisine)
+- 2026-11-20: [RTLPDF Arabic PDF MCP server 1.0.1](https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions)
+- 2026-11-15: [Awsel Qoyod connector 1.0.2](https://registry.modelcontextprotocol.io/v0.1/servers/app.awsel%2Fqoyod/versions)
+- 2026-11-11: [zatca-toolkit v0.1.0: first release](https://github.com/SalmanKhan957/zatca-toolkit/releases/tag/v0.1.0)
+- 2026-11-11: [Zid releases Zid AI Studio public beta](https://github.com/zidsa/ai-studio-downloads/releases/tag/v0.1.0)
+- 2026-11-10: [UAE company registry MCP server 1.0.1](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.TheCompanyAtlas%2Fuae-company/versions)
+- 2026-11-09: [Arabic copywriting agent skill v1.0.0](https://github.com/Al-mudather/arabic-copywriting/releases/tag/v1.0.0)
+- 2026-11-08: [Salla publishes its merchant MCP server to the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.salla%2Fmerchant/versions)
+- 2026-10-24: [uae-einvoice-mcp v0.2.2](https://github.com/mirzaabubakr/uae-einvoice-mcp/releases/tag/v0.2.2)
+- 2026-10-20: [MCP-Dubai v0.4.0: 29 new tools](https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.4.0)
+- 2026-10-16: [Jais Voice 1.2.0: local voice dictation and agent for macOS](https://github.com/ifm-ai/JaisVoice/releases/tag/v1.2.0)
+- 2026-10-01: [QCRI publishes AraMega-SSum for Arabic speech LLMs](https://huggingface.co/datasets/QCRI/AraMega-SSum)
+
+## Events
+
+- 2026-09-12: [Agents, Everywhere: Bots, Channels & More - AI Tinkerers Global Hackathon](https://dubai.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon) (Dubai, AE, offline)
+- 2026-10-22: [Casablanca | Claude Code Build Day](https://luma.com/claude-xxo8) (Casablanca, MA, offline)
+- 2026-10-24 to 2026-10-29: [ArabicNLP 2026 (Fourth Arabic NLP Conference)](https://arabicnlp2026.sigarab.org/) (Budapest, HU, offline)
+- 2026-11-19: [Claude As Your Co-Founder at Dubai Future Week](https://luma.com/claude-w6t1) (Dubai, AE, offline)
+- 2026-11-25: [Agents & LLMs Night Riyadh (Tabby x AI & ML Saudi Arabia)](https://luma.com/vws2f4ec) (Riyadh, SA, online)
+- 2026-12-07 to 2026-12-11: [GITEX Global 2026 (with GITEX AgentiX)](https://www.gitex.com/gitex-agentix) (Dubai, AE, offline)
+- 2026-12-12: [Dubai AI Hub - Knowledge Lab #3: AI Year-End Talks and Discussion](https://luma.com/i0iu10c6) (Dubai, AE, offline)
+- 2026-12-13: [AI Tinkerers Dubai - December Demo Day](https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day) (Dubai, AE, offline)
+- 2026-12-25: [Cairo | Claude for Everyone](https://luma.com/claude-cairo-1) (Cairo, EG, offline)
+- 2027-01-18: [AI Tinkerers Doha - Round 6](https://doha.aitinkerers.org/p/ai-tinkerers-doha-round-6) (Doha, QA, offline)
+- 2027-03-09 to 2027-03-14: [VarDial 2027 - AMIYA shared task (Arabic Modeling In Your Accent)](https://aclsigvar.org/vardial2027/shared-task) (Athens, GR, hybrid)
+- 2027-05-09 to 2027-05-14: [AbjadNLP 2027 - 3rd Workshop on NLP for Languages Using Arabic Script](https://abjadnlp.com/abjad2027.html) (Macau, MO, offline)
+
+## Communities
+
+- [AI Tinkerers Abu Dhabi](https://abu-dhabi.aitinkerers.org): Technical meetups and hackathons for generative-AI and agent builders in Abu Dhabi.
+- [AI Tinkerers Cairo](https://cairo.aitinkerers.org): Demo meetups for people building foundation-model and generative-AI products in Cairo.
+- [AI Tinkerers Casablanca](https://casablanca.aitinkerers.org): AI builder chapter in Morocco; ran the global agents hackathon locally.
+- [AI Tinkerers Doha](https://doha.aitinkerers.org): Live demos and technical deep dives by AI builders at QSTP, Doha.
+- [AI Tinkerers Dubai](https://dubai.aitinkerers.org): Builder-only live-demo meetups on LLM apps and agents; GitHub activity required to attend.
+- [AI Tinkerers Riyadh](https://riyadh.aitinkerers.org): Hands-on AI builder meetups and workshops in Riyadh, e.g. Claude Code workshops.
+- [ARBML](https://github.com/ARBML): Open-source Arabic NLP community: Masader dataset catalogue, CIDAR Arabic instruction-tuning data, tools.
+- [Claude Community Events (MENA chapters)](https://luma.com/claudecommunity): Local volunteer-run meetups and build days about Claude, Claude Code and agents; global calendar with UAE, Egypt and Morocco events.
+- [Crazy Clauders (Dubai Claude community)](https://luma.com/jetdyfyw): Self-described 'Dubai's 1st Claude Community': founders and operators sharing practical automation with Claude.
+- [Dubai AI Hub](https://luma.com/dubai-ai-hub): Builder Labs (agent hackathons, Claude Code) and Knowledge Labs (frontier papers) for Dubai AI builders.
+- [Global AI Dubai](https://www.meetup.com/global-ai-dubai/): Global AI Community chapter (Microsoft ecosystem); runs AI agents meetups and AgentCon-style days among broader AI events.
+- [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/OALL): Community leaderboard that evaluates Arabic LLMs; takes public model submissions.
+- [SIGARAB mailing list (ACL SIG on Arabic NLP)](https://groups.google.com/g/sigarab): Main public list for Arabic NLP and Arabic LLM research: calls for papers, shared tasks, benchmarks, jobs.
