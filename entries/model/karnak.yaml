@@ -1,0 +1,19 @@
+id: karnak
+type: model
+name: "Karnak"
+summary:
+  en: "Egypt's national Arabic-English LLM family (6B, 40B and a 41B thinking model) from the Applied Innovation Center of MCIT, with open weights."
+  ar: "عائلة مصر الوطنية من النماذج اللغوية الكبيرة بالعربية والإنجليزية (6B و40B ونموذج استدلال 41B)، طوّرها مركز الابتكار التطبيقي بوزارة الاتصالات وتكنولوجيا المعلومات، بأوزان متاحة."
+url: https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0
+publisher: "Applied Innovation Center (Egypt MCIT)"
+official: false
+license: "Apache-2.0"
+company: aic-egypt
+regions: [EG]
+tags: [llm, open-weights, national-model, arabic-english]
+audience: [researcher, developer]
+industries: [general, language-tech]
+tasks: [chat-assistant]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

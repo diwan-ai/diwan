@@ -2,15 +2,16 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 99.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 114.
 
 [English](CATALOG.en.md)
 
-## النماذج (12)
+## النماذج (18)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
 | [AceGPT v2](https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat) | نماذج لغوية عربية كبيرة مفتوحة من KAUST وCUHK-Shenzhen وSRIBD، بأحجام 8B و32B و70B، ولكل حجم نموذج أساسي وآخر للمحادثة. | FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD) | ✅ رسمي | MENA |
+| [Algerian NLP Collective Darija models](https://huggingface.co/algerian-nlp) | نماذج مفتوحة باللهجة الجزائرية من Algerian NLP Collective: نموذج DZAIR لترميز النصوص، وEL-ANKA للتعرّف على الكلام، وEL-HARRACHI لتحويل النص إلى كلام. | Algerian NLP Collective | ✅ رسمي | DZ |
 | [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | نموذج بالعربية والإنجليزية مدرّب على اتباع التعليمات، طوّرته SDAIA أولًا وتنشره HUMAIN حاليًا. | HUMAIN (SDAIA) | ✅ رسمي | SA |
 | [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2) | نموذج لتمثيل الجمل العربية بمتجهات، مدرّب على ثلاثيات نصية عربية للبحث الدلالي واسترجاع المعلومات. | Omartificial Intelligence Space | ✅ رسمي | MENA |
 | [BiMediX2](https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127) | نموذج طبي من MBZUAI بالعربية والإنجليزية يقرأ النصوص والصور الطبية، بأحجام من 4B إلى 70B، بترخيص للاستخدام غير التجاري. | MBZUAI | ✅ رسمي | AE |
@@ -18,10 +19,15 @@
 | [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | نماذج عربية من TII بأحجام 3B و7B و34B، مبنية على بنية Falcon-H1 الهجينة. | TII | ✅ رسمي | AE |
 | [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) | نموذج من QCRI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة بأوزان مفتوحة، ضمن مشروع Fanar القطري. | QCRI (Qatar Computing Research Institute) | ✅ رسمي | QA |
 | [Jais model family](https://huggingface.co/IFM) | عائلة نماذج Jais بالعربية والإنجليزية، تشمل إصدارات Jais-3 وJais-ASR، وينشرها IFM التابع لـ MBZUAI. | MBZUAI Institute of Foundation Models | ✅ رسمي | AE |
+| [Karnak](https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0) | عائلة مصر الوطنية من النماذج اللغوية الكبيرة بالعربية والإنجليزية (6B و40B ونموذج استدلال 41B)، طوّرها مركز الابتكار التطبيقي بوزارة الاتصالات وتكنولوجيا المعلومات، بأوزان متاحة. | Applied Innovation Center (Egypt MCIT) | مجتمعي | EG |
+| [Labess 7B Chat](https://huggingface.co/linagora/Labess-7b-chat) | نموذج محادثة مفتوح باللهجة التونسية من LINAGORA، مبني على Jais-adapted-7B-chat مع تدريب إضافي على مجموعة بيانات باللهجة التونسية. | LINAGORA | ✅ رسمي | TN |
+| [LIDstral Arabic](https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic) | أداة تصنيف سريعة تميّز العربية الفصحى ولهجاتها المختلفة واللغات الأخرى المكتوبة بالحرف العربي، من مختبر وزارة الانتقال الرقمي المغربية. | Morocco MITNRA Labs | مجتمعي | MA, MENA |
 | [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | نماذج لغوية كبيرة مفتوحة للاستخدام السريري من M42 في أبوظبي، بحجمَي 8B و70B ومبنية على Llama 3، بالإنجليزية فقط وغير جاهزة للاستخدام السريري الفعلي. | M42 | مجتمعي | AE |
+| [NAMAA Egyptian TTS](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) | نموذج مفتوح من مجتمع NAMAA يحوّل النص إلى كلام طبيعي باللهجة المصرية، مبني على Chatterbox Multilingual TTS. | NAMAA Community | ✅ رسمي | EG |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | نموذج من SILMA AI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة ومبني على Google Gemma 2. | SILMA AI | ✅ رسمي | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | نموذج من SILMA AI لتمثيل النصوص العربية بمتجهات، مبني على AraBERT للبحث الدلالي وقياس التشابه. | SILMA AI | ✅ رسمي | SA |
 | [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | نموذج استدلال مفتوح للاتصالات بحجم 27B من معهد المستقبل الرقمي في جامعة خليفة، لتشخيص مشكلات الشبكات وإصلاحها وتحليل الأعطال. | Khalifa University Digital Future Institute (KU-DFI) | مجتمعي | AE |
+| [Voxtral Mini 4B Realtime Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | نموذج يحوّل الكلام إلى نص لحظيًا بالعربية الفصحى ولهجاتها، طوّرته Mistral AI بالتعاون مع وزارة الانتقال الرقمي وإصلاح الإدارة المغربية (MTNRA). | Mistral AI | ✅ رسمي | MA, MENA |
 
 ## مجموعات البيانات (4)
 
@@ -32,7 +38,7 @@
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | مدوّنة لتحويل النص إلى كلام بالعربية الفصحى من MBZUAI، تضم نحو 12 ساعة بصوت متحدث واحد. | MBZUAI | ✅ رسمي | AE |
 | [Masader](https://github.com/ARBML/masader) | أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية. | ARBML | ✅ رسمي | MENA |
 
-## معايير التقييم ولوحات الصدارة (11)
+## معايير التقييم ولوحات الصدارة (13)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -42,11 +48,13 @@
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | معيار تقييم يضم 14,575 سؤال اختيار من متعدد بالعربية ضمن 40 مهمة، مأخوذة من اختبارات مدرسية في أنحاء العالم العربي. | MBZUAI | ✅ رسمي | MENA |
 | [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | لوحة صدارة من Inception ترتّب نماذج المحادثة العربية في مهام توليد تراعي السياق الثقافي وفق درجة 3C3H، مع لوحة أخرى لاتباع التعليمات بالعربية. | Inception | ✅ رسمي | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | معيار تقييم مجتمعي ولوحة صدارة للنماذج اللغوية الكبيرة بالعربية، يضم 78 مهمة ومجموعات اختبار محجوبة، وتستضيفه KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ رسمي | SA, MENA |
+| [DarijaMMLU](https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU) | معيار تقييم من MBZUAI-Paris يضم أسئلة اختيار من متعدد بالدارجة المغربية لاختبار النماذج اللغوية الكبيرة. | MBZUAI-Paris | ✅ رسمي | MA |
 | [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | مؤشر مفتوح من ديوان يقيّم جاهزية كبرى الشركات والحكومات في المنطقة لوكلاء الذكاء الاصطناعي، استنادًا إلى معلومات عامة مع رابط لكل نقطة. | Diwan | ✅ رسمي | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | تقييم شامل من Stanford لأداء نماذج اللغة في مهام باللغة العربية. | Stanford CRFM | ✅ رسمي | MENA |
 | [MedArabiQ](https://github.com/nyuad-cai/MedArabiQ) | معيار تقييم من جامعة نيويورك أبوظبي يضم 7 مهام طبية بالعربية، منها الاختيار من متعدد وإكمال الفراغات وأسئلة المرضى والأطباء، للاستخدام البحثي فقط. | NYU Abu Dhabi (nyuad-cai) | مجتمعي | AE |
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | لوحة صدارة مفتوحة ترتّب نماذج اللغة الكبيرة ذات الأوزان المتاحة وفق معايير تقييم عربية. | OALL | ✅ رسمي | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | لوحة صدارة ترتّب نماذج التعرّف على الكلام المفتوحة بحسب أدائها في العربية بلهجات متعددة. | Elm Company | ✅ رسمي | SA, MENA |
+| [QIMMA Arabic LLM Leaderboard](https://huggingface.co/spaces/qimma/leaderboard) | لوحة صدارة من TII للنماذج اللغوية الكبيرة بالعربية، تركّز على الجودة: تتحقق أولًا من معايير التقييم، ثم ترتّب النماذج وفق 14 معيارًا في 7 مجالات، منها البرمجة. | Technology Innovation Institute (TII) | ✅ رسمي | MENA |
 
 ## الحزم والمكتبات (19)
 
@@ -93,16 +101,21 @@
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | إضافة ومهارة وكيل لـClaude Code لإخراج العربية بصورة صحيحة، تشمل وصل الحروف والكتابة من اليمين إلى اليسار والنصوص ثنائية الاتجاه والخطوط، في الويب وPDF وWord والرسوم البيانية. | jubyuhanna-create | مجتمعي | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | إضافة رسمية من Salla لـClaude Code وCursor وCodex وGemini CLI، تضم 29 مهارة لبناء تطبيقات Salla وقوالبها وإشعارات الويب. | Salla | ✅ رسمي | SA |
 
-## خوادم MCP (27)
+## خوادم MCP (33)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [Al-Taswia Iraqi Law Research MCP](https://www.al-taswia.com/ai-tools/) | خادم MCP للقراءة فقط من مكتب المحاماة Al-Taswia في بغداد، يبحث في مقالاته المنشورة عن القانون العراقي؛ يقدّم معلومات عامة وليست استشارات قانونية. | Al-Taswia Legal Services | ✅ رسمي | IQ |
+| [algeria-mcp](https://github.com/syscli/algeria-mcp) | خادم MCP محلي يضم بيانات 69 ولاية و1,541 بلدية في الجزائر من الجريدة الرسمية، مع البحث بالإحداثيات الجغرافية والتحقق من صيغ البيانات الجزائرية. | SYSCLI | مجتمعي | DZ |
 | [ArabyBot MCP](https://arabybot.com/claude-chatgpt?lang=en) | خادم MCP رسمي عن بُعد من ArabyBot، يتيح إدارة روبوتات المحادثة على WhatsApp وInstagram وMessenger والرسائل الجماعية والمتجر والإعلانات من مساعد الذكاء الاصطناعي. | ArabyBot | ✅ رسمي | EG, SA, AE |
+| [Authentica docs MCP](https://docs.authentica.sa/mcp) | خادم MCP رسمي من Authentica يتيح للوكلاء البحث في وثائق واجهة برمجة التطبيقات (API) عن رموز التحقق لمرة واحدة عبر الرسائل النصية أو WhatsApp أو البريد الإلكتروني، والتحقق بالوجه والصوت. | Authentica | ✅ رسمي | SA |
 | [Awsel Qoyod connector](https://awsel.app/qoyod/) | موصّل MCP مدفوع عن بُعد من طرف ثالث لنظام Qoyod المحاسبي، يوفّر 27 أداة لتحويل الفواتير المرسلة في المحادثة إلى مسودات في Qoyod، مع مصادقة OAuth والموافقة. | Awsel | مجتمعي | SA |
 | [datasaudi-mcp](https://github.com/mohsinmshabbir/datasaudi-mcp) | خادم MCP مجتمعي لا يتطلب مفتاح وصول، يتيح 277 مجموعة بيانات رسمية للهيئة العامة للإحصاء من DataSaudi عن الناتج المحلي الإجمالي والتضخم والتجارة والسكان والأسعار، بالعربية أو الإنجليزية. | mohsinmshabbir | مجتمعي | SA |
 | [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | خادم MCP مجتمعي للبحث في الأحاديث النبوية على Dorar.net، يوفّر الأسانيد والتخريج والشروح وأحكام العلماء بالعربية والإنجليزية. | ibnsaleem29 | مجتمعي | MENA |
+| [kwtSMS MCP](https://mcp.kwtsms.com/) | خادم MCP رسمي من kwtSMS يتيح لمساعدي الذكاء الاصطناعي إرسال رسائل نصية في الكويت والتحقق من الرصيد ومعرّفات المرسِل والتغطية؛ يعمل بوضع الاختبار افتراضيًا ويتطلب حساب kwtSMS. | kwtSMS | ✅ رسمي | KW |
 | [Lean documentation MCP](https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp) | خادم MCP رسمي لوثائق Lean Technologies، يتيح لوكلاء البرمجة البحث في أدلة Lean للخدمات المصرفية المفتوحة والمدفوعات ومرجع واجهة برمجة التطبيقات (API). | Lean Technologies | ✅ رسمي | AE, SA |
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | خادم MCP مجتمعي لواجهات برمجة التطبيقات (API) العامة في دبي والإمارات: العقارات، والنقل، والإحصاءات، والتعليم، والصحة. | mahdi-salmanzade | مجتمعي | AE |
+| [Morocco communes](https://communes.pages.dev) | بيانات مفتوحة عن 1,503 جماعة في المغرب، تشمل رموز HCP وتعدادَي 2014 و2024 والحدود، مع واجهة برمجة التطبيقات (API) عبر HTTP وخادم MCP عن بُعد. | zkousama | مجتمعي | MA |
 | [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | خادم MCP مجتمعي لواجهة برمجة التطبيقات (API) للمدفوعات في MyFatoorah، يدعم وسائل الدفع والفواتير وحالة الدفع واسترداد المبالغ، مع البدء ببيئة تجريبية. | kuwaitdevs | مجتمعي | KW, SA, AE, QA, BH, OM |
 | [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | خادم MCP من NBrain للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية بمرحلتيها 1 و2، وللفوترة الإلكترونية في الإمارات. | NBrain | مجتمعي | SA, AE |
 | [Omran Intelligence MCP](https://omranintelligence.com/ai/) | خادم MCP رسمي مجاني للقراءة فقط من Omran Intelligence، يوفّر أسعار بيع العقارات وإيجاراتها والمشاريع وتقييمات الصناديق في السعودية حسب الحي، مع المصادر. | Omran Intelligence | ✅ رسمي | SA |
@@ -119,6 +132,7 @@
 | [UAE Company Registry MCP](https://github.com/TheCompanyAtlas/uae-company-mcp) | خادم MCP عن بُعد من The Company Atlas، يتيح البحث عن الشركات المرخّصة تجاريًا في الإمارات بالاسم العربي أو الإنجليزي والإمارة والشكل القانوني والحالة. | The Company Atlas | ✅ رسمي | AE |
 | [uae-einvoice-mcp](https://github.com/mirzaabubakr/uae-einvoice-mcp) | خادم MCP مجتمعي للفوترة الإلكترونية في الإمارات وفق PINT AE، يوفّر فحص TRN/TIN وقائمة تحقق من 51 حقلًا وقوالب أولية بصيغة UBL XML والتحقق باستخدام Schematron. | mirzaabubakr | مجتمعي | AE |
 | [UsefulAPI Daftra MCP server](https://usefulapi.io/daftra/) | خادم MCP مستضاف من طرف ثالث لنظام Daftra المحاسبي، يتيح قراءة بيانات العملاء والفواتير والمصروفات والمورّدين وإنشاء الفواتير والمصروفات. | UsefulAPI | مجتمعي | SA, EG |
+| [Wadifa Info MCP](https://www.wadifa-info.com/en/api) | خادم MCP مجاني من Wadifa Info لوظائف القطاع العام المغربي، يعرض مباريات التوظيف المتاحة والاختبارات السابقة ورواتب الوظيفة العمومية والعطلات، بالعربية والفرنسية. | Wadifa Info | ✅ رسمي | MA |
 | [Wafeq MCP server](https://docs.wafeq.com/accounting/mcp) | خادم MCP رسمي عن بُعد من Wafeq، يوفّر 122 أداة للقراءة و158 أداة للكتابة للفواتير وفواتير المشتريات وجهات الاتصال والتقارير، مع مصادقة OAuth وخطوات للموافقة. | Wafeq | ✅ رسمي | SA, AE |
 | [wasl](https://github.com/Moshe-ship/wasl) | خادم MCP عربي مجتمعي لمواقيت الصلاة، والقرآن، والحديث، والترجمة، واللهجات. | Moshe-ship | مجتمعي | MENA |
 | [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | خادم MCP مجتمعي للفوترة الإلكترونية وفق متطلبات ZATCA في السعودية، يتيح لوكلاء الذكاء الاصطناعي إنشاء فواتير متوافقة معها. | DoubleH10 | مجتمعي | SA |
@@ -133,10 +147,11 @@
 | [Quran Foundation API](https://api-docs.quran.foundation) | واجهات برمجة التطبيقات (API) الرسمية من Quran.com لنص القرآن الكريم وترجمات معانيه والتفسير والتلاوات، إلى جانب واجهات المستخدمين. تتطلب تسجيل تطبيق مجاني للمطورين. | Quran Foundation | ✅ رسمي | MENA |
 | [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | واجهة API رسمية مستقلة من Wafeq للمرحلة الثانية من الفوترة الإلكترونية (ZATCA): الإبلاغ عن الفواتير واعتمادها بصيغة PDF/A-3، دون نظام Wafeq المحاسبي. | Wafeq | ✅ رسمي | SA |
 
-## أدلة وأُطر (6)
+## أدلة وأُطر (7)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
+| [DHA Policy for Artificial Intelligence in Healthcare](https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf) | سياسة هيئة الصحة بدبي (2021) للمنشآت المرخّصة ومطوّري الذكاء الاصطناعي وشركات التأمين التي تطوّر الذكاء الاصطناعي أو تستخدمه في الرعاية الصحية بدبي. | Dubai Health Authority | ✅ رسمي | AE |
 | [National Artificial Intelligence Strategy for Qatar](https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf) | استراتيجية قطر الوطنية للذكاء الاصطناعي لعام 2019، أعدّها QCRI، وتضم 6 ركائز تشمل المواهب والبيانات والأعمال والأخلاقيات، مع توصيات. | Qatar Computing Research Institute (QCRI) | ✅ رسمي | QA |
 | [SDAIA AI Adoption Framework](https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf) | إطار سدايا لعام 2025 لمساعدة الجهات الحكومية والخاصة في السعودية على تبنّي الذكاء الاصطناعي، يشمل التوجهات والممكّنات والنتائج. | Saudi Data and AI Authority (SDAIA) | ✅ رسمي | SA |
 | [SDAIA AI Ethics Principles](https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf) | مبادئ أخلاقيات الذكاء الاصطناعي من سدايا، إصدار 2025: 7 مبادئ وضوابط لكل من يطوّر أنظمة الذكاء الاصطناعي أو ينشرها أو يستخدمها في السعودية. | Saudi Data and AI Authority (SDAIA) | ✅ رسمي | SA |

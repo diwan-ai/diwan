@@ -1,0 +1,19 @@
+id: namaa-egyptian-tts
+type: model
+name: "NAMAA Egyptian TTS"
+summary:
+  en: "An open text-to-speech model for natural Egyptian Arabic speech from the NAMAA community, built on Chatterbox Multilingual TTS."
+  ar: "نموذج مفتوح من مجتمع NAMAA يحوّل النص إلى كلام طبيعي باللهجة المصرية، مبني على Chatterbox Multilingual TTS."
+url: https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS
+publisher: "NAMAA Community"
+official: true
+official_evidence: https://huggingface.co/NAMAA-Space
+license: "MIT"
+regions: [EG]
+tags: [tts, speech, egyptian, dialect, building-block]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [speech]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

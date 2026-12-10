@@ -1,0 +1,18 @@
+id: lidstral-arabic
+type: model
+name: "LIDstral Arabic"
+summary:
+  en: "A fast classifier that tells Modern Standard Arabic, each Arabic dialect and other Arabic-script languages apart, from Morocco's digital ministry lab."
+  ar: "أداة تصنيف سريعة تميّز العربية الفصحى ولهجاتها المختلفة واللغات الأخرى المكتوبة بالحرف العربي، من مختبر وزارة الانتقال الرقمي المغربية."
+url: https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic
+publisher: "Morocco MITNRA Labs"
+official: false
+license: "Apache-2.0"
+regions: [MA, MENA]
+tags: [dialect-identification, language-identification, fasttext, building-block]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [analyze-arabic-text]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

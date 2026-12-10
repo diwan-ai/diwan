@@ -1,0 +1,19 @@
+id: authentica-docs-mcp
+type: mcp-server
+name: "Authentica docs MCP"
+summary:
+  en: "Authentica's official docs MCP server: agents search its API docs for OTP by SMS, WhatsApp or email, and for face and voice verification."
+  ar: "خادم MCP رسمي من Authentica يتيح للوكلاء البحث في وثائق واجهة برمجة التطبيقات (API) عن رموز التحقق لمرة واحدة عبر الرسائل النصية أو WhatsApp أو البريد الإلكتروني، والتحقق بالوجه والصوت."
+url: https://docs.authentica.sa/mcp
+publisher: "Authentica"
+official: true
+official_evidence: https://docs.authentica.sa/llms.txt
+company: authentica
+regions: [SA]
+tags: [otp, sms, whatsapp, docs-mcp]
+audience: [developer]
+industries: [telecom]
+tasks: [customer-messaging]
+works_with: [any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

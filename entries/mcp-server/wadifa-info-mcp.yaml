@@ -1,0 +1,23 @@
+id: wadifa-info-mcp
+type: mcp-server
+name: "Wadifa Info MCP"
+summary:
+  en: "Wadifa Info's free MCP server for Moroccan public-sector jobs: open exams, past papers, civil-service pay and holidays, in French and Arabic."
+  ar: "خادم MCP مجاني من Wadifa Info لوظائف القطاع العام المغربي، يعرض مباريات التوظيف المتاحة والاختبارات السابقة ورواتب الوظيفة العمومية والعطلات، بالعربية والفرنسية."
+summary_plain:
+  en: "Lets your AI assistant find open Moroccan government job exams, pay scales and public holidays."
+  ar: "يتيح لمساعدك بالذكاء الاصطناعي البحث عن مباريات التوظيف الحكومية المتاحة في المغرب، وسلالم الرواتب والعطلات الرسمية."
+url: https://www.wadifa-info.com/en/api
+publisher: "Wadifa Info"
+official: true
+official_evidence: https://www.wadifa-info.com/en/api
+license: "CC-BY-4.0 (data)"
+company: wadifa-info
+regions: [MA]
+tags: [jobs, government, open-data, remote-mcp]
+audience: [business, developer]
+industries: [government]
+tasks: [open-data]
+works_with: [claude, chatgpt, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

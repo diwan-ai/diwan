@@ -1,0 +1,22 @@
+id: morocco-communes
+type: mcp-server
+name: "Morocco communes"
+summary:
+  en: "Open data on Morocco's 1,503 communes (HCP codes, 2014 and 2024 census, boundaries) with an HTTP API and a remote MCP server."
+  ar: "بيانات مفتوحة عن 1,503 جماعة في المغرب، تشمل رموز HCP وتعدادَي 2014 و2024 والحدود، مع واجهة برمجة التطبيقات (API) عبر HTTP وخادم MCP عن بُعد."
+summary_plain:
+  en: "Lets your AI assistant answer questions about any Moroccan commune: population, codes and borders."
+  ar: "يتيح لمساعدك بالذكاء الاصطناعي الإجابة عن أسئلة حول أي جماعة مغربية، بما يشمل السكان والرموز والحدود."
+url: https://communes.pages.dev
+repo: zkousama/morocco-communes
+publisher: "zkousama"
+official: false
+license: "MIT (code); CC BY 4.0 and ODbL (data)"
+regions: [MA]
+tags: [open-data, census, geo, remote-mcp]
+audience: [business, developer]
+industries: [government]
+tasks: [open-data]
+works_with: [any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10

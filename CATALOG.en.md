@@ -1,14 +1,15 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 99.
+> Generated from `entries/`. Do not edit by hand. Entries: 114.
 
 [العربية](CATALOG.md)
 
-## Models (12)
+## Models (18)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
 | [AceGPT v2](https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat) | Open Arabic LLMs in 8B, 32B and 70B sizes, each with a base and a chat model, from KAUST, CUHK-Shenzhen and SRIBD. | FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD) | ✅ Official | MENA |
+| [Algerian NLP Collective Darija models](https://huggingface.co/algerian-nlp) | Open models for Algerian Darija from the Algerian NLP Collective: the DZAIR text encoder, EL-ANKA speech recognition and EL-HARRACHI text-to-speech. | Algerian NLP Collective | ✅ Official | DZ |
 | [ALLaM 7B Instruct (preview)](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) | An Arabic-English instruction model first built by SDAIA and now published by HUMAIN. | HUMAIN (SDAIA) | ✅ Official | SA |
 | [Arabic Triplet Matryoshka V2](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2) | An Arabic sentence embedding model trained on Arabic triplets, for semantic search and retrieval. | Omartificial Intelligence Space | ✅ Official | MENA |
 | [BiMediX2](https://huggingface.co/collections/MBZUAI/bimedix2-675ee7528464dfd03f746127) | MBZUAI's Arabic-English medical model that reads text and medical images, in sizes from 4B to 70B. Non-commercial licence. | MBZUAI | ✅ Official | AE |
@@ -16,10 +17,15 @@
 | [Falcon-H1-Arabic](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) | Arabic models from TII in 3B, 7B and 34B sizes, built on the hybrid Falcon-H1 design. | TII | ✅ Official | AE |
 | [Fanar-1-9B-Instruct](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) | A 9B Arabic-English instruction model from QCRI, part of Qatar's Fanar project, with open weights. | QCRI (Qatar Computing Research Institute) | ✅ Official | QA |
 | [Jais model family](https://huggingface.co/IFM) | The Jais family of Arabic-English models, including Jais-3 builds and Jais-ASR, published by MBZUAI's IFM. | MBZUAI Institute of Foundation Models | ✅ Official | AE |
+| [Karnak](https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0) | Egypt's national Arabic-English LLM family (6B, 40B and a 41B thinking model) from the Applied Innovation Center of MCIT, with open weights. | Applied Innovation Center (Egypt MCIT) | Community | EG |
+| [Labess 7B Chat](https://huggingface.co/linagora/Labess-7b-chat) | An open chat model for Tunisian Derja from LINAGORA, trained further from Jais-adapted-7B-chat on a Tunisian Derja dataset. | LINAGORA | ✅ Official | TN |
+| [LIDstral Arabic](https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic) | A fast classifier that tells Modern Standard Arabic, each Arabic dialect and other Arabic-script languages apart, from Morocco's digital ministry lab. | Morocco MITNRA Labs | Community | MA, MENA |
 | [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use. | M42 | Community | AE |
+| [NAMAA Egyptian TTS](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) | An open text-to-speech model for natural Egyptian Arabic speech from the NAMAA community, built on Chatterbox Multilingual TTS. | NAMAA Community | ✅ Official | EG |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2. | SILMA AI | ✅ Official | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity. | SILMA AI | ✅ Official | SA |
 | [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | An open 27B telecom reasoning model from Khalifa University's Digital Future Institute, for network troubleshooting and fault analysis. | Khalifa University Digital Future Institute (KU-DFI) | Community | AE |
+| [Voxtral Mini 4B Realtime Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | A streaming speech-to-text model for Modern Standard Arabic and Arabic dialects, made by Mistral AI with Morocco's digital ministry (MTNRA). | Mistral AI | ✅ Official | MA, MENA |
 
 ## Datasets (4)
 
@@ -30,7 +36,7 @@
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | A Classical Arabic text-to-speech corpus: about 12 hours from one male speaker, from MBZUAI. | MBZUAI | ✅ Official | AE |
 | [Masader](https://github.com/ARBML/masader) | The largest public catalogue of Arabic NLP and speech datasets: 500+ datasets, each described with 25+ attributes. | ARBML | ✅ Official | MENA |
 
-## Benchmarks and leaderboards (11)
+## Benchmarks and leaderboards (13)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -40,11 +46,13 @@
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | A benchmark of 14,575 Arabic multiple-choice questions in 40 tasks, taken from school exams across the Arab world. | MBZUAI | ✅ Official | MENA |
 | [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | Inception's leaderboard that ranks Arabic chat models on culturally relevant generative tasks with the 3C3H score, plus an Arabic instruction-following board. | Inception | ✅ Official | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | A community benchmark and leaderboard for Arabic LLMs with 78 tasks and blind test sets, hosted by KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ Official | SA, MENA |
+| [DarijaMMLU](https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU) | A benchmark of multiple-choice questions in Moroccan Darija for testing LLMs, from MBZUAI-Paris. | MBZUAI-Paris | ✅ Official | MA |
 | [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | Diwan's open index that scores how ready big MENA companies and governments are for AI agents, from public facts with a link for every point. | Diwan | ✅ Official | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | Stanford's holistic evaluation of language models on Arabic tasks. | Stanford CRFM | ✅ Official | MENA |
 | [MedArabiQ](https://github.com/nyuad-cai/MedArabiQ) | A benchmark of seven Arabic medical tasks (multiple choice, fill-in-the-blank, patient-doctor questions) from NYU Abu Dhabi. Research use only. | NYU Abu Dhabi (nyuad-cai) | Community | AE |
 | [Open Arabic LLM Leaderboard (OALL)](https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard) | An open leaderboard that ranks open-weight LLMs on Arabic benchmarks. | OALL | ✅ Official | MENA |
 | [Open Universal Arabic ASR Leaderboard](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) | A leaderboard that ranks open speech recognition models on Arabic in many dialects. | Elm Company | ✅ Official | SA, MENA |
+| [QIMMA Arabic LLM Leaderboard](https://huggingface.co/spaces/qimma/leaderboard) | TII's quality-first Arabic LLM leaderboard: it checks the benchmarks first, then ranks models on 14 benchmarks in 7 domains, including code. | Technology Innovation Institute (TII) | ✅ Official | MENA |
 
 ## Packages and libraries (19)
 
@@ -91,16 +99,21 @@
 | [arabic-ready](https://github.com/jubyuhanna-create/arabic-ready) | A Claude Code plugin and skill for correct Arabic output: letter shaping, RTL, bidi and fonts in web, PDF, Word and charts. | jubyuhanna-create | Community | GLOBAL |
 | [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) | Salla's official plugin for Claude Code, Cursor, Codex and Gemini CLI: 29 skills for building Salla apps, themes and webhooks. | Salla | ✅ Official | SA |
 
-## MCP servers (27)
+## MCP servers (33)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [Al-Taswia Iraqi Law Research MCP](https://www.al-taswia.com/ai-tools/) | A read-only MCP server from the Baghdad law firm Al-Taswia that searches its published articles on Iraqi law. General information, not legal advice. | Al-Taswia Legal Services | ✅ Official | IQ |
+| [algeria-mcp](https://github.com/syscli/algeria-mcp) | A local MCP server with Algeria's 69 wilayas and 1,541 communes from the Journal officiel, GPS lookups and checks for Algerian formats. | SYSCLI | Community | DZ |
 | [ArabyBot MCP](https://arabybot.com/claude-chatgpt?lang=en) | ArabyBot's official remote MCP server: run WhatsApp, Instagram and Messenger chatbots, broadcasts, store and ads from your AI assistant. | ArabyBot | ✅ Official | EG, SA, AE |
+| [Authentica docs MCP](https://docs.authentica.sa/mcp) | Authentica's official docs MCP server: agents search its API docs for OTP by SMS, WhatsApp or email, and for face and voice verification. | Authentica | ✅ Official | SA |
 | [Awsel Qoyod connector](https://awsel.app/qoyod/) | A paid third-party remote MCP connector for Qoyod accounting: 27 tools that turn chat invoices into Qoyod drafts, with OAuth and approval. | Awsel | Community | SA |
 | [datasaudi-mcp](https://github.com/mohsinmshabbir/datasaudi-mcp) | A keyless community MCP server for 277 official GASTAT datasets from DataSaudi: GDP, inflation, trade, population and prices, in English or Arabic. | mohsinmshabbir | Community | SA |
 | [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | A community MCP server that searches hadith on Dorar.net: isnad, takhrij, sharh and scholar grading, in Arabic and English. | ibnsaleem29 | Community | MENA |
+| [kwtSMS MCP](https://mcp.kwtsms.com/) | kwtSMS's official MCP server: AI assistants send SMS in Kuwait and check balance, Sender IDs and coverage. Test mode by default; needs a kwtSMS account. | kwtSMS | ✅ Official | KW |
 | [Lean documentation MCP](https://docs.leantech.me/docs/use-lean-docs-with-ai-and-mcp) | Lean Technologies' official docs MCP server: lets coding agents search Lean's open banking and payments guides and API reference. | Lean Technologies | ✅ Official | AE, SA |
 | [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | A community MCP server for Dubai and UAE public APIs: real estate, transport, statistics, education and health. | mahdi-salmanzade | Community | AE |
+| [Morocco communes](https://communes.pages.dev) | Open data on Morocco's 1,503 communes (HCP codes, 2014 and 2024 census, boundaries) with an HTTP API and a remote MCP server. | zkousama | Community | MA |
 | [MyFatoorah MCP](https://github.com/kuwaitdevs/myfatoorah-mcp) | A community MCP server for the MyFatoorah payments API: payment methods, invoices, payment status and refunds, sandbox first. | kuwaitdevs | Community | KW, SA, AE, QA, BH, OM |
 | [NBrain ZATCA MCP](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | An MCP server by NBrain for Saudi ZATCA e-invoicing (Phase 1 and 2) and UAE e-invoicing. | NBrain | Community | SA, AE |
 | [Omran Intelligence MCP](https://omranintelligence.com/ai/) | Free, read-only official MCP server of Omran Intelligence: Saudi property sale prices, rents, projects and fund valuations by district, with sources. | Omran Intelligence | ✅ Official | SA |
@@ -117,6 +130,7 @@
 | [UAE Company Registry MCP](https://github.com/TheCompanyAtlas/uae-company-mcp) | Remote MCP server by The Company Atlas: search UAE trade-licence companies by English or Arabic name, emirate, legal type and status. | The Company Atlas | ✅ Official | AE |
 | [uae-einvoice-mcp](https://github.com/mirzaabubakr/uae-einvoice-mcp) | A community MCP server for UAE e-invoicing (PINT AE): TRN/TIN checks, the 51-field checklist, UBL XML stubs and Schematron validation. | mirzaabubakr | Community | AE |
 | [UsefulAPI Daftra MCP server](https://usefulapi.io/daftra/) | A hosted third-party MCP server for Daftra accounting: read clients, invoices, expenses and suppliers, and create invoices and expenses. | UsefulAPI | Community | SA, EG |
+| [Wadifa Info MCP](https://www.wadifa-info.com/en/api) | Wadifa Info's free MCP server for Moroccan public-sector jobs: open exams, past papers, civil-service pay and holidays, in French and Arabic. | Wadifa Info | ✅ Official | MA |
 | [Wafeq MCP server](https://docs.wafeq.com/accounting/mcp) | Wafeq's official remote MCP server: 122 read and 158 write tools for invoices, bills, contacts and reports, with OAuth and approval steps. | Wafeq | ✅ Official | SA, AE |
 | [wasl](https://github.com/Moshe-ship/wasl) | A community Arabic MCP server: prayer times, Quran, Hadith, translation and dialects. | Moshe-ship | Community | MENA |
 | [zatca-mcp](https://github.com/DoubleH10/zatca-mcp) | A community MCP server for Saudi ZATCA e-invoicing, so AI agents can make compliant invoices. | DoubleH10 | Community | SA |
@@ -131,10 +145,11 @@
 | [Quran Foundation API](https://api-docs.quran.foundation) | Official Quran.com APIs: Quran text, translations, tafsir and recitations, plus user APIs. Needs a free developer app. | Quran Foundation | ✅ Official | MENA |
 | [Wafeq ZATCA E-invoicing API](https://docs.wafeq.com/zatca) | Wafeq's official standalone API for Saudi ZATCA Phase 2: report and clear e-invoices, with PDF/A-3 output, without using Wafeq accounting. | Wafeq | ✅ Official | SA |
 
-## Guides and frameworks (6)
+## Guides and frameworks (7)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
+| [DHA Policy for Artificial Intelligence in Healthcare](https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf) | Dubai Health Authority's policy (2021) for licensed facilities, AI developers and insurers that build or use AI in healthcare in Dubai. | Dubai Health Authority | ✅ Official | AE |
 | [National Artificial Intelligence Strategy for Qatar](https://qcai.qcri.org/media/2022/12/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf) | Qatar's national AI strategy (2019), written by QCRI: six pillars, from talent and data to business and ethics, with recommendations. | Qatar Computing Research Institute (QCRI) | ✅ Official | QA |
 | [SDAIA AI Adoption Framework](https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf) | SDAIA's 2025 framework to help government and private entities in Saudi Arabia adopt AI, with directions, enablers and outcomes. | Saudi Data and AI Authority (SDAIA) | ✅ Official | SA |
 | [SDAIA AI Ethics Principles](https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf) | SDAIA's AI Ethics Principles (2025 edition): seven principles and controls for anyone who builds, deploys or uses AI systems in Saudi Arabia. | Saudi Data and AI Authority (SDAIA) | ✅ Official | SA |

@@ -1,0 +1,20 @@
+id: darijammlu
+type: benchmark
+name: "DarijaMMLU"
+summary:
+  en: "A benchmark of multiple-choice questions in Moroccan Darija for testing LLMs, from MBZUAI-Paris."
+  ar: "معيار تقييم من MBZUAI-Paris يضم أسئلة اختيار من متعدد بالدارجة المغربية لاختبار النماذج اللغوية الكبيرة."
+url: https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU
+publisher: "MBZUAI-Paris"
+official: true
+official_evidence: https://huggingface.co/MBZUAI-Paris
+license: "MIT"
+company: mbzuai
+regions: [MA]
+tags: [evaluation, dialect, moroccan, llm]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

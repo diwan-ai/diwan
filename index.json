@@ -1,5 +1,5 @@
 {
-  "count": 99,
+  "count": 114,
   "entries": [
     {
       "id": "aladhan-api",
@@ -331,6 +331,44 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "darijammlu",
+      "type": "benchmark",
+      "name": "DarijaMMLU",
+      "summary": {
+        "en": "A benchmark of multiple-choice questions in Moroccan Darija for testing LLMs, from MBZUAI-Paris.",
+        "ar": "معيار تقييم من MBZUAI-Paris يضم أسئلة اختيار من متعدد بالدارجة المغربية لاختبار النماذج اللغوية الكبيرة."
+      },
+      "url": "https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU",
+      "publisher": "MBZUAI-Paris",
+      "official": true,
+      "official_evidence": "https://huggingface.co/MBZUAI-Paris",
+      "license": "MIT",
+      "company": "mbzuai",
+      "regions": [
+        "MA"
+      ],
+      "tags": [
+        "evaluation",
+        "dialect",
+        "moroccan",
+        "llm"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "diwan-agent-ready-index",
       "type": "benchmark",
       "name": "Diwan Agent-Ready Index",
@@ -510,6 +548,39 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "qimma-leaderboard",
+      "type": "benchmark",
+      "name": "QIMMA Arabic LLM Leaderboard",
+      "summary": {
+        "en": "TII's quality-first Arabic LLM leaderboard: it checks the benchmarks first, then ranks models on 14 benchmarks in 7 domains, including code.",
+        "ar": "لوحة صدارة من TII للنماذج اللغوية الكبيرة بالعربية، تركّز على الجودة: تتحقق أولًا من معايير التقييم، ثم ترتّب النماذج وفق 14 معيارًا في 7 مجالات، منها البرمجة."
+      },
+      "url": "https://huggingface.co/spaces/qimma/leaderboard",
+      "publisher": "Technology Innovation Institute (TII)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard",
+      "company": "tii",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "leaderboard",
+        "llm",
+        "evaluation"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "101-billion-arabic-words",
       "type": "dataset",
       "name": "101 Billion Arabic Words Dataset",
@@ -654,6 +725,45 @@
         "train-models"
       ],
       "company": "arbml",
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "dha-ai-healthcare-policy",
+      "type": "guide",
+      "name": "DHA Policy for Artificial Intelligence in Healthcare",
+      "summary": {
+        "en": "Dubai Health Authority's policy (2021) for licensed facilities, AI developers and insurers that build or use AI in healthcare in Dubai.",
+        "ar": "سياسة هيئة الصحة بدبي (2021) للمنشآت المرخّصة ومطوّري الذكاء الاصطناعي وشركات التأمين التي تطوّر الذكاء الاصطناعي أو تستخدمه في الرعاية الصحية بدبي."
+      },
+      "summary_plain": {
+        "en": "Dubai's health rules for anyone who builds or uses AI with patient data in the emirate.",
+        "ar": "قواعد دبي الصحية لكل من يطوّر الذكاء الاصطناعي أو يستخدمه للتعامل مع بيانات المرضى في الإمارة."
+      },
+      "url": "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf",
+      "publisher": "Dubai Health Authority",
+      "official": true,
+      "official_evidence": "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf",
+      "company": "dha",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "health",
+        "policy",
+        "governance",
+        "responsible-ai"
+      ],
+      "audience": [
+        "leader"
+      ],
+      "industries": [
+        "health",
+        "government"
+      ],
+      "tasks": [
+        "plan-ai-adoption"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -1098,6 +1208,90 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "al-taswia-iraqi-law-mcp",
+      "type": "mcp-server",
+      "name": "Al-Taswia Iraqi Law Research MCP",
+      "summary": {
+        "en": "A read-only MCP server from the Baghdad law firm Al-Taswia that searches its published articles on Iraqi law. General information, not legal advice.",
+        "ar": "خادم MCP للقراءة فقط من مكتب المحاماة Al-Taswia في بغداد، يبحث في مقالاته المنشورة عن القانون العراقي؛ يقدّم معلومات عامة وليست استشارات قانونية."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant look up Iraqi law topics in a Baghdad law firm's published articles.",
+        "ar": "يتيح لمساعدك بالذكاء الاصطناعي البحث عن موضوعات القانون العراقي في مقالات منشورة لمكتب محاماة في بغداد."
+      },
+      "url": "https://www.al-taswia.com/ai-tools/",
+      "publisher": "Al-Taswia Legal Services",
+      "official": true,
+      "official_evidence": "https://www.al-taswia.com/ai-tools/",
+      "company": "al-taswia",
+      "regions": [
+        "IQ"
+      ],
+      "tags": [
+        "law",
+        "legal",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "find-resources"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "algeria-mcp",
+      "type": "mcp-server",
+      "name": "algeria-mcp",
+      "summary": {
+        "en": "A local MCP server with Algeria's 69 wilayas and 1,541 communes from the Journal officiel, GPS lookups and checks for Algerian formats.",
+        "ar": "خادم MCP محلي يضم بيانات 69 ولاية و1,541 بلدية في الجزائر من الجريدة الرسمية، مع البحث بالإحداثيات الجغرافية والتحقق من صيغ البيانات الجزائرية."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant tell which Algerian wilaya or commune a place is in, and check phone and bank numbers.",
+        "ar": "يتيح لمساعدك بالذكاء الاصطناعي تحديد الولاية أو البلدية التي يتبع لها مكان في الجزائر، والتحقق من أرقام الهواتف والحسابات البنكية."
+      },
+      "url": "https://github.com/syscli/algeria-mcp",
+      "repo": "syscli/algeria-mcp",
+      "publisher": "SYSCLI",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "DZ"
+      ],
+      "tags": [
+        "open-data",
+        "geo",
+        "government",
+        "mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "arabybot-mcp",
       "type": "mcp-server",
       "name": "ArabyBot MCP",
@@ -1137,6 +1331,43 @@
       "works_with": [
         "claude",
         "chatgpt"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "authentica-docs-mcp",
+      "type": "mcp-server",
+      "name": "Authentica docs MCP",
+      "summary": {
+        "en": "Authentica's official docs MCP server: agents search its API docs for OTP by SMS, WhatsApp or email, and for face and voice verification.",
+        "ar": "خادم MCP رسمي من Authentica يتيح للوكلاء البحث في وثائق واجهة برمجة التطبيقات (API) عن رموز التحقق لمرة واحدة عبر الرسائل النصية أو WhatsApp أو البريد الإلكتروني، والتحقق بالوجه والصوت."
+      },
+      "url": "https://docs.authentica.sa/mcp",
+      "publisher": "Authentica",
+      "official": true,
+      "official_evidence": "https://docs.authentica.sa/llms.txt",
+      "company": "authentica",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "otp",
+        "sms",
+        "whatsapp",
+        "docs-mcp"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "telecom"
+      ],
+      "tasks": [
+        "customer-messaging"
+      ],
+      "works_with": [
+        "any-mcp-client"
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
@@ -1266,6 +1497,51 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "kwtsms-mcp",
+      "type": "mcp-server",
+      "name": "kwtSMS MCP",
+      "summary": {
+        "en": "kwtSMS's official MCP server: AI assistants send SMS in Kuwait and check balance, Sender IDs and coverage. Test mode by default; needs a kwtSMS account.",
+        "ar": "خادم MCP رسمي من kwtSMS يتيح لمساعدي الذكاء الاصطناعي إرسال رسائل نصية في الكويت والتحقق من الرصيد ومعرّفات المرسِل والتغطية؛ يعمل بوضع الاختبار افتراضيًا ويتطلب حساب kwtSMS."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant send text messages from your kwtSMS account and check your balance.",
+        "ar": "يتيح لمساعدك بالذكاء الاصطناعي إرسال رسائل نصية من حسابك في kwtSMS والتحقق من رصيدك."
+      },
+      "url": "https://mcp.kwtsms.com/",
+      "repo": "kwtsms/kwtsms-mcp",
+      "publisher": "kwtSMS",
+      "official": true,
+      "official_evidence": "https://mcp.kwtsms.com/",
+      "license": "MIT",
+      "company": "kwtsms",
+      "regions": [
+        "KW"
+      ],
+      "tags": [
+        "sms",
+        "messaging",
+        "mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "telecom"
+      ],
+      "tasks": [
+        "customer-messaging"
+      ],
+      "works_with": [
+        "claude",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "lean-docs-mcp",
       "type": "mcp-server",
       "name": "Lean documentation MCP",
@@ -1349,6 +1625,48 @@
         "en": "Lets your AI assistant look up Dubai and UAE public data, such as property, transport and statistics.",
         "ar": "يتيح لمساعد الذكاء الاصطناعي الاطلاع على البيانات العامة لدبي والإمارات، مثل بيانات العقارات والنقل والإحصاءات."
       },
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "morocco-communes",
+      "type": "mcp-server",
+      "name": "Morocco communes",
+      "summary": {
+        "en": "Open data on Morocco's 1,503 communes (HCP codes, 2014 and 2024 census, boundaries) with an HTTP API and a remote MCP server.",
+        "ar": "بيانات مفتوحة عن 1,503 جماعة في المغرب، تشمل رموز HCP وتعدادَي 2014 و2024 والحدود، مع واجهة برمجة التطبيقات (API) عبر HTTP وخادم MCP عن بُعد."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant answer questions about any Moroccan commune: population, codes and borders.",
+        "ar": "يتيح لمساعدك بالذكاء الاصطناعي الإجابة عن أسئلة حول أي جماعة مغربية، بما يشمل السكان والرموز والحدود."
+      },
+      "url": "https://communes.pages.dev",
+      "repo": "zkousama/morocco-communes",
+      "publisher": "zkousama",
+      "official": false,
+      "license": "MIT (code); CC BY 4.0 and ODbL (data)",
+      "regions": [
+        "MA"
+      ],
+      "tags": [
+        "open-data",
+        "census",
+        "geo",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
       "added": "2026-12-10",
       "last_checked": "2026-12-10"
     },
@@ -2034,6 +2352,52 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "wadifa-info-mcp",
+      "type": "mcp-server",
+      "name": "Wadifa Info MCP",
+      "summary": {
+        "en": "Wadifa Info's free MCP server for Moroccan public-sector jobs: open exams, past papers, civil-service pay and holidays, in French and Arabic.",
+        "ar": "خادم MCP مجاني من Wadifa Info لوظائف القطاع العام المغربي، يعرض مباريات التوظيف المتاحة والاختبارات السابقة ورواتب الوظيفة العمومية والعطلات، بالعربية والفرنسية."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant find open Moroccan government job exams, pay scales and public holidays.",
+        "ar": "يتيح لمساعدك بالذكاء الاصطناعي البحث عن مباريات التوظيف الحكومية المتاحة في المغرب، وسلالم الرواتب والعطلات الرسمية."
+      },
+      "url": "https://www.wadifa-info.com/en/api",
+      "publisher": "Wadifa Info",
+      "official": true,
+      "official_evidence": "https://www.wadifa-info.com/en/api",
+      "license": "CC-BY-4.0 (data)",
+      "company": "wadifa-info",
+      "regions": [
+        "MA"
+      ],
+      "tags": [
+        "jobs",
+        "government",
+        "open-data",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "government"
+      ],
+      "tasks": [
+        "open-data"
+      ],
+      "works_with": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "wafeq-mcp",
       "type": "mcp-server",
       "name": "Wafeq MCP server",
@@ -2276,6 +2640,46 @@
       ],
       "tasks": [
         "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "algerian-nlp-darija-models",
+      "type": "model",
+      "name": "Algerian NLP Collective Darija models",
+      "summary": {
+        "en": "Open models for Algerian Darija from the Algerian NLP Collective: the DZAIR text encoder, EL-ANKA speech recognition and EL-HARRACHI text-to-speech.",
+        "ar": "نماذج مفتوحة باللهجة الجزائرية من Algerian NLP Collective: نموذج DZAIR لترميز النصوص، وEL-ANKA للتعرّف على الكلام، وEL-HARRACHI لتحويل النص إلى كلام."
+      },
+      "url": "https://huggingface.co/algerian-nlp",
+      "publisher": "Algerian NLP Collective",
+      "official": true,
+      "official_evidence": "https://huggingface.co/algerian-nlp",
+      "license": "Apache-2.0 / MIT (per model)",
+      "regions": [
+        "DZ"
+      ],
+      "tags": [
+        "dialect",
+        "algerian",
+        "speech",
+        "encoder",
+        "building-block"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech",
+        "analyze-arabic-text"
       ],
       "works_with": [
         "code"
@@ -2549,6 +2953,122 @@
       "last_checked": "2026-12-10"
     },
     {
+      "id": "karnak",
+      "type": "model",
+      "name": "Karnak",
+      "summary": {
+        "en": "Egypt's national Arabic-English LLM family (6B, 40B and a 41B thinking model) from the Applied Innovation Center of MCIT, with open weights.",
+        "ar": "عائلة مصر الوطنية من النماذج اللغوية الكبيرة بالعربية والإنجليزية (6B و40B ونموذج استدلال 41B)، طوّرها مركز الابتكار التطبيقي بوزارة الاتصالات وتكنولوجيا المعلومات، بأوزان متاحة."
+      },
+      "url": "https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0",
+      "publisher": "Applied Innovation Center (Egypt MCIT)",
+      "official": false,
+      "license": "Apache-2.0",
+      "company": "aic-egypt",
+      "regions": [
+        "EG"
+      ],
+      "tags": [
+        "llm",
+        "open-weights",
+        "national-model",
+        "arabic-english"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "general",
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "labess-7b-chat",
+      "type": "model",
+      "name": "Labess 7B Chat",
+      "summary": {
+        "en": "An open chat model for Tunisian Derja from LINAGORA, trained further from Jais-adapted-7B-chat on a Tunisian Derja dataset.",
+        "ar": "نموذج محادثة مفتوح باللهجة التونسية من LINAGORA، مبني على Jais-adapted-7B-chat مع تدريب إضافي على مجموعة بيانات باللهجة التونسية."
+      },
+      "url": "https://huggingface.co/linagora/Labess-7b-chat",
+      "publisher": "LINAGORA",
+      "official": true,
+      "official_evidence": "https://huggingface.co/linagora",
+      "license": "Apache-2.0",
+      "company": "linagora",
+      "regions": [
+        "TN"
+      ],
+      "tags": [
+        "llm",
+        "dialect",
+        "tunisian",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "lidstral-arabic",
+      "type": "model",
+      "name": "LIDstral Arabic",
+      "summary": {
+        "en": "A fast classifier that tells Modern Standard Arabic, each Arabic dialect and other Arabic-script languages apart, from Morocco's digital ministry lab.",
+        "ar": "أداة تصنيف سريعة تميّز العربية الفصحى ولهجاتها المختلفة واللغات الأخرى المكتوبة بالحرف العربي، من مختبر وزارة الانتقال الرقمي المغربية."
+      },
+      "url": "https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic",
+      "publisher": "Morocco MITNRA Labs",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "MA",
+        "MENA"
+      ],
+      "tags": [
+        "dialect-identification",
+        "language-identification",
+        "fasttext",
+        "building-block"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
       "id": "med42",
       "type": "model",
       "name": "Med42-v2",
@@ -2579,6 +3099,45 @@
       ],
       "tasks": [
         "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "namaa-egyptian-tts",
+      "type": "model",
+      "name": "NAMAA Egyptian TTS",
+      "summary": {
+        "en": "An open text-to-speech model for natural Egyptian Arabic speech from the NAMAA community, built on Chatterbox Multilingual TTS.",
+        "ar": "نموذج مفتوح من مجتمع NAMAA يحوّل النص إلى كلام طبيعي باللهجة المصرية، مبني على Chatterbox Multilingual TTS."
+      },
+      "url": "https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS",
+      "publisher": "NAMAA Community",
+      "official": true,
+      "official_evidence": "https://huggingface.co/NAMAA-Space",
+      "license": "MIT",
+      "regions": [
+        "EG"
+      ],
+      "tags": [
+        "tts",
+        "speech",
+        "egyptian",
+        "dialect",
+        "building-block"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech"
       ],
       "works_with": [
         "code"
@@ -2693,6 +3252,46 @@
       ],
       "tasks": [
         "chat-assistant"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-10",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "voxtral-mini-realtime-arabic",
+      "type": "model",
+      "name": "Voxtral Mini 4B Realtime Arabic",
+      "summary": {
+        "en": "A streaming speech-to-text model for Modern Standard Arabic and Arabic dialects, made by Mistral AI with Morocco's digital ministry (MTNRA).",
+        "ar": "نموذج يحوّل الكلام إلى نص لحظيًا بالعربية الفصحى ولهجاتها، طوّرته Mistral AI بالتعاون مع وزارة الانتقال الرقمي وإصلاح الإدارة المغربية (MTNRA)."
+      },
+      "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic",
+      "publisher": "Mistral AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/mistralai",
+      "license": "Apache-2.0",
+      "company": "mistral-ai",
+      "regions": [
+        "MA",
+        "MENA"
+      ],
+      "tags": [
+        "speech-to-text",
+        "dialects",
+        "realtime",
+        "open-weights"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech"
       ],
       "works_with": [
         "code"
@@ -3885,6 +4484,27 @@
       "sector": "language-tech"
     },
     {
+      "id": "aic-egypt",
+      "name": {
+        "en": "Applied Innovation Center (AIC)",
+        "ar": "مركز الابتكار التطبيقي"
+      },
+      "website": "https://aic.gov.eg/",
+      "country": "EG",
+      "huggingface": "Applied-Innovation-Center",
+      "sector": "government"
+    },
+    {
+      "id": "al-taswia",
+      "name": {
+        "en": "Al-Taswia Legal Services",
+        "ar": "شركة التسوية للخدمات القانونية"
+      },
+      "website": "https://www.al-taswia.com/",
+      "country": "IQ",
+      "sector": "general"
+    },
+    {
       "id": "arbml",
       "name": {
         "en": "ARBML",
@@ -3895,6 +4515,16 @@
       "github": "ARBML",
       "huggingface": "arbml",
       "sector": "language-tech"
+    },
+    {
+      "id": "authentica",
+      "name": {
+        "en": "Authentica",
+        "ar": "Authentica"
+      },
+      "website": "https://authentica.sa/",
+      "country": "SA",
+      "sector": "telecom"
     },
     {
       "id": "camel-lab",
@@ -3937,6 +4567,16 @@
       "website": "https://www.core42.ai/",
       "country": "AE",
       "sector": "general"
+    },
+    {
+      "id": "dha",
+      "name": {
+        "en": "Dubai Health Authority (DHA)",
+        "ar": "هيئة الصحة في دبي"
+      },
+      "website": "https://www.dha.gov.ae/",
+      "country": "AE",
+      "sector": "health"
     },
     {
       "id": "diwan",
@@ -4064,6 +4704,17 @@
       "sector": "language-tech"
     },
     {
+      "id": "kwtsms",
+      "name": {
+        "en": "kwtSMS",
+        "ar": "kwtSMS"
+      },
+      "website": "https://www.kwtsms.com/",
+      "country": "KW",
+      "github": "kwtsms",
+      "sector": "telecom"
+    },
+    {
       "id": "lean-technologies",
       "name": {
         "en": "Lean Technologies",
@@ -4072,6 +4723,18 @@
       "website": "https://leantech.me/",
       "country": "SA",
       "sector": "payments"
+    },
+    {
+      "id": "linagora",
+      "name": {
+        "en": "LINAGORA",
+        "ar": "LINAGORA"
+      },
+      "website": "https://linagora.com/",
+      "country": "GLOBAL",
+      "github": "linagora",
+      "huggingface": "linagora",
+      "sector": "general"
     },
     {
       "id": "m42",
@@ -4107,6 +4770,18 @@
       "country": "GLOBAL",
       "github": "meilisearch",
       "sector": "business-software"
+    },
+    {
+      "id": "mistral-ai",
+      "name": {
+        "en": "Mistral AI",
+        "ar": "Mistral AI"
+      },
+      "website": "https://mistral.ai/",
+      "country": "GLOBAL",
+      "github": "mistralai",
+      "huggingface": "mistralai",
+      "sector": "general"
     },
     {
       "id": "moyasar",
@@ -4336,6 +5011,16 @@
       "website": "https://www.unifonic.com/",
       "country": "SA",
       "sector": "telecom"
+    },
+    {
+      "id": "wadifa-info",
+      "name": {
+        "en": "Wadifa Info",
+        "ar": "Wadifa Info"
+      },
+      "website": "https://www.wadifa-info.com/",
+      "country": "MA",
+      "sector": "government"
     },
     {
       "id": "wafeq",
@@ -6274,7 +6959,7 @@
         }
       ],
       "sources_checked": "2026-12-10",
-      "notes": "ai.gov.eg and pdpc.gov.eg are JavaScript apps; deep pages could not be read, so PDF links are used. The 2026 guideline PDFs name the council 'National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies' (renamed). The official text of Law 151/2020 and its 2025 executive regulations was not found on a government domain; the PDPC home page is linked instead. Karnak benchmark claims are MCIT's own and were not checked. digital.gov.eg answered 200 once and timed out on a second check today (flaky). No official open data portal was reachable (data.gov.eg did not answer). Karnak is not yet a Diwan entry (candidate)."
+      "notes": "ai.gov.eg and pdpc.gov.eg are JavaScript apps; deep pages could not be read, so PDF links are used. The 2026 guideline PDFs name the council 'National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies' (renamed). The official text of Law 151/2020 and its 2025 executive regulations was not found on a government domain; the PDPC home page is linked instead. Karnak benchmark claims are MCIT's own and were not checked. digital.gov.eg answered 200 once and timed out on a second check today (flaky). No official open data portal was reachable (data.gov.eg did not answer). Karnak is listed as the Diwan entry 'karnak'."
     },
     {
       "id": "iq",
@@ -6821,7 +7506,7 @@
         }
       ],
       "sources_checked": "2026-12-10",
-      "notes": "No full roadmap PDF for Maroc IA 2030 was found on mmsp.gov.ma; the official government portal maroc.ma is used. The ministry site title now reads 'Ministry of Artificial Intelligence, Digital Transition and Administrative Reform' (press says a reshuffle in Oct-Nov 2026 named a new minister); older pages use 'Ministry of Digital Transition and Administrative Reform'. Assises report PDFs: ANG and VF on mmsp.gov.ma (2025-09 folder). The Darija models were announced as open source; no model repo link was confirmed. No AI-specific law found; a reform of Law 09-08 is reported but not verified. add.gov.ma (Digital Development Agency) did not answer."
+      "notes": "No full roadmap PDF for Maroc IA 2030 was found on mmsp.gov.ma; the official government portal maroc.ma is used. The ministry site title now reads 'Ministry of Artificial Intelligence, Digital Transition and Administrative Reform' (press says a reshuffle in Oct-Nov 2026 named a new minister); older pages use 'Ministry of Digital Transition and Administrative Reform'. Assises report PDFs: ANG and VF on mmsp.gov.ma (2025-09 folder). The first open releases with Mistral AI are on Hugging Face (checked 2026-12-10): Voxtral Mini 4B Realtime Arabic (speech-to-text) and LIDstral Arabic (dialect identification); both are Diwan entries. No AI-specific law found; a reform of Law 09-08 is reported but not verified. add.gov.ma (Digital Development Agency) did not answer."
     },
     {
       "id": "mr",

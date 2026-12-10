@@ -1,0 +1,22 @@
+id: algeria-mcp
+type: mcp-server
+name: "algeria-mcp"
+summary:
+  en: "A local MCP server with Algeria's 69 wilayas and 1,541 communes from the Journal officiel, GPS lookups and checks for Algerian formats."
+  ar: "خادم MCP محلي يضم بيانات 69 ولاية و1,541 بلدية في الجزائر من الجريدة الرسمية، مع البحث بالإحداثيات الجغرافية والتحقق من صيغ البيانات الجزائرية."
+summary_plain:
+  en: "Lets your AI assistant tell which Algerian wilaya or commune a place is in, and check phone and bank numbers."
+  ar: "يتيح لمساعدك بالذكاء الاصطناعي تحديد الولاية أو البلدية التي يتبع لها مكان في الجزائر، والتحقق من أرقام الهواتف والحسابات البنكية."
+url: https://github.com/syscli/algeria-mcp
+repo: syscli/algeria-mcp
+publisher: "SYSCLI"
+official: false
+license: "MIT"
+regions: [DZ]
+tags: [open-data, geo, government, mcp]
+audience: [business, developer]
+industries: [government]
+tasks: [open-data]
+works_with: [claude, cursor, any-mcp-client]
+added: 2026-12-10
+last_checked: 2026-12-10
