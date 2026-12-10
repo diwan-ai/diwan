@@ -5254,6 +5254,24 @@
         "checked": "2026-12-10"
       },
       {
+        "id": "sitemap-core42-news-core42-unveils-compass-one-folding-ai-into-a-single-sovereign-intell-h8emja",
+        "kind": "company-update",
+        "title": {
+          "ar": "",
+          "en": "Core42 Unveils Compass One, Folding AI into a Single Sovereign Intelligence Platform"
+        },
+        "date": "2026-12-07",
+        "company": "core42",
+        "url": "https://www.core42.ai/resources/news/core42-unveils-compass-one-folding-ai-into-a-single-sovereign-intelligence-platform",
+        "summary": {
+          "ar": "",
+          "en": "Core42, a G42 company specializing in sovereign enabled cloud and AI infrastructure, today announced the introduction of Compass One, the next generation of its Compass platform, at GITEX GLOBAL…"
+        },
+        "origin": "robot",
+        "source": "sitemap-core42-news",
+        "checked": "2026-12-10"
+      },
+      {
         "id": "ifm-k2-horizon-uno-plus",
         "kind": "release",
         "title": {
@@ -5639,6 +5657,24 @@
         "ar_machine": true
       },
       {
+        "id": "sitemap-tii-news-tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-v-y5z5js",
+        "kind": "company-update",
+        "title": {
+          "ar": "",
+          "en": "TII Launches Falcon-Emirati Alongside New Arabic AI Models for Speech and Visual Text Understanding"
+        },
+        "date": "2026-10-06",
+        "company": "tii",
+        "url": "https://www.tii.ae/news/tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-visual-text",
+        "summary": {
+          "ar": "",
+          "en": "Discover TII's Falcon-Emirati, Falcon-ASR and Falcon-OCR-Arabic models, advancing Emirati Arabic AI, speech recognition and text extraction."
+        },
+        "origin": "robot",
+        "source": "sitemap-tii-news",
+        "checked": "2026-12-10"
+      },
+      {
         "id": "qcri-aramega-ssum",
         "kind": "company-update",
         "title": {
@@ -5654,6 +5690,25 @@
         },
         "origin": "seed",
         "source": "hf-qcri",
+        "checked": "2026-12-10"
+      },
+      {
+        "id": "hf-inception42-jais-3-0-9b-uno",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "Inception publishes Jais-3-0.9B-Uno on Hugging Face"
+        },
+        "date": "2026-09-29",
+        "company": "inception",
+        "version": "Jais-3-0.9B-Uno",
+        "url": "https://huggingface.co/inception42/Jais-3-0.9B-Uno",
+        "summary": {
+          "ar": "",
+          "en": "New text generation model inception42/Jais-3-0.9B-Uno on Hugging Face, with Arabic in its language list."
+        },
+        "origin": "robot",
+        "source": "hf-inception42",
         "checked": "2026-12-10"
       }
     ]

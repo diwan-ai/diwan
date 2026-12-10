@@ -1,0 +1,15 @@
+id: hf-inception42-jais-3-0-9b-uno
+kind: release
+title:
+  ar: ""
+  en: Inception publishes Jais-3-0.9B-Uno on Hugging Face
+date: 2026-09-29
+company: inception
+version: Jais-3-0.9B-Uno
+url: https://huggingface.co/inception42/Jais-3-0.9B-Uno
+summary:
+  ar: ""
+  en: New text generation model inception42/Jais-3-0.9B-Uno on Hugging Face, with Arabic in its language list.
+origin: robot
+source: hf-inception42
+checked: 2026-12-10

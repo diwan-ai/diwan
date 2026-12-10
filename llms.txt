@@ -157,6 +157,7 @@
 
 - 2026-12-09: [Omran Intelligence Saudi real-estate MCP server in the official registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.omranintelligence%2Fsaudi-real-estate/versions)
 - 2026-12-09: [Quran.com MCP server 1.1.90](https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions)
+- 2026-12-07: [Core42 Unveils Compass One, Folding AI into a Single Sovereign Intelligence Platform](https://www.core42.ai/resources/news/core42-unveils-compass-one-folding-ai-into-a-single-sovereign-intelligence-platform)
 - 2026-12-05: [MBZUAI IFM releases Uno-Plus speed-up adapters for K2-Horizon](https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus)
 - 2026-12-05: [NBrain releases an Arabic deterministic RAG MCP server](https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag/releases/tag/v1.0.0)
 - 2026-12-05: [NBrain ZATCA MCP server v1.1.0](https://github.com/NBrain-Studio/nbrain-zatca-mcp/releases/tag/v1.1.0)
@@ -178,7 +179,9 @@
 - 2026-10-20: [MCP-Dubai v0.4.0: 29 new tools](https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.4.0)
 - 2026-10-16: [Jais Voice 1.2.0: local voice dictation and agent for macOS](https://github.com/ifm-ai/JaisVoice/releases/tag/v1.2.0)
 - 2026-10-09: [QCRI publishes M2CQA-S on Hugging Face](https://huggingface.co/datasets/QCRI/M2CQA-S)
+- 2026-10-06: [TII Launches Falcon-Emirati Alongside New Arabic AI Models for Speech and Visual Text Understanding](https://www.tii.ae/news/tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-visual-text)
 - 2026-10-01: [QCRI publishes AraMega-SSum for Arabic speech LLMs](https://huggingface.co/datasets/QCRI/AraMega-SSum)
+- 2026-09-29: [Inception publishes Jais-3-0.9B-Uno on Hugging Face](https://huggingface.co/inception42/Jais-3-0.9B-Uno)
 
 ## Events
 
