@@ -1,0 +1,25 @@
+# Copy the directory to huggingface.co/datasets/diwan-ai/diwan after each change on main.
+# Needs the repo secret HF_TOKEN (a Hugging Face write token for the diwan-ai org).
+name: hf-sync
+on:
+  push:
+    branches: [main]
+    paths: ["entries/**", "hf/README.md"]
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: node scripts/hf-export.mjs
+      - name: Upload to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN is not set; skipping."; exit 0; fi
+          pip install --quiet "huggingface_hub[cli]"
+          hf upload diwan-ai/diwan hf . --repo-type dataset --commit-message "Sync from github.com/diwan-ai/diwan@${GITHUB_SHA::7}"
