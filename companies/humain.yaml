@@ -2,6 +2,7 @@ id: humain
 name:
   en: "HUMAIN"
   ar: "هيوماين"
+website: https://www.humain.com/
 country: SA
 huggingface: humain-ai
 sector: general
