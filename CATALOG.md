@@ -2,7 +2,7 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 114.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 117.
 
 [English](CATALOG.en.md)
 
@@ -29,16 +29,17 @@
 | [TelecomGPT-R1](https://huggingface.co/KU-DFI/TelecomGPT-R1) | نموذج استدلال مفتوح للاتصالات بحجم 27B من معهد المستقبل الرقمي في جامعة خليفة، لتشخيص مشكلات الشبكات وإصلاحها وتحليل الأعطال. | Khalifa University Digital Future Institute (KU-DFI) | مجتمعي | AE |
 | [Voxtral Mini 4B Realtime Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | نموذج يحوّل الكلام إلى نص لحظيًا بالعربية الفصحى ولهجاتها، طوّرته Mistral AI بالتعاون مع وزارة الانتقال الرقمي وإصلاح الإدارة المغربية (MTNRA). | Mistral AI | ✅ رسمي | MA, MENA |
 
-## مجموعات البيانات (4)
+## مجموعات البيانات (5)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
 | [101 Billion Arabic Words Dataset](https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset) | مدوّنة نصية منقّحة من الويب تضم نحو 101 مليار كلمة عربية، للتدريب المسبق لنماذج اللغة العربية. | Clusterlab | ✅ رسمي | MENA |
+| [BiMed-V-1.6M](https://huggingface.co/datasets/MBZUAI/BiMed-V-1.6M) | مجموعة بيانات للتعليمات الطبية بالعربية والإنجليزية من MBZUAI، تضم أكثر من 1.6 مليون عينة تشمل نصوصًا وصورًا طبية، واستُخدمت لتدريب نموذج BiMediX2. مرخّصة للاستخدام غير التجاري. | MBZUAI | ✅ رسمي | AE |
 | [CIDAR](https://huggingface.co/datasets/arbml/CIDAR) | مجموعة بيانات تعليمات بالعربية تراعي السياق الثقافي، تضم 10,000 زوج من التعليمات والمخرجات خضعت للمراجعة. | ARBML | ✅ رسمي | MENA |
 | [ClArTTS](https://huggingface.co/datasets/MBZUAI/ClArTTS) | مدوّنة لتحويل النص إلى كلام بالعربية الفصحى من MBZUAI، تضم نحو 12 ساعة بصوت متحدث واحد. | MBZUAI | ✅ رسمي | AE |
 | [Masader](https://github.com/ARBML/masader) | أكبر فهرس متاح للجميع لمجموعات بيانات معالجة اللغة العربية والكلام: أكثر من 500 مجموعة بيانات، لكل منها أكثر من 25 سمة وصفية. | ARBML | ✅ رسمي | MENA |
 
-## معايير التقييم ولوحات الصدارة (13)
+## معايير التقييم ولوحات الصدارة (15)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -48,6 +49,8 @@
 | [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU) | معيار تقييم يضم 14,575 سؤال اختيار من متعدد بالعربية ضمن 40 مهمة، مأخوذة من اختبارات مدرسية في أنحاء العالم العربي. | MBZUAI | ✅ رسمي | MENA |
 | [AraGen Leaderboard](https://huggingface.co/spaces/inception42/Leaderboards) | لوحة صدارة من Inception ترتّب نماذج المحادثة العربية في مهام توليد تراعي السياق الثقافي وفق درجة 3C3H، مع لوحة أخرى لاتباع التعليمات بالعربية. | Inception | ✅ رسمي | AE |
 | [BALSAM](https://benchmarks.ksaa.gov.sa/b/balsam) | معيار تقييم مجتمعي ولوحة صدارة للنماذج اللغوية الكبيرة بالعربية، يضم 78 مهمة ومجموعات اختبار محجوبة، وتستضيفه KSAA. | King Salman Global Academy for Arabic Language (KSAA) | ✅ رسمي | SA, MENA |
+| [BiMed-MBench](https://github.com/mbzuai-oryx/BiMediX2/tree/main/BiMed-MBench) | معيار تقييم بالعربية والإنجليزية من MBZUAI، يضم 386 سؤالًا عن صور طبية راجعها خبراء طبيون، لاختبار نماذج الرؤية واللغة. مرخّص للاستخدام غير التجاري. | MBZUAI | ✅ رسمي | AE |
+| [BiMediX Arabic medical benchmark](https://huggingface.co/BiMediX) | مجموعات اختبارات طبية بالعربية من MBZUAI، تضم نسخًا عربية من MedQA وMedMCQA وPubMedQA وستة تخصصات طبية من MMLU، تُرجمت وخضعت لمراجعة بشرية. مرخّصة للاستخدام غير التجاري. | MBZUAI (BiMediX team) | ✅ رسمي | AE |
 | [DarijaMMLU](https://huggingface.co/datasets/MBZUAI-Paris/DarijaMMLU) | معيار تقييم من MBZUAI-Paris يضم أسئلة اختيار من متعدد بالدارجة المغربية لاختبار النماذج اللغوية الكبيرة. | MBZUAI-Paris | ✅ رسمي | MA |
 | [Diwan Agent-Ready Index](https://diwan-ai.github.io/en/agent-ready-index/) | مؤشر مفتوح من ديوان يقيّم جاهزية كبرى الشركات والحكومات في المنطقة لوكلاء الذكاء الاصطناعي، استنادًا إلى معلومات عامة مع رابط لكل نقطة. | Diwan | ✅ رسمي | MENA |
 | [HELM Arabic](https://crfm.stanford.edu/2025/12/18/helm-arabic.html) | تقييم شامل من Stanford لأداء نماذج اللغة في مهام باللغة العربية. | Stanford CRFM | ✅ رسمي | MENA |

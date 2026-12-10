@@ -1,0 +1,20 @@
+id: bimed-v
+type: dataset
+name: "BiMed-V-1.6M"
+summary:
+  en: "MBZUAI's Arabic-English medical instruction set of over 1.6 million samples with text and medical images, used to train BiMediX2. Non-commercial licence."
+  ar: "مجموعة بيانات للتعليمات الطبية بالعربية والإنجليزية من MBZUAI، تضم أكثر من 1.6 مليون عينة تشمل نصوصًا وصورًا طبية، واستُخدمت لتدريب نموذج BiMediX2. مرخّصة للاستخدام غير التجاري."
+url: https://huggingface.co/datasets/MBZUAI/BiMed-V-1.6M
+publisher: "MBZUAI"
+official: true
+official_evidence: https://huggingface.co/MBZUAI
+license: CC-BY-NC-SA-4.0
+company: mbzuai
+regions: [AE]
+tags: [medical, instruction-tuning, multimodal, llm]
+audience: [researcher]
+industries: [health]
+tasks: [train-models]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10

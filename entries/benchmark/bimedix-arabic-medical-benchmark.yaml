@@ -1,0 +1,21 @@
+id: bimedix-arabic-medical-benchmark
+type: benchmark
+name: "BiMediX Arabic medical benchmark"
+summary:
+  en: "MBZUAI's Arabic medical test sets: Arabic versions of MedQA, MedMCQA, PubMedQA and six medical MMLU subjects, translated with human review. Non-commercial licence."
+  ar: "مجموعات اختبارات طبية بالعربية من MBZUAI، تضم نسخًا عربية من MedQA وMedMCQA وPubMedQA وستة تخصصات طبية من MMLU، تُرجمت وخضعت لمراجعة بشرية. مرخّصة للاستخدام غير التجاري."
+url: https://huggingface.co/BiMediX
+repo: mbzuai-oryx/BiMediX
+publisher: "MBZUAI (BiMediX team)"
+official: true
+official_evidence: https://github.com/mbzuai-oryx/BiMediX
+license: CC-BY-NC-SA-4.0
+company: mbzuai
+regions: [AE]
+tags: [medical, evaluation, llm]
+audience: [researcher]
+industries: [health]
+tasks: [evaluate-models]
+works_with: [code]
+added: 2026-12-10
+last_checked: 2026-12-10
