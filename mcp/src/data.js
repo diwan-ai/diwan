@@ -46,5 +46,6 @@ export async function loadIndex(env = process.env) {
   if (!data || !Array.isArray(data.entries)) {
     throw new Error(`The index at ${source} has no "entries" list.`);
   }
-  return { entries: data.entries, source };
+  // `index` is the whole file: entries, companies, taxonomy, updates, countries.
+  return { entries: data.entries, index: data, source };
 }

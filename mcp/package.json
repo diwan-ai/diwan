@@ -1,9 +1,9 @@
 {
   "name": "@diwan-ai/mcp",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": false,
   "type": "module",
-  "description": "A read-only MCP server to search the Diwan directory of Arabic and MENA AI resources.",
+  "description": "A read-only MCP server for Diwan, the open record of Arabic and MENA AI: resources, updates, events, companies, countries and Agent-Ready Index scores.",
   "license": "MIT",
   "repository": {
     "type": "git",

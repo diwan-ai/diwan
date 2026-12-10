@@ -1,0 +1,34 @@
+{
+  "count": 3,
+  "entries": [
+    { "id": "salla-merchant-mcp", "type": "mcp-server", "name": "Salla Merchant MCP", "summary": { "en": "Run a Salla store from an AI app.", "ar": "أدر متجر سلة من تطبيق ذكاء اصطناعي." }, "url": "https://example.com/salla-mcp", "publisher": "Salla", "official": true, "regions": ["SA"], "tags": ["ecommerce"], "company": "salla" },
+    { "id": "paymob-docs", "type": "api", "name": "Paymob API", "summary": { "en": "Payments API.", "ar": "واجهة مدفوعات." }, "url": "https://example.com/paymob", "publisher": "Paymob", "official": true, "regions": ["EG"], "tags": ["payments"] },
+    { "id": "arabic-model", "type": "model", "name": "Test Arabic Model", "summary": { "en": "An Arabic model.", "ar": "نموذج عربي." }, "url": "https://example.com/model", "publisher": "Someone", "official": false, "regions": ["MENA"], "tags": ["llm"] }
+  ],
+  "companies": [
+    { "id": "salla", "name": { "en": "Salla", "ar": "سلة" }, "website": "https://salla.com/", "country": "SA", "sector": "ecommerce", "github": "SallaApp" },
+    { "id": "paymob", "name": { "en": "Paymob", "ar": "Paymob" }, "website": "https://paymob.com/", "country": "EG", "sector": "payments" }
+  ],
+  "taxonomy": { "audiences": [], "industries": [], "tasks": [], "works_with": [] },
+  "updates": {
+    "events": [
+      { "id": "past-meetup", "title": { "ar": "لقاء سابق", "en": "Past meetup" }, "kind": "meetup", "starts": "2026-11-01", "attendance": "offline", "city": "Riyadh", "country": "SA", "url": "https://example.com/past", "organizer": "Org", "summary": { "ar": "لقاء.", "en": "A meetup." } },
+      { "id": "riyadh-hackathon", "title": { "ar": "هاكاثون الرياض", "en": "Riyadh hackathon" }, "kind": "hackathon", "starts": "2026-12-20", "attendance": "offline", "city": "Riyadh", "country": "SA", "url": "https://example.com/hack", "organizer": "Org", "company": "salla", "summary": { "ar": "هاكاثون.", "en": "A hackathon." } },
+      { "id": "running-conf", "title": { "ar": "مؤتمر جارٍ", "en": "Running conference" }, "kind": "conference", "starts": "2026-12-07", "ends": "2026-12-11", "attendance": "offline", "city": "Dubai", "country": "AE", "url": "https://example.com/conf", "organizer": "Org", "summary": { "ar": "مؤتمر.", "en": "A conference." } },
+      { "id": "athens-workshop", "title": { "ar": "ورشة أثينا", "en": "Athens workshop" }, "kind": "workshop", "starts": "2027-03-09", "attendance": "offline", "city": "Athens", "country": "GR", "url": "https://example.com/ws", "organizer": "Org", "summary": { "ar": "ورشة.", "en": "A workshop." } }
+    ],
+    "communities": [
+      { "id": "riyadh-builders", "name": { "ar": "بناة الرياض", "en": "Riyadh Builders" }, "kind": "meetup", "cities": ["Riyadh"], "countries": ["SA"], "languages": ["ar"], "url": "https://example.com/rb", "summary": { "ar": "مجتمع.", "en": "A community." }, "status": "active", "activity_date": "2026-12-01" }
+    ],
+    "news": [
+      { "id": "salla-mcp-release", "kind": "release", "title": { "ar": "إصدار خادم سلة", "en": "Salla MCP release" }, "date": "2026-12-09", "entry": "salla-merchant-mcp", "url": "https://example.com/r1", "summary": { "ar": "إصدار.", "en": "A release." } },
+      { "id": "paymob-update", "kind": "company-update", "title": { "ar": "تحديث Paymob", "en": "Paymob update" }, "date": "2026-11-15", "company": "paymob", "url": "https://example.com/r2", "summary": { "ar": "تحديث.", "en": "An update." } },
+      { "id": "old-release", "kind": "release", "title": { "ar": "إصدار قديم", "en": "Old release" }, "date": "2026-10-01", "entry": "arabic-model", "url": "https://example.com/r3", "summary": { "ar": "قديم.", "en": "Old." } }
+    ]
+  },
+  "countries": [
+    { "id": "sa", "name": { "ar": "السعودية", "en": "Saudi Arabia" }, "region": "gcc", "summary": { "ar": "ملخص.", "en": "Summary." }, "strategy_status": "published", "strategy": [], "authorities": [], "laws": [], "national_models": [], "open_data": [], "initiatives": [] },
+    { "id": "eg", "name": { "ar": "مصر", "en": "Egypt" }, "region": "north-africa", "summary": { "ar": "ملخص.", "en": "Summary." }, "strategy_status": "published", "strategy": [], "authorities": [], "laws": [], "national_models": [], "open_data": [], "initiatives": [] },
+    { "id": "ae", "name": { "ar": "الإمارات", "en": "United Arab Emirates" }, "region": "gcc", "summary": { "ar": "ملخص.", "en": "Summary." }, "strategy_status": "published", "strategy": [], "authorities": [], "laws": [], "national_models": [], "open_data": [], "initiatives": [] }
+  ]
+}

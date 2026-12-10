@@ -1,0 +1,14 @@
+{
+  "scan": "2026-12",
+  "date": "2026-12-10",
+  "method_version": "0.2",
+  "orgs": [
+    { "name": "Salla", "sector": "e-commerce", "country": "SA", "website": "https://salla.com/", "status": "scanned", "score": 80, "level": { "id": "agent-ready", "en": "Agent-ready", "ar": "جاهز للوكلاء" },
+      "items": [
+        { "id": "mcp", "max": 30, "points": 30, "evidence": "https://example.com/mcp", "note": "Official MCP server.", "status": "pass" },
+        { "id": "openapi", "max": 15, "points": 0, "evidence": null, "note": "No OpenAPI file.", "status": "fail" }
+      ] },
+    { "name": "Paymob", "sector": "payments", "country": "EG", "website": "https://paymob.com/", "status": "scanned", "score": 65, "items": [] },
+    { "name": "Tap Payments", "sector": "payments", "country": "KW", "website": "https://tap.company/", "status": "scanned", "score": 35, "items": [] }
+  ]
+}

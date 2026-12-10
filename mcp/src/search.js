@@ -1,6 +1,7 @@
 // Search logic for the Diwan directory. Pure functions, no I/O.
+import { entryPages } from './site.js';
 
-export const TYPES = ['model', 'dataset', 'benchmark', 'package', 'skill', 'plugin', 'mcp-server', 'api', 'list'];
+export const TYPES = ['model', 'dataset', 'benchmark', 'package', 'skill', 'plugin', 'mcp-server', 'api', 'list', 'guide'];
 export const DEFAULT_LIMIT = 10;
 export const MAX_LIMIT = 50;
 
@@ -67,6 +68,7 @@ export function compact(entry) {
     url: entry.url,
     publisher: entry.publisher,
     official: entry.official,
+    page: entryPages(entry.id),
   };
 }
 

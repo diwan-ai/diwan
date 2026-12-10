@@ -64,7 +64,7 @@ test('limit has a default of 10 and a max of 50', () => {
 
 test('results are compact', () => {
   const [first] = searchResources(entries, { query: 'jais' }).results;
-  assert.deepEqual(Object.keys(first).sort(), ['id', 'name', 'official', 'publisher', 'summary', 'type', 'url']);
+  assert.deepEqual(Object.keys(first).sort(), ['id', 'name', 'official', 'page', 'publisher', 'summary', 'type', 'url']);
   assert.ok(first.summary.en && first.summary.ar);
 });
 

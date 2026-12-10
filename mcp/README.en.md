@@ -13,7 +13,7 @@
 [العربية](README.md)
 
 A small MCP server for the [Diwan](https://github.com/diwan-ai/diwan/blob/main/README.en.md) directory. MCP (Model Context Protocol) is a standard way for AI agents to use tools.
-With this server, an agent can search Diwan for Arabic and MENA AI resources: models, datasets, benchmarks, packages, skills, plugins, MCP servers, APIs and lists.
+With this server, an agent can search Diwan for Arabic and MENA AI resources (models, datasets, benchmarks, packages, skills, plugins, MCP servers, APIs, lists and guides). It can also read the latest updates and events, company and country profiles, and the Agent-Ready Index scores.
 
 The server is read-only. It never changes the directory.
 
@@ -26,7 +26,7 @@ Search the directory. All inputs are optional.
 | Input | Type | What it does |
 |---|---|---|
 | `query` | text | Words to find, in Arabic or English. It looks in the name, the summary (English and Arabic), the tags and the publisher. Case does not matter. |
-| `type` | one of `model`, `dataset`, `benchmark`, `package`, `skill`, `plugin`, `mcp-server`, `api`, `list` | Only this type. |
+| `type` | one of `model`, `dataset`, `benchmark`, `package`, `skill`, `plugin`, `mcp-server`, `api`, `list`, `guide` | Only this type. |
 | `region` | text | Only this region code, for example `SA`, `AE`, `EG`, `MENA`, `GLOBAL`. |
 | `official` | true / false | `true`: only resources published by their owner. `false`: only community resources. |
 | `limit` | number | How many results. Default 10, max 50. |
@@ -34,11 +34,76 @@ Search the directory. All inputs are optional.
 Every word in the query must match. A match in the name counts more than a match in the summary.
 Arabic text is made simple before the search: the alef forms (أ إ آ) count as ا, ة counts as ه, and ى counts as ي. Arabic marks (tashkeel) are ignored.
 
-It returns `total` and a short list of `results`. Each result has `id`, `type`, `name`, `summary` (`en` and `ar`), `url`, `publisher` and `official`.
+It returns `total` and a short list of `results`. Each result has `id`, `type`, `name`, `summary` (`en` and `ar`), `url`, `publisher`, `official` and `page`.
+
+Example: `{ "query": "الفوترة الإلكترونية", "type": "mcp-server" }` finds the ZATCA e-invoicing MCP servers.
 
 ### `get_resource`
 
 Get the full entry for one `id` (for example `jais`). If there is no entry with that id, the tool returns a clear "Not found" error.
+
+Example: `{ "id": "jais" }`.
+
+### `list_updates`
+
+The latest updates, newest first: tool and model releases, company updates, events and communities.
+
+| Input | Type | What it does |
+|---|---|---|
+| `kind` | `all`, `event`, `release`, `company-update` or `community` | Only this kind. Default `all`. |
+| `since` | date `YYYY-MM-DD` | Only items on or after this date. |
+| `company` | text | Only updates about this company: id or name, in Arabic or English. |
+| `limit` | number | How many results. Default 10, max 50. |
+
+Each event has an `upcoming` flag (true when it has not ended yet).
+
+Example: `{ "kind": "release", "since": "2026-12-01" }`.
+
+### `upcoming_events`
+
+Events that have not ended yet, soonest first.
+
+| Input | Type | What it does |
+|---|---|---|
+| `country` | text | ISO code (`SA`) or name in Arabic or English (`السعودية`, `Egypt`). |
+| `kind` | text | Event kind: `meetup`, `hackathon`, `workshop`, `conference` or `webinar`. |
+| `limit` | number | How many results. Default 10, max 50. |
+
+Example: `{ "country": "الإمارات" }`.
+
+### `get_company`
+
+One company or organisation: its record, its directory entries, its 5 latest updates and its Agent-Ready Index score.
+The score shows every item with its evidence link, and a `missing` list (items that did not get full points).
+Input: `company`, an id or a name in Arabic or English.
+
+Example: `{ "company": "سلة" }`.
+
+### `get_country`
+
+The AI profile of one of the 22 Arab League countries: national AI strategy, AI authorities, laws, national models and open data, each with its source link.
+It also lists the companies, entries, events and communities in that country.
+Input: `country`, an ISO code or a name in Arabic or English. Diwan gives no country score or ranking.
+
+Example: `{ "country": "مصر" }`.
+
+### `agent_ready_scores`
+
+Scores from the newest [Agent-Ready Index](https://github.com/diwan-ai/agent-ready-index) scan, best score first. Every point links to its public evidence.
+
+| Input | Type | What it does |
+|---|---|---|
+| `country` | text | ISO code or name in Arabic or English. |
+| `sector` | text | Sector, for example `payments`, `e-commerce`, `fintech`. |
+| `min_score` | number | Only scores at or above this (0 to 100). |
+| `limit` | number | How many results. Default and max 50. |
+
+Example: `{ "country": "SA", "min_score": 50 }`.
+
+### Links to the website
+
+Every result has a `page` field with two links on [diwan-ai.github.io](https://diwan-ai.github.io): `ar` (the Arabic page) and `en` (the English page).
+Arabic names work everywhere: the alef forms, ة and ى are made simple, and the Arabic word "ال" at the start does not matter.
 
 ## Run it
 
@@ -97,6 +162,12 @@ The server reads the Diwan index (`index.json`) once, when it starts. It looks i
 2. `../index.json`: the file next to this folder, when you run from a clone.
 3. The public file: `https://raw.githubusercontent.com/diwan-ai/diwan/main/index.json`.
 
+The Agent-Ready scores come from the [agent-ready-index](https://github.com/diwan-ai/agent-ready-index) repo. The server reads them only when a tool needs them, then keeps them in memory:
+
+1. The `ARI_SCAN_URL` environment variable: a `https://` URL or a file path to one scan file.
+2. The newest file in `data/scans/`, found with the GitHub API.
+3. If the GitHub API fails, the raw file for this month (or one of the 11 months before).
+
 To get new entries in a clone, run `git pull` and then `npm run build` in the `diwan` folder. Then start the server again.
 
 ## Tests
@@ -105,7 +176,7 @@ To get new entries in a clone, run `git pull` and then `npm run build` in the `d
 npm test
 ```
 
-The tests use the real `../index.json`.
+The tests use the real `../index.json` and small files in `test/fixtures/`. They do not use the network.
 
 ## License
 
