@@ -3376,6 +3376,7 @@
         "en": "HUMAIN",
         "ar": "هيوماين"
       },
+      "website": "https://www.humain.com/",
       "country": "SA",
       "huggingface": "humain-ai",
       "sector": "general"
@@ -3468,6 +3469,7 @@
         "en": "noon",
         "ar": "نون"
       },
+      "website": "https://www.noon.com/",
       "country": "AE",
       "sector": "ecommerce"
     },
