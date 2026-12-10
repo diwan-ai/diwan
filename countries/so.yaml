@@ -1,0 +1,36 @@
+# Somalia (الصومال): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: so
+name:
+  ar: الصومال
+  en: Somalia
+region: horn
+summary:
+  ar: لا توجد في الصومال استراتيجية وطنية مستقلة للذكاء الاصطناعي؛ إذ تتناوله استراتيجية التحول الرقمي (2025-2030) التي طُرحت للتشاور الوطني في أكتوبر 2025. ولدى الصومال قانون لحماية البيانات (2023) وهيئة لحماية البيانات، كما استضافت قممًا وطنية للذكاء الاصطناعي.
+  en: Somalia has no standalone national AI strategy; AI is covered within a Digital Transformation Strategy (2025-2030) that went to national consultation in October 2025. Somalia has a Data Protection Act (2023) with a Data Protection Authority, and has held national AI summits.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: هيئة حماية البيانات الصومالية
+      en: Somalia Data Protection Authority
+    role: data
+    url: https://dpa.gov.so/
+laws:
+  - title:
+      ar: قانون حماية البيانات لسنة 2023 (القانون رقم 005)
+      en: Data Protection Act, 2023 (Law No. 005)
+    year: 2023
+    kind: data-protection
+    url: https://dpa.gov.so/
+national_models: []
+initiatives:
+  - title:
+      ar: التشاور الوطني بشأن استراتيجية التحول الرقمي 2025-2030 (وزارة الاتصالات والتكنولوجيا)
+      en: National consultation on the Digital Transformation Strategy 2025-2030 (Ministry of Communications and Technology)
+    url: https://sonna.so/en/somalia-launches-national-consultation-on-the-digital-transformation-strategy-2025-2030/
+  - title:
+      ar: القمة الصومالية للذكاء الاصطناعي
+      en: Somali AI Summit
+    url: https://sonna.so/en/somali-ai-summit-concludes-with-promises-of-progress/
+sources_checked: 2026-12-10
+notes: moct.gov.so (Ministry of Communications and Technology) and nca.gov.so (National Communications Authority) block automated access (Cloudflare 403), so they and their PDFs (Digital Transformation Strategy, eGovernment Strategy 2025-2029) are not linked. The Act text was not found on dpa.gov.so (page is script-only); copies exist on Refworld. SONNA is the state news agency. The NCA reports a second AI Summit in June 2026 (page blocked).

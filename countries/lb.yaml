@@ -1,0 +1,61 @@
+# Lebanon (لبنان): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: lb
+name:
+  ar: لبنان
+  en: Lebanon
+region: levant
+summary:
+  ar: استحدث لبنان وزارة دولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI) في 2025. ونشرت الوزارة الاستراتيجية الوطنية للذكاء الاصطناعي 2032 في سبتمبر 2026، وأجرت مشاورات عامة حول إطار وطني للذكاء الاصطناعي وإرشادات للأمن السيبراني وخصوصية البيانات. ويُعد برنامجها «NUMŪ» البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي بدعم حكومي.
+  en: Lebanon created a Ministry of State for Technology and Artificial Intelligence (MITAI) in 2025, which published the National Artificial Intelligence Strategy 2032 in September 2026 and ran public consultations on a National AI Framework and on cybersecurity and data privacy guidelines. Its NUMŪ programme is the government-backed national digital and AI training programme.
+strategy_status: published
+strategy:
+  - title:
+      ar: "الجمهورية القادمة رقمية: الاستراتيجية الوطنية للذكاء الاصطناعي في لبنان 2032"
+      en: "The Next Republic is Digital: Lebanon's National Artificial Intelligence Strategy 2032"
+    year: 2026
+    publisher:
+      ar: مكتب وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي (MITAI)
+      en: Office of the Minister of State for Information Technology and Artificial Intelligence (MITAI)
+    url: https://www.mitai.gov.lb/documents/National_AI_Strategy_for_Lebanon_2032.pdf
+    lang:
+      - en
+  - title:
+      ar: صفحة ملخص الاستراتيجية
+      en: Strategy summary page
+    year: 2026
+    publisher:
+      ar: مكتب وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي (MITAI)
+      en: MITAI
+    url: https://www.mitai.gov.lb/strategy
+    lang:
+      - en
+authorities:
+  - name:
+      ar: وزارة الدولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI)
+      en: Ministry of State for Technology and Artificial Intelligence (MITAI)
+    role: ai
+    url: https://www.mitai.gov.lb/
+  - name:
+      ar: مكتب وزير الدولة لشؤون التنمية الإدارية (OMSAR)
+      en: Office of the Minister of State for Administrative Reform (OMSAR)
+    role: digital
+    url: https://www.omsar.gov.lb/
+laws:
+  - title:
+      ar: الإطار الوطني للذكاء الاصطناعي (انتهت المشاورات العامة)
+      en: National AI Framework (public consultation, closed)
+    year: null
+    kind: ai-guideline
+    url: https://www.mitai.gov.lb/public-consultation
+national_models: []
+initiatives:
+  - title:
+      ar: NUMŪ، البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي (يشمل «مليون خبير أوامر»)
+      en: NUMŪ, National Digital & AI Training Program (incl. 'One Million Prompters')
+    url: https://www.mitai.gov.lb/numu
+  - title:
+      ar: "المشاورات العامة لوزارة الدولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI): الإطار الوطني للذكاء الاصطناعي؛ إرشادات الأمن السيبراني وخصوصية البيانات؛ إطار الجاهزية السيبرانية"
+      en: MITAI public consultations (National AI Framework; Cybersecurity and Data Privacy Guidelines; Cyber Readiness Framework)
+    url: https://www.mitai.gov.lb/public-consultation
+sources_checked: 2026-12-10
+notes: mitai.gov.lb pages render with JavaScript; they were read with a headless browser, and the strategy PDF (dated September 2026) was read directly. The earlier five-year plan 'LEAP' (April 2025) is reported in press; MITAI's site uses 'LEAP – Path to 2030' as a menu label but we did not find a separate LEAP document. Law No. 81 of 2018 on Electronic Transactions and Personal Data is in force, but no official gov.lb copy was found (only UN ESCWA and law-firm copies), so it is not listed; MITAI says national data protection and cybersecurity laws are still drafts. omsar.gov.lb and pcm.gov.lb (official gazette) are behind Cloudflare or did not answer. No national open data portal or national model was found.

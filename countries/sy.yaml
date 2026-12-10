@@ -1,0 +1,26 @@
+# Syria (سوريا): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: sy
+name:
+  ar: سوريا
+  en: Syria
+region: levant
+summary:
+  ar: لا توجد في سوريا استراتيجية وطنية منشورة أو قانون منشور للذكاء الاصطناعي. وقد نشرت وزارة الاتصالات والتقانة استراتيجية للقطاع للفترة 2026-2028، تركز على البنية التحتية والتحول الرقمي والأمن السيبراني والشركات الناشئة، ولا يرد في نصها ذكر للذكاء الاصطناعي.
+  en: Syria has no published national AI strategy or AI law. The Ministry of Communications and Information Technology published a sector strategy for 2026-2028 focused on infrastructure, digital transformation, cybersecurity and startups; its text does not mention AI.
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: وزارة الاتصالات والتقانة
+      en: Ministry of Communications and Information Technology
+    role: digital
+    url: https://moct.gov.sy/
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: استراتيجية وزارة الاتصالات والتقانة 2026-2028 (لقطاع الاتصالات وتقنية المعلومات؛ لا تذكر الذكاء الاصطناعي)
+      en: Ministry of Communications and Information Technology Strategy 2026-2028 (ICT sector; it does not mention AI)
+    url: https://moct.gov.sy/ministry-strategy
+sources_checked: 2026-12-10
+notes: moct.gov.sy was read with a headless browser; the strategy page (2026-2028) has no mention of 'الذكاء' (AI). The ministry's laws page lists only the telecom law (18/2010, amended 30/2024) and postal law (38/2017); no data protection or AI law. Press reports a ministry AI forum (April 2025) and a National Agenda for Tech Startups 2025-2030 that mentions AI, but no official page for these was found. No open data portal or national model found.

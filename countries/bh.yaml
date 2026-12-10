@@ -1,0 +1,62 @@
+# Bahrain (البحرين): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: bh
+name:
+  ar: البحرين
+  en: Bahrain
+region: gcc
+summary:
+  ar: أطلقت هيئة المعلومات والحكومة الإلكترونية (iGA) في البحرين السياسة الوطنية لاستخدام الذكاء الاصطناعي في يوليو 2025 (الإصدار 1.0 من الوثيقة، بتاريخ 20 مايو 2025)، واعتمدت الدليل الاسترشادي لأخلاقيات استخدام الذكاء الاصطناعي في دول مجلس التعاون الخليجي. وينظم القانون رقم 30 لسنة 2018 حماية البيانات الشخصية، بإشراف هيئة حماية البيانات الشخصية.
+  en: Bahrain's Information & eGovernment Authority (iGA) launched a National Policy for the Use of Artificial Intelligence in July 2025 (document version 1.0, 20 May 2025) and adopted the GCC Guiding Manual on the Ethics of AI Use. Personal data is covered by Law No. 30 of 2018, overseen by the Personal Data Protection Authority.
+strategy_status: published
+strategy:
+  - title:
+      ar: السياسة العامة لاستخدام الذكاء الاصطناعي (السياسة الوطنية لاستخدام الذكاء الاصطناعي)، الإصدار 1.0
+      en: General Policy for the Use of Artificial Intelligence (National Policy for the Use of AI), version 1.0
+    year: 2025
+    publisher:
+      ar: هيئة المعلومات والحكومة الإلكترونية (iGA)
+      en: Information & eGovernment Authority (iGA)
+    url: https://www.iga.gov.bh/Media/Publications/National%20Digital%20Policies/General%20Policy%20for%20the%20Use%20of%20AI.pdf
+    lang:
+      - en
+authorities:
+  - name:
+      ar: هيئة المعلومات والحكومة الإلكترونية (iGA)
+      en: Information & eGovernment Authority (iGA)
+    role: digital
+    url: https://www.iga.gov.bh/en/
+  - name:
+      ar: هيئة حماية البيانات الشخصية
+      en: Personal Data Protection Authority
+    role: data
+    url: https://www.pdp.gov.bh/
+laws:
+  - title:
+      ar: قانون رقم 30 لسنة 2018 بشأن حماية البيانات الشخصية (نص القانون، PDPA)
+      en: Law No. 30 of 2018 on Personal Data Protection (PDPA text)
+    year: 2018
+    kind: data-protection
+    url: https://www.pdp.gov.bh/regulations.html
+  - title:
+      ar: الدليل الاسترشادي لأخلاقيات استخدام الذكاء الاصطناعي في دول مجلس التعاون الخليجي (إعلان اعتماده في البحرين، يوليو 2025)
+      en: Guiding Manual on the Ethics of AI Use in the GCC (adopted by Bahrain, July 2025; announcement)
+    year: 2025
+    kind: ai-guideline
+    url: https://www.iga.gov.bh/en/article/bahrain-launches-national-ai-policy-and-adopts-gcc-ethics-manual
+national_models: []
+open_data:
+  name:
+    ar: منصة البحرين للبيانات المفتوحة
+    en: Bahrain Open Data Portal
+  url: https://www.data.gov.bh/
+initiatives:
+  - title:
+      ar: تقرير اليونسكو لتقييم جاهزية البحرين للذكاء الاصطناعي (RAM)، 12 نوفمبر 2025 (متاح على موقع هيئة المعلومات والحكومة الإلكترونية، iGA)
+      en: UNESCO AI Readiness Assessment (RAM) report for Bahrain, 12 November 2025 (hosted by iGA)
+    url: https://www.iga.gov.bh/Media/Agencies/Kingdom%20of%20Bahrain%20AI%20RAM%20Report.pdf
+  - title:
+      ar: السياسات الرقمية الوطنية (هيئة المعلومات والحكومة الإلكترونية، iGA)
+      en: National Digital Policies (iGA)
+    url: https://www.iga.gov.bh/en/category/national-digital-policies
+sources_checked: 2026-12-10
+notes: The iGA news item (27 Jul 2025) and the policy PDF were read directly. The GCC ethics manual itself was not found as a separate official file; only the iGA announcement is linked. pdp.gov.bh English pages return 403 to automated clients; the Arabic home and law page answer 200, and the law PDF (assets/pdf/regulations.pdf) answers 200 to some clients only. The Official Gazette copy on legalaffairs.gov.bh did not answer. Reports of a draft AI law in the Shura Council were not checked against an official source and are not listed. Tamkeen's AI skills programme (tamkeen.bh) is behind Cloudflare and was not verified.

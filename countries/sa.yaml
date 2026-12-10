@@ -1,0 +1,119 @@
+# Saudi Arabia (السعودية): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: sa
+name:
+  ar: السعودية
+  en: Saudi Arabia
+region: gcc
+summary:
+  ar: تتولى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) رسم سياسات الذكاء الاصطناعي في السعودية. وقد أصدرت الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (2020)، ومبادئ أخلاقيات الذكاء الاصطناعي (2023، وحُدّثت في 2025)، وأدلة الذكاء الاصطناعي التوليدي (2024)، ودليل التزييف العميق وإطار تبنّي الذكاء الاصطناعي (2025). كما تتولى إنفاذ نظام حماية البيانات الشخصية. وتنشر شركة HUMAIN النموذج العربي ALLaM.
+  en: Saudi Arabia runs AI policy through SDAIA, which published the National Strategy for Data and AI (2020), AI Ethics Principles (2023, updated 2025), generative AI guidelines (2024), deepfakes guidelines and an AI adoption framework (2025), and enforces the Personal Data Protection Law. The Arabic model ALLaM is published by HUMAIN.
+strategy_status: published
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (NSDAI)
+      en: National Strategy for Data & AI (NSDAI)
+    year: 2020
+    publisher:
+      ar: الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)
+      en: SDAIA
+    url: https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx
+    lang:
+      - en
+      - ar
+  - title:
+      ar: الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (PDF)
+      en: National Strategy for Data & AI (PDF)
+    year: 2020
+    publisher:
+      ar: الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)
+      en: SDAIA
+    url: https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Documents/NSDAI.pdf
+    lang:
+      - en
+authorities:
+  - name:
+      ar: الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)
+      en: Saudi Data & AI Authority (SDAIA)
+    role: ai
+    url: https://sdaia.gov.sa/en/default.aspx
+    company: sdaia
+  - name:
+      ar: مكتب إدارة البيانات الوطنية (NDMO)، التابع للهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)
+      en: National Data Management Office (NDMO), part of SDAIA
+    role: data
+    url: https://sdaia.gov.sa/ndmo/
+  - name:
+      ar: هيئة الحكومة الرقمية (DGA)
+      en: Digital Government Authority (DGA)
+    role: digital
+    url: https://dga.gov.sa/en
+laws:
+  - title:
+      ar: نظام حماية البيانات الشخصية (المرسوم الملكي رقم م/19، 2021، والمعدّل بالمرسوم الملكي رقم م/148، 2023)، النص الإنجليزي
+      en: Personal Data Protection Law (Royal Decree M/19, 2021; amended by Royal Decree M/148, 2023), English text
+    year: 2023
+    kind: data-protection
+    url: https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf
+  - title:
+      ar: مبادئ أخلاقيات الذكاء الاصطناعي (الإصدار الحالي مؤرخ في 2025؛ الإصدار الأول في 2023)
+      en: AI Ethics Principles (current edition dated 2025; first edition 2023)
+    year: 2025
+    kind: ai-guideline
+    url: https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf
+    entry: sdaia-ai-ethics-principles
+  - title:
+      ar: دليل الذكاء الاصطناعي التوليدي للجهات الحكومية
+      en: Generative AI Guidelines for Government
+    year: 2024
+    kind: ai-guideline
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf
+    entry: sdaia-genai-guidelines
+  - title:
+      ar: دليل الذكاء الاصطناعي التوليدي للعموم
+      en: Generative AI Guidelines for the Public
+    year: 2024
+    kind: ai-guideline
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenerativeAIPublicEN.pdf
+  - title:
+      ar: دليل التزييف العميق
+      en: Deepfakes Guidelines
+    year: 2025
+    kind: ai-guideline
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf
+  - title:
+      ar: إطار تبنّي الذكاء الاصطناعي
+      en: Artificial Intelligence Adoption Framework
+    year: 2025
+    kind: ai-guideline
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf
+    entry: sdaia-ai-adoption-framework
+national_models:
+  - name:
+      ar: ALLaM
+      en: ALLaM
+    url: https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview
+    entry: allam-7b-instruct
+open_data:
+  name:
+    ar: المنصة الوطنية للبيانات المفتوحة
+    en: National Open Data Portal
+  url: https://open.data.gov.sa/en/home
+initiatives:
+  - title:
+      ar: القمة العالمية للذكاء الاصطناعي (GAIN)، تستضيفها الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)
+      en: GAIN Summit (Global AI Summit), hosted by SDAIA
+    url: https://globalaisummit.org/en/default.aspx
+  - title:
+      ar: المركز الدولي لأبحاث وأخلاقيات الذكاء الاصطناعي (ICAIRE)
+      en: International Center for AI Research and Ethics (ICAIRE)
+    url: https://icaire.org/
+  - title:
+      ar: الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (2025)
+      en: National Occupational Standard Framework for Data & AI (2025)
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/File0002.pdf
+  - title:
+      ar: الإطار الأكاديمي السعودي لمؤهلات الذكاء الاصطناعي (2025)
+      en: Saudi Academic Framework for AI Qualifications (2025)
+    url: https://sdaia.gov.sa/en/SDAIA/about/Files/File0003.pdf
+sources_checked: 2026-12-10
+notes: "SDAIA HTML pages sit behind a web firewall: some pages returned 'Request Rejected' to automated browsers, so document URLs were found through archive.org's index and then checked live (all PDFs above answered 200 on 2026-12-10). humain.com is behind Cloudflare (403 to automated checks), so ALLaM links to HUMAIN's Hugging Face page. SDAIA Academy site did not answer. A draft Responsible AI Policy and the CST draft 'Global AI Hub Law' were reported as public consultations; not listed because no live official text was confirmed."

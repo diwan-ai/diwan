@@ -1,0 +1,21 @@
+# Yemen (اليمن): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: ye
+name:
+  ar: اليمن
+  en: Yemen
+region: other
+summary:
+  ar: لم يُعثر لليمن على استراتيجية وطنية أو دليل إرشادي للذكاء الاصطناعي أو قانون لحماية البيانات. وتتنازع سلطتان حكم اليمن؛ والمصدر الرسمي الوحيد الذي عُثر عليه هو وزارة الخارجية التابعة للحكومة المعترف بها دوليًا، التي أوردت خبر مشاركة اليمن في قمة سيول للذكاء الاصطناعي.
+  en: No national AI strategy, AI guideline or data protection law was found for Yemen. Two authorities claim to govern Yemen; the only official source found is the Ministry of Foreign Affairs of the internationally recognized government, which reports Yemen's part in the AI Seoul Summit.
+strategy_status: none
+strategy: []
+authorities: []
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: مشاركة اليمن في قمة سيول للذكاء الاصطناعي (وزارة الخارجية)
+      en: Yemen takes part in the AI Seoul Summit (Ministry of Foreign Affairs)
+    url: https://www.mofa-ye.org/Pages/29034/
+sources_checked: 2026-12-10
+notes: "Only official page found: Ministry of Foreign Affairs, 'Yemen takes part in Seoul summit on artificial intelligence' https://www.mofa-ye.org/Pages/29034/ (live; participation, not a program). The Ministry of Telecommunications and Information Technology has no reachable website (mtit.gov.ye did not answer); Saba news agency (sabanew.net) refuses automated requests. Trackers (dig.watch) mention a March 2025 ministry project 'Strategic Orientation towards Digital Transformation' and a 2023 cybersecurity strategy; no official text found. Two authorities claim the government; only the internationally recognized government's MOFA page was used."

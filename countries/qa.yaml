@@ -1,0 +1,64 @@
+# Qatar (قطر): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: qa
+name:
+  ar: قطر
+  en: Qatar
+region: gcc
+summary:
+  ar: نشر معهد قطر لبحوث الحوسبة (QCRI)، التابع لجامعة حمد بن خليفة، الاستراتيجية الوطنية للذكاء الاصطناعي في قطر في 2019. وتتولى لجنة الذكاء الاصطناعي التابعة لوزارة الاتصالات وتكنولوجيا المعلومات (MCIT) قيادة تنفيذها منذ 2021. وينظّم القانون رقم 13 لسنة 2016 حماية البيانات الشخصية، وتتولى الوكالة الوطنية للأمن السيبراني إنفاذه. ويصدر المعهد النموذج العربي Fanar.
+  en: Qatar's National AI Strategy was published in 2019 by QCRI (Hamad Bin Khalifa University), and an AI Committee under MCIT has led implementation since 2021. Personal data is covered by Law No. 13 of 2016, enforced by the National Cyber Security Agency, and QCRI publishes the Arabic model Fanar.
+strategy_status: published
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في قطر
+      en: National Artificial Intelligence Strategy for Qatar
+    year: 2019
+    publisher:
+      ar: معهد قطر لبحوث الحوسبة (QCRI)، جامعة حمد بن خليفة (HBKU)
+      en: Qatar Computing Research Institute (QCRI), HBKU
+    url: https://qcai-blog.qcri.org/wp-content/uploads/2020/04/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf
+    lang:
+      - en
+    entry: qatar-national-ai-strategy
+authorities:
+  - name:
+      ar: وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)، بما فيها لجنة الذكاء الاصطناعي
+      en: Ministry of Communications and Information Technology (MCIT), incl. the Artificial Intelligence Committee
+    role: ai
+    url: https://www.mcit.gov.qa/en/
+  - name:
+      ar: الوكالة الوطنية للأمن السيبراني (NCSA)، إدارة حماية خصوصية البيانات الشخصية
+      en: National Cyber Security Agency (NCSA), Personal Data Privacy Protection Department
+    role: data
+    url: https://www.ncsa.gov.qa/en/pages/personal-data-privacy-protection-department
+  - name:
+      ar: مركز قطر للذكاء الاصطناعي (QCAI)، معهد قطر لبحوث الحوسبة (QCRI)
+      en: Qatar Center for Artificial Intelligence (QCAI), QCRI
+    role: ai
+    url: https://qcai.qcri.org/
+    company: qcri
+laws:
+  - title:
+      ar: قانون رقم 13 لسنة 2016 بشأن حماية خصوصية البيانات الشخصية (صفحة الوكالة الوطنية للأمن السيبراني)
+      en: Law No. 13 of 2016 on Protecting Personal Data Privacy (NCSA page)
+    year: 2016
+    kind: data-protection
+    url: https://www.ncsa.gov.qa/en/pages/personal-data-privacy-personal-data-privacy-protection-law
+national_models:
+  - name:
+      ar: فنار (QCRI)
+      en: Fanar (QCRI)
+    url: https://fanar.qa/en
+    entry: fanar-1-9b-instruct
+open_data:
+  name:
+    ar: منصة دولة قطر للبيانات المفتوحة
+    en: State of Qatar Open Data portal
+  url: https://www.data.gov.qa/
+initiatives:
+  - title:
+      ar: أبحاث مركز قطر للذكاء الاصطناعي (QCAI) وأدواته ومجموعات بياناته
+      en: Qatar Center for Artificial Intelligence (QCAI) research, tools and datasets
+    url: https://qcai.qcri.org/
+sources_checked: 2026-12-10
+notes: "mcit.gov.qa showed a 'Maintenance Page / site currently unavailable' to every client we tried on 2026-12-10 (curl, headless Chrome, WebFetch), so MCIT pages could not be checked: the AI Committee (created 2021 by Cabinet decision), the GovAI Program, and the draft National AI Policy put to public consultation in December 2025 are known only from QNA (state news agency, 2025-12-30) and press, and are not listed as separate items. The Qatar Central Bank AI Guideline (4 September 2024) is confirmed by QNA, but no live QCB URL for the text was found. The Al Meezan law page answers 200 but its content is blocked to automated browsers; the law ID 7121 is from secondary sources. Fanar's site answered 200 in one check and 403 (Cloudflare) in another. Qai (QIA AI company, December 2025) not listed: its site did not answer. The Al Meezan copy of Law No. 13 of 2016 (https://www.almeezan.qa/LawPage.aspx?id=7121&language=en) is not listed: its content is blocked to automated browsers and the law id comes from secondary sources."

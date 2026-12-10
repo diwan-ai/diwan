@@ -1,0 +1,44 @@
+# Jordan (الأردن): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: jo
+name:
+  ar: الأردن
+  en: Jordan
+region: levant
+summary:
+  ar: تتولى وزارة الاقتصاد الرقمي والريادة (MoDEE) في الأردن قيادة سياسات الذكاء الاصطناعي. وفي 2022، طرحت للاستشارة العامة مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية للأعوام 2023-2027، ومسودة ميثاق وطني لأخلاقيات الذكاء الاصطناعي.
+  en: Jordan's Ministry of Digital Economy and Entrepreneurship (MoDEE) leads AI policy. In 2022 it put a draft AI Strategy and Implementation Plan 2023-2027 and a draft national charter on AI ethics to public consultation.
+strategy_status: announced
+strategy:
+  - title:
+      ar: مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية 2023-2027، المطروحة للاستشارة العامة (خبر على البوابة الحكومية)
+      en: Draft AI Strategy and Implementation Plan 2023-2027, put to public consultation (government portal news)
+    year: 2022
+    publisher:
+      ar: بوابة الحكومة الأردنية
+      en: Jordan government portal
+    url: https://jordan.gov.jo/EN//NewsDetails/The_ministry_of_digital_economy_Entrepreneurship_presents_the_draft_Jordanian_strategy_for_artificial_intelligence_and_its_implementation_plan_20232027_for_public_consultation
+    lang:
+      - en
+      - ar
+authorities:
+  - name:
+      ar: وزارة الاقتصاد الرقمي والريادة (MoDEE)
+      en: Ministry of Digital Economy and Entrepreneurship (MoDEE)
+    role: digital
+    url: https://modee.gov.jo/
+  - name:
+      ar: المركز الوطني للأمن السيبراني
+      en: National Cyber Security Center
+    role: cyber
+    url: https://www.ncsc.jo/
+laws:
+  - title:
+      ar: الميثاق الوطني لأخلاقيات الذكاء الاصطناعي (مسودة مطروحة للتشاور، خبر على البوابة الحكومية)
+      en: National Charter on the Ethics of AI (draft put to consultation, government portal news)
+    year: 2022
+    kind: ai-guideline
+    url: https://jordan.gov.jo/En/NewsDetails/MODEE_presents_the_draft_of_the_national_charter_on_the_ethics_of_AI_for_general_consultation
+national_models: []
+initiatives: []
+sources_checked: 2026-12-10
+notes: "modee.gov.jo (and lob.gov.jo, portal.jordan.gov.jo, opendata.jo) did not answer from our network on 2026-12-10 (timeouts in curl, headless Chrome and WebFetch). archive.org lists a 2026-10-10 copy of the strategy PDF and a 2026-11-02 copy of the MoDEE AI page, but archive.org rate-limited us so the copies were not read. MoDEE URLs come from search results and the archive index; please re-check them from another network. Cabinet approval (October 2022) and the 2023-2027 plan of 68 projects are from the strategy PDF as quoted in search results and from Jordan News. The 2022 ethics charter: only the draft/consultation notice on jordan.gov.jo was checked; the final approval date was not confirmed. No open data portal could be checked. Not listed until re-checked (modee.gov.jo did not answer on 2026-12-10): strategy PDF https://www.modee.gov.jo/ebv4.0/root_storage/en/eb_list_page/40435648.pdf ; Personal Data Protection Law No. 24 of 2023, English text https://www.modee.gov.jo/EBV4.0/Root_Storage/EN/1/PDP_Law_-_English_Version-_officail_translation.pdf ; MoDEE AI page https://modee.gov.jo/en/pages/aicustompage ."

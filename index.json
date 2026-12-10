@@ -5645,5 +5645,1837 @@
         "checked": "2026-12-10"
       }
     ]
-  }
+  },
+  "countries": [
+    {
+      "id": "ae",
+      "name": {
+        "ar": "الإمارات",
+        "en": "United Arab Emirates"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "أطلقت الإمارات استراتيجيتها للذكاء الاصطناعي في أكتوبر 2017، مستهدفة عام 2031، وأصدرت في 2024 ميثاقًا وطنيًا لتطوير الذكاء الاصطناعي واستخدامه. وينظم المرسوم بقانون اتحادي رقم 45 لسنة 2021 حماية البيانات الشخصية على المستوى الاتحادي. وتنشر جهات بحثية مدعومة حكوميًا نماذج مفتوحة تدعم العربية، منها Falcon من معهد الابتكار التكنولوجي (TII) وJais.",
+        "en": "The UAE launched its Strategy for Artificial Intelligence in October 2017 (target year 2031) and in 2024 issued a national Charter for the Development and Use of AI; federal personal data is covered by Decree-Law No. 45 of 2021. State-backed research bodies publish open Arabic-capable models, including Falcon (TII) and Jais."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "استراتيجية الإمارات للذكاء الاصطناعي (صفحة)",
+            "en": "UAE Strategy for Artificial Intelligence (page)"
+          },
+          "year": 2017,
+          "publisher": {
+            "ar": "حكومة الإمارات (u.ae) / مكتب الذكاء الاصطناعي",
+            "en": "UAE Government (u.ae) / UAE AI Office"
+          },
+          "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/Ai/uae-strategy-for-artificial-intelligence",
+          "lang": [
+            "en",
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي 2031 لدولة الإمارات (PDF)",
+            "en": "UAE National Strategy for Artificial Intelligence 2031 (PDF)"
+          },
+          "year": 2018,
+          "publisher": {
+            "ar": "مكتب الذكاء الاصطناعي",
+            "en": "UAE AI Office"
+          },
+          "url": "https://assets.u.ae/api/public/content/deed2bf9d68244ab8119c27f2c52813f?v=87559d49",
+          "lang": [
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "مكتب الذكاء الاصطناعي (وزير الدولة للذكاء الاصطناعي والاقتصاد الرقمي وتطبيقات العمل عن بُعد)",
+            "en": "UAE Artificial Intelligence Office (Minister of State for AI, Digital Economy and Remote Work Applications)"
+          },
+          "role": "ai",
+          "url": "https://ai.gov.ae/",
+          "company": "uae-ai-office"
+        },
+        {
+          "name": {
+            "ar": "مجلس الإمارات للذكاء الاصطناعي",
+            "en": "UAE Council for Artificial Intelligence"
+          },
+          "role": "ai",
+          "url": "https://ai.gov.ae/ai_council/"
+        },
+        {
+          "name": {
+            "ar": "الهيئة العامة لتنظيم قطاع الاتصالات والحكومة الرقمية (TDRA)",
+            "en": "Telecommunications and Digital Government Regulatory Authority (TDRA)"
+          },
+          "role": "digital",
+          "url": "https://tdra.gov.ae/en"
+        },
+        {
+          "name": {
+            "ar": "دبي الرقمية",
+            "en": "Digital Dubai Authority"
+          },
+          "role": "digital",
+          "url": "https://www.digitaldubai.ae/"
+        },
+        {
+          "name": {
+            "ar": "مجلس الذكاء الاصطناعي والتكنولوجيا المتقدمة (AIATC)، أبوظبي",
+            "en": "Artificial Intelligence and Advanced Technology Council (AIATC), Abu Dhabi"
+          },
+          "role": "ai",
+          "url": "https://wam.ae/en/article/b1a3aww-his-capacity-ruler-abu-dhabi-uae-president-issues"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "مرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية (صفحة تعريفية)",
+            "en": "Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (overview page)"
+          },
+          "year": 2021,
+          "kind": "data-protection",
+          "url": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws"
+        },
+        {
+          "title": {
+            "ar": "مرسوم بقانون اتحادي رقم 45 لسنة 2021 (النص العربي)",
+            "en": "Federal Decree-Law No. 45 of 2021 (Arabic text)"
+          },
+          "year": 2021,
+          "kind": "data-protection",
+          "url": "https://assets.u.ae/api/public/content/954629a06cc64fd887771ce3273d6154?v=21d88839"
+        },
+        {
+          "title": {
+            "ar": "قانون حماية البيانات في مركز دبي المالي العالمي (DIFC)، قانون المركز رقم 5 لسنة 2020",
+            "en": "DIFC Data Protection Law, DIFC Law No. 5 of 2020"
+          },
+          "year": 2020,
+          "kind": "data-protection",
+          "url": "https://assets.u.ae/api/public/content/bb94d503629243a7aa548a8cd387ea86?v=df38af26"
+        },
+        {
+          "title": {
+            "ar": "ميثاق الإمارات لتطوير الذكاء الاصطناعي واستخدامه",
+            "en": "UAE Charter for the Development and Use of Artificial Intelligence"
+          },
+          "year": 2024,
+          "kind": "ai-guideline",
+          "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/Ai/The-UAE-Charter-for-the-Development-and-Use-of-Artificial-Intelligence"
+        },
+        {
+          "title": {
+            "ar": "دليل أخلاقيات الذكاء الاصطناعي",
+            "en": "AI Ethics Guide"
+          },
+          "year": 2022,
+          "kind": "ai-guideline",
+          "url": "https://assets.u.ae/api/public/content/893c940c21c4403ea8df7faad66a889e?v=b2f9c1a1"
+        },
+        {
+          "title": {
+            "ar": "دليل تبنّي الذكاء الاصطناعي في الخدمات الحكومية",
+            "en": "AI Adoption Guideline in Government Services"
+          },
+          "year": null,
+          "kind": "ai-guideline",
+          "url": "https://assets.u.ae/api/public/content/efd38f961c104415a22db5e177a73e02?v=57989b9e"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "Falcon (TII)",
+            "en": "Falcon (TII)"
+          },
+          "url": "https://huggingface.co/tiiuae",
+          "entry": "falcon-h1-arabic"
+        },
+        {
+          "name": {
+            "ar": "Jais",
+            "en": "Jais"
+          },
+          "url": "https://huggingface.co/MBZUAI-IFM",
+          "entry": "jais"
+        }
+      ],
+      "open_data": {
+        "name": {
+          "ar": "بيانات، منصة البيانات المفتوحة لدولة الإمارات",
+          "en": "Bayanat, the UAE Open Data Portal"
+        },
+        "url": "https://bayanat.ae/en"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "موارد الذكاء الاصطناعي على البوابة الرسمية لدولة الإمارات (الاستراتيجية والأخلاقيات وأدلة الذكاء الاصطناعي التوليدي)",
+            "en": "AI resources hub (strategy, ethics, generative AI guides) on the official UAE portal"
+          },
+          "url": "https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence/ai-resources"
+        },
+        {
+          "title": {
+            "ar": "الذكاء الاصطناعي في السياسات الحكومية (الرؤساء التنفيذيون للذكاء الاصطناعي في الجهات الاتحادية، ورخصة الذكاء الاصطناعي والبرمجة، ويوم الإمارات للبرمجة)",
+            "en": "AI in government policies (Chief AI Officers in federal entities, AI and coding licence, UAE Codes Day)"
+          },
+          "url": "https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence/artificial-intelligence-in-government-policies"
+        },
+        {
+          "title": {
+            "ar": "معهد الابتكار التكنولوجي (TII) يطلق نموذج Falcon 40B مفتوح المصدر (المكتب الإعلامي لحكومة أبوظبي)",
+            "en": "TII launches open-source Falcon 40B (Abu Dhabi Media Office)"
+          },
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-open-source-falcon-40b-almodel-for-research-and-commercial-use/"
+        },
+        {
+          "title": {
+            "ar": "استراتيجية الحكومة الرقمية لدولة الإمارات 2025",
+            "en": "UAE Digital Government Strategy 2025"
+          },
+          "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/government-services-and-digital-transformation/uae-national-digital-government-strategy"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "ai.gov.ae, uaelegislation.gov.ae, inceptionai.ai, mbzuai.ac.ae and dubaiai.ae return Cloudflare/WAF 403 to automated checks, so documents are linked from the official u.ae portal and its assets.u.ae copies (all answered 200). The ai.gov.ae links (AI Office, AI Council) are taken from u.ae pages and could not be opened directly. Years read from the PDFs: strategy PDF mentions February 2018 (so year 2018), AI Ethics Guide is dated 2022. The AI Adoption Guideline has no clear date (it cites 2022 indexes), so year is null. The Strategy launch (October 2017) is stated on u.ae. ADGM data protection regulations exist but no official ADGM page was checked. The Jais link is MBZUAI's Institute of Foundation Models Hugging Face org (the Diwan entry 'jais' points to huggingface.co/IFM)."
+    },
+    {
+      "id": "bh",
+      "name": {
+        "ar": "البحرين",
+        "en": "Bahrain"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "أطلقت هيئة المعلومات والحكومة الإلكترونية (iGA) في البحرين السياسة الوطنية لاستخدام الذكاء الاصطناعي في يوليو 2025 (الإصدار 1.0 من الوثيقة، بتاريخ 20 مايو 2025)، واعتمدت الدليل الاسترشادي لأخلاقيات استخدام الذكاء الاصطناعي في دول مجلس التعاون الخليجي. وينظم القانون رقم 30 لسنة 2018 حماية البيانات الشخصية، بإشراف هيئة حماية البيانات الشخصية.",
+        "en": "Bahrain's Information & eGovernment Authority (iGA) launched a National Policy for the Use of Artificial Intelligence in July 2025 (document version 1.0, 20 May 2025) and adopted the GCC Guiding Manual on the Ethics of AI Use. Personal data is covered by Law No. 30 of 2018, overseen by the Personal Data Protection Authority."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "السياسة العامة لاستخدام الذكاء الاصطناعي (السياسة الوطنية لاستخدام الذكاء الاصطناعي)، الإصدار 1.0",
+            "en": "General Policy for the Use of Artificial Intelligence (National Policy for the Use of AI), version 1.0"
+          },
+          "year": 2025,
+          "publisher": {
+            "ar": "هيئة المعلومات والحكومة الإلكترونية (iGA)",
+            "en": "Information & eGovernment Authority (iGA)"
+          },
+          "url": "https://www.iga.gov.bh/Media/Publications/National%20Digital%20Policies/General%20Policy%20for%20the%20Use%20of%20AI.pdf",
+          "lang": [
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "هيئة المعلومات والحكومة الإلكترونية (iGA)",
+            "en": "Information & eGovernment Authority (iGA)"
+          },
+          "role": "digital",
+          "url": "https://www.iga.gov.bh/en/"
+        },
+        {
+          "name": {
+            "ar": "هيئة حماية البيانات الشخصية",
+            "en": "Personal Data Protection Authority"
+          },
+          "role": "data",
+          "url": "https://www.pdp.gov.bh/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قانون رقم 30 لسنة 2018 بشأن حماية البيانات الشخصية (نص القانون، PDPA)",
+            "en": "Law No. 30 of 2018 on Personal Data Protection (PDPA text)"
+          },
+          "year": 2018,
+          "kind": "data-protection",
+          "url": "https://www.pdp.gov.bh/regulations.html"
+        },
+        {
+          "title": {
+            "ar": "الدليل الاسترشادي لأخلاقيات استخدام الذكاء الاصطناعي في دول مجلس التعاون الخليجي (إعلان اعتماده في البحرين، يوليو 2025)",
+            "en": "Guiding Manual on the Ethics of AI Use in the GCC (adopted by Bahrain, July 2025; announcement)"
+          },
+          "year": 2025,
+          "kind": "ai-guideline",
+          "url": "https://www.iga.gov.bh/en/article/bahrain-launches-national-ai-policy-and-adopts-gcc-ethics-manual"
+        }
+      ],
+      "national_models": [],
+      "open_data": {
+        "name": {
+          "ar": "منصة البحرين للبيانات المفتوحة",
+          "en": "Bahrain Open Data Portal"
+        },
+        "url": "https://www.data.gov.bh/"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "تقرير اليونسكو لتقييم جاهزية البحرين للذكاء الاصطناعي (RAM)، 12 نوفمبر 2025 (متاح على موقع هيئة المعلومات والحكومة الإلكترونية، iGA)",
+            "en": "UNESCO AI Readiness Assessment (RAM) report for Bahrain, 12 November 2025 (hosted by iGA)"
+          },
+          "url": "https://www.iga.gov.bh/Media/Agencies/Kingdom%20of%20Bahrain%20AI%20RAM%20Report.pdf"
+        },
+        {
+          "title": {
+            "ar": "السياسات الرقمية الوطنية (هيئة المعلومات والحكومة الإلكترونية، iGA)",
+            "en": "National Digital Policies (iGA)"
+          },
+          "url": "https://www.iga.gov.bh/en/category/national-digital-policies"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "The iGA news item (27 Jul 2025) and the policy PDF were read directly. The GCC ethics manual itself was not found as a separate official file; only the iGA announcement is linked. pdp.gov.bh English pages return 403 to automated clients; the Arabic home and law page answer 200, and the law PDF (assets/pdf/regulations.pdf) answers 200 to some clients only. The Official Gazette copy on legalaffairs.gov.bh did not answer. Reports of a draft AI law in the Shura Council were not checked against an official source and are not listed. Tamkeen's AI skills programme (tamkeen.bh) is behind Cloudflare and was not verified."
+    },
+    {
+      "id": "dj",
+      "name": {
+        "ar": "جيبوتي",
+        "en": "Djibouti"
+      },
+      "region": "horn",
+      "summary": {
+        "ar": "عرضت جيبوتي أول استراتيجية وطنية للذكاء الاصطناعي (SNIA 2026-2030) خلال منتداها الوطني الأول للذكاء الاصطناعي في سبتمبر 2026، الذي نظمته الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار بدعم من اليونسكو والإسكوا. ولا يوجد حتى الآن قانون خاص بالذكاء الاصطناعي، فيما ينظم القانون الرقمي شؤون البيانات.",
+        "en": "Djibouti presented its first National AI Strategy (SNIA 2026-2030) at its first national AI forum in September 2026, organized by the Ministry Delegate for the Digital Economy and Innovation with UNESCO and ESCWA support. There is no AI-specific law yet; a Digital Code covers data."
+      },
+      "strategy_status": "announced",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي (SNIA) 2026-2030",
+            "en": "Stratégie nationale d'intelligence artificielle (SNIA) 2026-2030"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "الوزارة المنتدبة المكلفة بالاقتصاد الرقمي والابتكار (MDENI) (نقلًا عن صحيفة الأمة الحكومية اليومية)",
+            "en": "Ministry Delegate for the Digital Economy and Innovation (MDENI) (reported by La Nation, state daily)"
+          },
+          "url": "https://www.lanation.dj/premier-forum-national-sur-lintelligence-artificielle-djibouti-devoile-sa-strategie-nationale-2026-2030/",
+          "lang": [
+            "fr"
+          ]
+        }
+      ],
+      "authorities": [],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "جيبوتي تعرض طموحاتها في الذكاء الاصطناعي والاتصال والإدارة الرقمية في جنيف (وكالة الأنباء الجيبوتية، ADI)",
+            "en": "Djibouti presents its AI, connectivity and digital administration ambitions in Geneva (ADI)"
+          },
+          "url": "https://www.adi.dj/article/138742"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "No official SNIA document and no MDENI website were found; strategy facts come from La Nation (state daily) and ADI (state news agency). Strategy pillars per La Nation: governance and ethics; human capacity, research and innovation; data, infrastructure and cybersecurity; ecosystem and partnerships; sector applications. The Code du numérique is cited but its text was not located (journalofficiel.dj is live but not searched in depth)."
+    },
+    {
+      "id": "dz",
+      "name": {
+        "ar": "الجزائر",
+        "en": "Algeria"
+      },
+      "region": "maghreb",
+      "summary": {
+        "ar": "عرضت الجزائر أول استراتيجية وطنية للذكاء الاصطناعي في ديسمبر 2024. وراجعت الحكومة مشروع الاستراتيجية في 25 مايو 2026، بمحاور تشمل البيانات والبنية التحتية الرقمية والمهارات البشرية، وتتولى وزارة التعليم العالي تنسيق تنفيذها. ولم يُنشر النص الكامل للاستراتيجية.",
+        "en": "Algeria presented its first National AI Strategy in December 2024; the government reviewed the draft strategy on 25 May 2026 (axes: data, digital infrastructure, human skills) and the Ministry of Higher Education is coordinating its implementation. No full strategy text is public."
+      },
+      "strategy_status": "announced",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي (مشروع راجعته الحكومة في 25 مايو 2026)",
+            "en": "National Artificial Intelligence Strategy (draft reviewed by the government, 25 May 2026)"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "الحكومة الجزائرية (نقلًا عن الإذاعة الحكومية؛ لا توجد وثيقة منشورة)",
+            "en": "Government of Algeria (reported by state radio; no public document)"
+          },
+          "url": "https://news.radioalgerie.dz/en/node/86938",
+          "lang": [
+            "ar",
+            "fr"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة التعليم العالي والبحث العلمي",
+            "en": "Ministry of Higher Education and Scientific Research"
+          },
+          "role": "ai",
+          "url": "https://www.mesrs.dz/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "عرض أول استراتيجية وطنية للذكاء الاصطناعي في المؤتمر الأفريقي الثالث للمؤسسات الناشئة (ديسمبر 2024)",
+            "en": "First National AI Strategy presented at the 3rd African Startup Conference (Dec 2024)"
+          },
+          "url": "https://news.radioalgerie.dz/fr/node/56441"
+        },
+        {
+          "title": {
+            "ar": "اجتماع تنسيقي لتنفيذ الاستراتيجية الوطنية للذكاء الاصطناعي (وزارة التعليم العالي)",
+            "en": "Coordination meeting on implementing the national AI strategy (Ministry of Higher Education)"
+          },
+          "url": "https://www.aps.dz/fr/algerie/education-et-technologie/msg23yd3-reunion-de-coordination-pour-la-mise-en-%C5%93uvre-de-la-strategie-nationale-en-matiere-de-l-ia"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "Sources are state media (Radio Algérie, APS) only; no official strategy PDF was found. Data protection: Law 18-07 of 10 June 2018 (amended by Law 25-11 of 2025) and the authority ANPDP (anpdp.dz) exist, but anpdp.dz and joradp.dz (official journal) did not answer from here and had no archive.org copy, so they are not listed. APS (11 Mar 2026) reports the Ministry of Knowledge Economy, Startups and Micro-enterprises is 'developing AI models tailored to the country's specificities'; no model was found. Ministries for digitalization and post/telecom sites did not answer. Diwan lists libraries by linuxscout (Taha Zerrouki: mishkal, qalsadi, pyarabic) tagged MENA, not by country, so they are not linked here."
+    },
+    {
+      "id": "eg",
+      "name": {
+        "ar": "مصر",
+        "en": "Egypt"
+      },
+      "region": "nile",
+      "summary": {
+        "ar": "تنفذ مصر الإصدار الثاني من الاستراتيجية الوطنية للذكاء الاصطناعي (2025-2030) بقيادة المجلس الوطني للذكاء الاصطناعي، إلى جانب ميثاق الذكاء الاصطناعي المسؤول الصادر في 2023، وإرشادات وطنية للذكاء الاصطناعي الجدير بالثقة والذكاء الاصطناعي التوليدي صدرت في 2026. وفي فبراير 2026، أعلنت وزارة الاتصالات وتكنولوجيا المعلومات عن Karnak، وهو نموذج لغوي كبير وطني باللغة العربية أتاحه مركز الابتكار التطبيقي التابع لها بشكل مفتوح.",
+        "en": "Egypt runs a second National AI Strategy (2025-2030) led by the National Council for Artificial Intelligence, with a 2023 Responsible AI Charter and 2026 national guidelines for trustworthy and generative AI. In February 2026 the Ministry of Communications and IT announced Karnak, a national Arabic LLM published openly by its Applied Innovation Center."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في مصر — الإصدار الثاني (2025-2030)",
+            "en": "Egypt National Artificial Intelligence Strategy - Second Edition (2025-2030)"
+          },
+          "year": 2025,
+          "publisher": {
+            "ar": "المجلس الوطني للذكاء الاصطناعي (NCAI)",
+            "en": "National Council for Artificial Intelligence (NCAI)"
+          },
+          "url": "https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf",
+          "lang": [
+            "en"
+          ]
+        },
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في مصر (الإصدار الأول)",
+            "en": "Egypt National Artificial Intelligence Strategy (first edition)"
+          },
+          "year": 2021,
+          "publisher": {
+            "ar": "المجلس الوطني للذكاء الاصطناعي (NCAI)",
+            "en": "National Council for Artificial Intelligence (NCAI)"
+          },
+          "url": "https://ai.gov.eg/SynchedFiles/en/Resources/Egypt%20National%20AI%20Strategy-%20English.pdf",
+          "lang": [
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "المجلس الوطني للذكاء الاصطناعي (NCAI)",
+            "en": "National Council for Artificial Intelligence (NCAI)"
+          },
+          "role": "ai",
+          "url": "https://ai.gov.eg/"
+        },
+        {
+          "name": {
+            "ar": "وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)",
+            "en": "Ministry of Communications and Information Technology (MCIT)"
+          },
+          "role": "digital",
+          "url": "https://mcit.gov.eg/en/Artificial_Intelligence"
+        },
+        {
+          "name": {
+            "ar": "مركز حماية البيانات الشخصية (PDPC)",
+            "en": "Personal Data Protection Center (PDPC)"
+          },
+          "role": "data",
+          "url": "https://pdpc.gov.eg/"
+        },
+        {
+          "name": {
+            "ar": "مركز الابتكار التطبيقي (AIC)، وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)",
+            "en": "Applied Innovation Center (AIC), MCIT"
+          },
+          "role": "ai",
+          "url": "https://aic.gov.eg/"
+        },
+        {
+          "name": {
+            "ar": "هيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA)",
+            "en": "Information Technology Industry Development Agency (ITIDA)"
+          },
+          "role": "digital",
+          "url": "https://www.itida.gov.eg/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قانون حماية البيانات الشخصية رقم 151 لسنة 2020 (بإشراف مركز حماية البيانات الشخصية، PDPC)",
+            "en": "Personal Data Protection Law No. 151 of 2020 (supervised by the PDPC)"
+          },
+          "year": 2020,
+          "kind": "data-protection",
+          "url": "https://pdpc.gov.eg/"
+        },
+        {
+          "title": {
+            "ar": "الميثاق المصري للذكاء الاصطناعي المسؤول، الإصدار 1.0",
+            "en": "Egyptian Charter for Responsible AI v1.0"
+          },
+          "year": 2023,
+          "kind": "ai-guideline",
+          "url": "https://ai.gov.eg/SynchedFiles/en/Resources/Egyptian%20Charter%20For%20Responsible%20AI.pdf"
+        },
+        {
+          "title": {
+            "ar": "الإرشادات الوطنية المصرية للذكاء الاصطناعي الجدير بالثقة والمسؤول (الإصدار 2.0)",
+            "en": "Egypt National Guidelines for Trustworthy and Responsible AI (edition 2.0)"
+          },
+          "year": 2026,
+          "kind": "ai-guideline",
+          "url": "https://ai.gov.eg/SynchedFiles/ar/Resources/Egypt%20National%20Guidelines%20for%20Trustworthy%20and%20Responsible%20AI.pdf"
+        },
+        {
+          "title": {
+            "ar": "دليل الإطار الوطني لحوكمة الذكاء الاصطناعي في مصر",
+            "en": "Guide to Egypt's National AI Governance Framework"
+          },
+          "year": 2026,
+          "kind": "ai-guideline",
+          "url": "https://ai.gov.eg/SynchedFiles/ar/Resources/Guide%20to%20Egypt%E2%80%99s%20National%20AI%20Governance%20Framework.pdf"
+        },
+        {
+          "title": {
+            "ar": "الإرشادات الوطنية المصرية للذكاء الاصطناعي التوليدي، الإصدار 1.0",
+            "en": "Egypt's National Generative AI Guidelines v1.0"
+          },
+          "year": 2026,
+          "kind": "ai-guideline",
+          "url": "https://ai.gov.eg/SynchedFiles/ar/Resources/EGYPT%20National%20Guidlines%20for%20Generative%20AI.pdf"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "Karnak (Karnak-40B، Karnak-6B؛ مركز الابتكار التطبيقي)",
+            "en": "Karnak (Karnak-40B, Karnak-6B; Applied Innovation Center)"
+          },
+          "url": "https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0"
+        }
+      ],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "إطلاق النموذج اللغوي الكبير الوطني Karnak في قمة «عالم الذكاء الاصطناعي» للشرق الأوسط وأفريقيا في مصر (فبراير 2026)",
+            "en": "Karnak national LLM launch at Ai Everything MEA Egypt (Feb 2026)"
+          },
+          "url": "https://itida.gov.eg/English/PressReleases/Pages/egypt-national-ai-karnak-llm-launch-Ai-Everything-MEA-2026.aspx"
+        },
+        {
+          "title": {
+            "ar": "منصة مصر الرقمية للخدمات الحكومية",
+            "en": "Digital Egypt government services platform"
+          },
+          "url": "https://digital.gov.eg/"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "ai.gov.eg and pdpc.gov.eg are JavaScript apps; deep pages could not be read, so PDF links are used. The 2026 guideline PDFs name the council 'National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies' (renamed). The official text of Law 151/2020 and its 2025 executive regulations was not found on a government domain; the PDPC home page is linked instead. Karnak benchmark claims are MCIT's own and were not checked. digital.gov.eg answered 200 once and timed out on a second check today (flaky). No official open data portal was reachable (data.gov.eg did not answer). Karnak is not yet a Diwan entry (candidate)."
+    },
+    {
+      "id": "iq",
+      "name": {
+        "ar": "العراق",
+        "en": "Iraq"
+      },
+      "region": "other",
+      "summary": {
+        "ar": "لدى العراق لجنة عليا للذكاء الاصطناعي ومركز وطني للذكاء الاصطناعي تابع لمكتب رئيس مجلس الوزراء. ولا تزال الاستراتيجية الوطنية للذكاء الاصطناعي قيد الإعداد، وقد ناقشتها وزارة التخطيط في أبريل 2026 إلى جانب نموذج لغوي كبير سيادي عراقي مخطط له. ولم يُعثر على استراتيجية منشورة أو قواعد للذكاء الاصطناعي أو قانون لحماية البيانات الشخصية على المواقع الرسمية.",
+        "en": "Iraq has a Higher Committee for Artificial Intelligence and a National AI Center under the Prime Minister's Office; a national AI strategy is still being drafted, and in April 2026 the Ministry of Planning discussed it together with a planned sovereign Iraqi LLM. No published strategy, AI rules or personal data protection law were found on official sites."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "اللجنة العليا للذكاء الاصطناعي (الاجتماع الثالث برئاسة وزير التخطيط، 3 فبراير 2025)",
+            "en": "Higher Committee for Artificial Intelligence (third meeting chaired by the Minister of Planning, 3 Feb 2025)"
+          },
+          "role": "ai",
+          "url": "https://mop.gov.iq/archives/29001"
+        },
+        {
+          "name": {
+            "ar": "وزارة التخطيط",
+            "en": "Ministry of Planning"
+          },
+          "role": "ai",
+          "url": "https://mop.gov.iq/"
+        },
+        {
+          "name": {
+            "ar": "وزارة الاتصالات",
+            "en": "Ministry of Communications"
+          },
+          "role": "digital",
+          "url": "https://moc.gov.iq/"
+        },
+        {
+          "name": {
+            "ar": "بوابة أور للخدمات الحكومية الإلكترونية (مكتب رئيس مجلس الوزراء)",
+            "en": "Ur e-government portal (Prime Minister's Office)"
+          },
+          "role": "digital",
+          "url": "https://ur.gov.iq/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "اجتماع وزارة التخطيط بشأن الاستراتيجية الوطنية للذكاء الاصطناعي ونموذج لغوي وطني سيادي (Iraq LLM)، 26 أبريل 2026",
+            "en": "Ministry of Planning meeting on the national AI strategy and a sovereign national language model (Iraq LLM), 26 April 2026"
+          },
+          "url": "https://mop.gov.iq/archives/37219"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "The strategy (reported by press as INSAIN, first reviewed by the Higher Committee in August 2024) has no published official text; the Ministry of Planning page of 26 April 2026 says its goals are still being refined to be measurable. The National AI Center (المركز الوطني للذكاء الاصطناعي) is named on that page as part of the Prime Minister's Office, but no own website was found. pmo.iq, ina.iq (state news agency) and cmc.iq are behind Cloudflare (403) and could not be read. iraqi.ai did not answer. The Iraq LLM is a plan, not a released model. No national open data portal was found. Iraq has no personal data protection law in force that we could confirm on an official site."
+    },
+    {
+      "id": "jo",
+      "name": {
+        "ar": "الأردن",
+        "en": "Jordan"
+      },
+      "region": "levant",
+      "summary": {
+        "ar": "تتولى وزارة الاقتصاد الرقمي والريادة (MoDEE) في الأردن قيادة سياسات الذكاء الاصطناعي. وفي 2022، طرحت للاستشارة العامة مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية للأعوام 2023-2027، ومسودة ميثاق وطني لأخلاقيات الذكاء الاصطناعي.",
+        "en": "Jordan's Ministry of Digital Economy and Entrepreneurship (MoDEE) leads AI policy. In 2022 it put a draft AI Strategy and Implementation Plan 2023-2027 and a draft national charter on AI ethics to public consultation."
+      },
+      "strategy_status": "announced",
+      "strategy": [
+        {
+          "title": {
+            "ar": "مسودة استراتيجية الذكاء الاصطناعي وخطتها التنفيذية 2023-2027، المطروحة للاستشارة العامة (خبر على البوابة الحكومية)",
+            "en": "Draft AI Strategy and Implementation Plan 2023-2027, put to public consultation (government portal news)"
+          },
+          "year": 2022,
+          "publisher": {
+            "ar": "بوابة الحكومة الأردنية",
+            "en": "Jordan government portal"
+          },
+          "url": "https://jordan.gov.jo/EN//NewsDetails/The_ministry_of_digital_economy_Entrepreneurship_presents_the_draft_Jordanian_strategy_for_artificial_intelligence_and_its_implementation_plan_20232027_for_public_consultation",
+          "lang": [
+            "en",
+            "ar"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الاقتصاد الرقمي والريادة (MoDEE)",
+            "en": "Ministry of Digital Economy and Entrepreneurship (MoDEE)"
+          },
+          "role": "digital",
+          "url": "https://modee.gov.jo/"
+        },
+        {
+          "name": {
+            "ar": "المركز الوطني للأمن السيبراني",
+            "en": "National Cyber Security Center"
+          },
+          "role": "cyber",
+          "url": "https://www.ncsc.jo/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "الميثاق الوطني لأخلاقيات الذكاء الاصطناعي (مسودة مطروحة للتشاور، خبر على البوابة الحكومية)",
+            "en": "National Charter on the Ethics of AI (draft put to consultation, government portal news)"
+          },
+          "year": 2022,
+          "kind": "ai-guideline",
+          "url": "https://jordan.gov.jo/En/NewsDetails/MODEE_presents_the_draft_of_the_national_charter_on_the_ethics_of_AI_for_general_consultation"
+        }
+      ],
+      "national_models": [],
+      "initiatives": [],
+      "sources_checked": "2026-12-10",
+      "notes": "modee.gov.jo (and lob.gov.jo, portal.jordan.gov.jo, opendata.jo) did not answer from our network on 2026-12-10 (timeouts in curl, headless Chrome and WebFetch). archive.org lists a 2026-10-10 copy of the strategy PDF and a 2026-11-02 copy of the MoDEE AI page, but archive.org rate-limited us so the copies were not read. MoDEE URLs come from search results and the archive index; please re-check them from another network. Cabinet approval (October 2022) and the 2023-2027 plan of 68 projects are from the strategy PDF as quoted in search results and from Jordan News. The 2022 ethics charter: only the draft/consultation notice on jordan.gov.jo was checked; the final approval date was not confirmed. No open data portal could be checked. Not listed until re-checked (modee.gov.jo did not answer on 2026-12-10): strategy PDF https://www.modee.gov.jo/ebv4.0/root_storage/en/eb_list_page/40435648.pdf ; Personal Data Protection Law No. 24 of 2023, English text https://www.modee.gov.jo/EBV4.0/Root_Storage/EN/1/PDP_Law_-_English_Version-_officail_translation.pdf ; MoDEE AI page https://modee.gov.jo/en/pages/aicustompage ."
+    },
+    {
+      "id": "km",
+      "name": {
+        "ar": "جزر القمر",
+        "en": "Comoros"
+      },
+      "region": "other",
+      "summary": {
+        "ar": "لا توجد في جزر القمر استراتيجية وطنية أو تشريعات خاصة بالذكاء الاصطناعي. وتتولى الوكالة الوطنية للتنمية الرقمية (ANADEN) تنفيذ خطتها الرقمية «جزر القمر الرقمية 2028».",
+        "en": "Comoros has no national AI strategy or AI law. Its digital plan is 'Comores Numérique 2028', run by the National Agency for Digital Development (ANADEN)."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "الوكالة الوطنية للتنمية الرقمية (ANADEN)",
+            "en": "National Agency for Digital Development (ANADEN)"
+          },
+          "role": "digital",
+          "url": "https://anaden.km/"
+        },
+        {
+          "name": {
+            "ar": "الهيئة الوطنية لتنظيم تكنولوجيا المعلومات والاتصالات (ANRTIC)",
+            "en": "National ICT Regulatory Authority (ANRTIC)"
+          },
+          "role": "digital",
+          "url": "https://www.anrtic.km/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الرقمية الوطنية «جزر القمر الرقمية 2028»",
+            "en": "Comores Numérique 2028 national digital strategy"
+          },
+          "url": "https://anaden.km/"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "Press (CapMad, blocked to automated access) reports a first AI forum on 31 March 2026 in Moroni, co-organized with ANADEN; no official page found. No data protection authority or law text found. No open data portal found."
+    },
+    {
+      "id": "kw",
+      "name": {
+        "ar": "الكويت",
+        "en": "Kuwait"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "تصدر هيئة الاتصالات وتقنية المعلومات (CITRA) في الكويت قواعد خصوصية البيانات وتصنيفها، ونشرت في 2026 استراتيجية وطنية للاتصال في عصر الجيل الخامس المتقدم والذكاء الاصطناعي. وتشير تقارير إلى أن الاستراتيجية الوطنية للذكاء الاصطناعي (2025-2028)، التي أعدها الجهاز المركزي لتكنولوجيا المعلومات، ما زالت مسودة؛ ولم يُعثر على نص رسمي نهائي لها.",
+        "en": "Kuwait's telecom and IT regulator CITRA issues data privacy and data classification rules, and in 2026 published a national 5G-Advanced and AI Era connectivity strategy. A national AI strategy (2025-2028) prepared by the Central Agency for Information Technology has been reported as a draft; no official final text was found."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "هيئة الاتصالات وتقنية المعلومات (CITRA)",
+            "en": "Communication and Information Technology Regulatory Authority (CITRA)"
+          },
+          "role": "data",
+          "url": "https://www.citra.gov.kw/sites/en/Pages/default.aspx"
+        },
+        {
+          "name": {
+            "ar": "الجهاز المركزي لتكنولوجيا المعلومات (CAIT)",
+            "en": "Central Agency for Information Technology (CAIT)"
+          },
+          "role": "digital",
+          "url": "https://www.cait.gov.kw/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قرار هيئة الاتصالات وتقنية المعلومات (CITRA) رقم 42 لسنة 2021 بشأن لائحة حماية خصوصية البيانات",
+            "en": "CITRA Resolution No. 42 of 2021 on the Data Privacy Protection Regulation"
+          },
+          "year": 2021,
+          "kind": "data-protection",
+          "url": "https://www.citra.gov.kw/sites/en/LegalReferences/Resolution-No-42-On-Data-Privacy-Protection-Regulation.pdf"
+        },
+        {
+          "title": {
+            "ar": "سياسة تصنيف البيانات لهيئة الاتصالات وتقنية المعلومات (CITRA)",
+            "en": "CITRA Data Classification Policy"
+          },
+          "year": null,
+          "kind": "other",
+          "url": "https://www.citra.gov.kw/sites/en/LegalReferences/Data_Classification_Policy.pdf"
+        }
+      ],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "الكويت في عصر الجيل الخامس المتقدم والذكاء الاصطناعي: الاستراتيجية الوطنية للاتصال (CITRA، 2026)",
+            "en": "Kuwait 5G-A & AI Era: National Connectivity Strategy (CITRA, 2026)"
+          },
+          "url": "https://www.citra.gov.kw/sites/en/ReportsNdata/Kuwait%205G-Advanced%20and%20AI%20Era.pdf"
+        },
+        {
+          "title": {
+            "ar": "وفد الكويت (CITRA، CAIT) في الحوار العالمي الأول للأمم المتحدة بشأن حوكمة الذكاء الاصطناعي، جنيف، يوليو 2026",
+            "en": "Kuwait delegation (CITRA, CAIT) at the first UN Global Dialogue on AI Governance, Geneva, July 2026"
+          },
+          "url": "https://www.citra.gov.kw/sites/en/Pages/NewsDetails.aspx?NewsID=121"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "cait.gov.kw did not answer (timeout) on 2026-12-10, so the draft Kuwait National AI Strategy 2025-2028 (reported by dig.watch and a BCG-based release as prepared by CAIT) could not be checked and is not listed. Law firms report that CITRA Resolution No. 26 of 2024 replaced Resolution 42 of 2021 (in force February 2024); the official text of 26/2024 was not found on citra.gov.kw, so the older live text is listed. Scope of the regulation (all sectors vs CITRA licensees) differs between sources. The CITRA 5G-A & AI Era document (p.42) says Kuwait 'has not yet established a dedicated AI regulatory framework' and describes a five-pillar AI governance architecture CITRA is studying. e.gov.kw (open data page) returned 403, so open_data is omitted. CAIT URL kept as the official agency home although it did not load."
+    },
+    {
+      "id": "lb",
+      "name": {
+        "ar": "لبنان",
+        "en": "Lebanon"
+      },
+      "region": "levant",
+      "summary": {
+        "ar": "استحدث لبنان وزارة دولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI) في 2025. ونشرت الوزارة الاستراتيجية الوطنية للذكاء الاصطناعي 2032 في سبتمبر 2026، وأجرت مشاورات عامة حول إطار وطني للذكاء الاصطناعي وإرشادات للأمن السيبراني وخصوصية البيانات. ويُعد برنامجها «NUMŪ» البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي بدعم حكومي.",
+        "en": "Lebanon created a Ministry of State for Technology and Artificial Intelligence (MITAI) in 2025, which published the National Artificial Intelligence Strategy 2032 in September 2026 and ran public consultations on a National AI Framework and on cybersecurity and data privacy guidelines. Its NUMŪ programme is the government-backed national digital and AI training programme."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الجمهورية القادمة رقمية: الاستراتيجية الوطنية للذكاء الاصطناعي في لبنان 2032",
+            "en": "The Next Republic is Digital: Lebanon's National Artificial Intelligence Strategy 2032"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "مكتب وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي (MITAI)",
+            "en": "Office of the Minister of State for Information Technology and Artificial Intelligence (MITAI)"
+          },
+          "url": "https://www.mitai.gov.lb/documents/National_AI_Strategy_for_Lebanon_2032.pdf",
+          "lang": [
+            "en"
+          ]
+        },
+        {
+          "title": {
+            "ar": "صفحة ملخص الاستراتيجية",
+            "en": "Strategy summary page"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "مكتب وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي (MITAI)",
+            "en": "MITAI"
+          },
+          "url": "https://www.mitai.gov.lb/strategy",
+          "lang": [
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الدولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI)",
+            "en": "Ministry of State for Technology and Artificial Intelligence (MITAI)"
+          },
+          "role": "ai",
+          "url": "https://www.mitai.gov.lb/"
+        },
+        {
+          "name": {
+            "ar": "مكتب وزير الدولة لشؤون التنمية الإدارية (OMSAR)",
+            "en": "Office of the Minister of State for Administrative Reform (OMSAR)"
+          },
+          "role": "digital",
+          "url": "https://www.omsar.gov.lb/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "الإطار الوطني للذكاء الاصطناعي (انتهت المشاورات العامة)",
+            "en": "National AI Framework (public consultation, closed)"
+          },
+          "year": null,
+          "kind": "ai-guideline",
+          "url": "https://www.mitai.gov.lb/public-consultation"
+        }
+      ],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "NUMŪ، البرنامج الوطني للتدريب الرقمي والذكاء الاصطناعي (يشمل «مليون خبير أوامر»)",
+            "en": "NUMŪ, National Digital & AI Training Program (incl. 'One Million Prompters')"
+          },
+          "url": "https://www.mitai.gov.lb/numu"
+        },
+        {
+          "title": {
+            "ar": "المشاورات العامة لوزارة الدولة لشؤون التكنولوجيا والذكاء الاصطناعي (MITAI): الإطار الوطني للذكاء الاصطناعي؛ إرشادات الأمن السيبراني وخصوصية البيانات؛ إطار الجاهزية السيبرانية",
+            "en": "MITAI public consultations (National AI Framework; Cybersecurity and Data Privacy Guidelines; Cyber Readiness Framework)"
+          },
+          "url": "https://www.mitai.gov.lb/public-consultation"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "mitai.gov.lb pages render with JavaScript; they were read with a headless browser, and the strategy PDF (dated September 2026) was read directly. The earlier five-year plan 'LEAP' (April 2025) is reported in press; MITAI's site uses 'LEAP – Path to 2030' as a menu label but we did not find a separate LEAP document. Law No. 81 of 2018 on Electronic Transactions and Personal Data is in force, but no official gov.lb copy was found (only UN ESCWA and law-firm copies), so it is not listed; MITAI says national data protection and cybersecurity laws are still drafts. omsar.gov.lb and pcm.gov.lb (official gazette) are behind Cloudflare or did not answer. No national open data portal or national model was found."
+    },
+    {
+      "id": "ly",
+      "name": {
+        "ar": "ليبيا",
+        "en": "Libya"
+      },
+      "region": "maghreb",
+      "summary": {
+        "ar": "توجد في ليبيا حكومات متنافسة. واعتمدت حكومة الوحدة الوطنية، ومقرها طرابلس، الاستراتيجية الوطنية للذكاء الاصطناعي (2026-2030) والميثاق الوطني لأخلاقيات الذكاء الاصطناعي في 1 يونيو 2026. وأعدّت الهيئة العامة للمعلومات الاستراتيجية، التي تستهدف استخدام الذكاء الاصطناعي في 80% من الجهات الحكومية وأتمتة 50% من المعاملات الحكومية.",
+        "en": "Libya has rival governments. The Tripoli-based Government of National Unity adopted a National AI Strategy (2026-2030) and a National Charter for AI Ethics on 1 June 2026; the General Information Authority prepared the strategy. Its targets include AI use in 80% of government entities and 50% of government transactions automated."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في ليبيا 2025-2030 (وثيقة مؤرخة في ديسمبر 2025)",
+            "en": "National Artificial Intelligence Strategy of Libya 2025-2030 (document dated Dec 2025)"
+          },
+          "year": 2025,
+          "publisher": {
+            "ar": "الهيئة العامة للمعلومات (GIA)",
+            "en": "General Information Authority (GIA)"
+          },
+          "url": "https://www.gia.gov.ly/wp-content/uploads/2026/02/Ai-s-l-i-r_.pdf",
+          "lang": [
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "اعتماد الاستراتيجية الوطنية للذكاء الاصطناعي 2026-2030 والميثاق الوطني لأخلاقيات الذكاء الاصطناعي (1 يونيو 2026)",
+            "en": "Adoption of the National AI Strategy 2026-2030 and the National Charter for AI Ethics (1 June 2026)"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "الهيئة العامة للمعلومات (GIA)",
+            "en": "General Information Authority (GIA)"
+          },
+          "url": "https://www.gia.gov.ly/en/2026/06/02/libya-adopts-the-ethical-charter-and-artificial-intelligence-strategy-with-a-2030-vision-and-ambitious-goals/",
+          "lang": [
+            "ar",
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "الهيئة العامة للمعلومات (GIA)",
+            "en": "General Information Authority (GIA)"
+          },
+          "role": "data",
+          "url": "https://www.gia.gov.ly/"
+        },
+        {
+          "name": {
+            "ar": "الهيئة العامة للاتصالات والمعلوماتية",
+            "en": "General Authority for Communications and Informatics"
+          },
+          "role": "digital",
+          "url": "https://www.cim.gov.ly/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "الميثاق الوطني لأخلاقيات الذكاء الاصطناعي",
+            "en": "National Charter for Artificial Intelligence Ethics"
+          },
+          "year": 2026,
+          "kind": "ai-guideline",
+          "url": "https://www.gia.gov.ly/en/2026/06/02/libya-adopts-the-ethical-charter-and-artificial-intelligence-strategy-with-a-2030-vision-and-ambitious-goals/"
+        }
+      ],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "إطلاق المبادرات التنفيذية للاستراتيجية الوطنية للذكاء الاصطناعي (GIA، مايو 2026)",
+            "en": "Launch of the executive initiatives of the National AI Strategy (GIA, May 2026)"
+          },
+          "url": "https://www.gia.gov.ly/en/2026/05/03/the-general-authority-for-information-hosts-an-extensive-meeting-to-launch-the-executive-initiatives-of-the-national-artificial-intelligence-strategy/"
+        },
+        {
+          "title": {
+            "ar": "مقترح الاستراتيجية الوطنية للذكاء الاصطناعي 2025-2030 (مسودة للتشاور، أكتوبر 2025)",
+            "en": "Proposed National AI Strategy 2025-2030 (consultation draft, Oct 2025)"
+          },
+          "url": "https://www.gia.gov.ly/wp-content/uploads/2025/10/L-G-A-S-E.pdf"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "Libya has rival governments; this strategy comes from the Tripoli-based Government of National Unity, overseen by the Minister of State for Digital Economy and AI (no ministry website found). The document says 2025-2030; the adoption news says 2026-2030. The charter text itself was not found as a separate file. Libya has no data protection law; the strategy proposes one. A 2024 'National AI Policy' (Communications and Informatics Authority working committee) is hosted only on lawsociety.ly (not official), so it is not listed. pm.gov.ly shows 'under development'."
+    },
+    {
+      "id": "ma",
+      "name": {
+        "ar": "المغرب",
+        "en": "Morocco"
+      },
+      "region": "maghreb",
+      "summary": {
+        "ar": "أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030»، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للهجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).",
+        "en": "Morocco's national AI roadmap 'Maroc IA 2030' (also 'AI Made in Morocco'), part of Digital Morocco 2030, was launched in January 2026 after the first National AI Assises in July 2025. The ministry for digital transition now carries AI in its name and has released Darija language tools with Mistral AI and an agentic assistant for administrative procedures (Idarati AI)."
+      },
+      "strategy_status": "announced",
+      "strategy": [
+        {
+          "title": {
+            "ar": "خارطة طريق «المغرب للذكاء الاصطناعي 2030 / ذكاء اصطناعي صُنع في المغرب» (عرض التقدم المحرز في 8 سبتمبر 2026)",
+            "en": "Maroc IA 2030 / AI Made in Morocco roadmap (progress presented 8 Sept 2026)"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "وزارة الانتقال الرقمي وإصلاح الإدارة (عبر maroc.ma، البوابة الحكومية الرسمية)",
+            "en": "Ministry of Digital Transition and Administrative Reform (via maroc.ma, official government portal)"
+          },
+          "url": "https://maroc.ma/en/news/morocco-moves-ai-strategy-implementation-targets-mad-100-bln-gdp-value-2030",
+          "lang": [
+            "en",
+            "fr",
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "التقرير التلخيصي للمناظرة الوطنية الأولى للذكاء الاصطناعي (الرباط، 1-2 يوليو 2025)",
+            "en": "Synthesis report of the first National AI Assises (Rabat, 1-2 July 2025)"
+          },
+          "year": 2025,
+          "publisher": {
+            "ar": "وزارة الانتقال الرقمي وإصلاح الإدارة",
+            "en": "Ministry of Digital Transition and Administrative Reform"
+          },
+          "url": "https://www.mmsp.gov.ma/fr/actualites/rapport-de-synth%C3%A8se-des-assises-nationales-de-l%E2%80%99intelligence-artificielle",
+          "lang": [
+            "ar",
+            "fr",
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الذكاء الاصطناعي والانتقال الرقمي وإصلاح الإدارة",
+            "en": "Ministry of Artificial Intelligence, Digital Transition and Administrative Reform"
+          },
+          "role": "ai",
+          "url": "https://www.mmsp.gov.ma/"
+        },
+        {
+          "name": {
+            "ar": "اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP)",
+            "en": "National Commission for the Control of Personal Data Protection (CNDP)"
+          },
+          "role": "data",
+          "url": "https://www.cndp.ma/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "القانون رقم 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي",
+            "en": "Law No. 09-08 on the protection of individuals with regard to the processing of personal data"
+          },
+          "year": 2009,
+          "kind": "data-protection",
+          "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Protection%20des%20personnes%20physiques-1714464099884.pdf"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "نموذج تصنيف للتعرف على اللهجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)",
+            "en": "Darija language identification classifier and Voxtral Darija speech recognition (Ministry with Mistral AI)"
+          },
+          "url": "https://www.mmsp.gov.ma/fr/actualites/le-minist%C3%A8re-de-la-transition-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-du-royaume-du-maroc-et-mistral-ai-annoncent-les-premi%C3%A8res-briques-d%E2%80%99ia-d%C3%A9velopp%C3%A9es-dans-le-cadre-de-leur-partenariat"
+        }
+      ],
+      "open_data": {
+        "name": {
+          "ar": "منصة البيانات المفتوحة للمغرب",
+          "en": "Morocco Open Data Portal"
+        },
+        "url": "https://www.data.gov.ma/"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "مساعد Idarati AI القائم على وكلاء الذكاء الاصطناعي للإجراءات الإدارية، وسوق الذكاء الاصطناعي السيادي، وشبكة معاهد JAZARI",
+            "en": "Idarati AI agentic assistant for administrative procedures, sovereign AI marketplace and JAZARI institutes network"
+          },
+          "url": "https://maroc.ma/en/news/morocco-moves-ai-strategy-implementation-targets-mad-100-bln-gdp-value-2030"
+        },
+        {
+          "title": {
+            "ar": "أولى المكونات الأساسية للذكاء الاصطناعي باللهجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)",
+            "en": "First Darija AI building blocks with Mistral AI (Sept 2026)"
+          },
+          "url": "https://www.maroc.ma/fr/actualites/le-ministere-de-la-transition-numerique-et-mistral-annoncent-les-premieres-briques-dia-developpees"
+        },
+        {
+          "title": {
+            "ar": "أبرز مستجدات خارطة طريق «المغرب للذكاء الاصطناعي 2030» (بالفرنسية)",
+            "en": "Main advances of the Maroc IA 2030 roadmap (French)"
+          },
+          "url": "https://maroc.ma/fr/actualites/les-principales-avancees-de-la-feuille-de-route-maroc-ia-2030-presentees-rabat"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "No full roadmap PDF for Maroc IA 2030 was found on mmsp.gov.ma; the official government portal maroc.ma is used. The ministry site title now reads 'Ministry of Artificial Intelligence, Digital Transition and Administrative Reform' (press says a reshuffle in Oct-Nov 2026 named a new minister); older pages use 'Ministry of Digital Transition and Administrative Reform'. Assises report PDFs: ANG and VF on mmsp.gov.ma (2025-09 folder). The Darija models were announced as open source; no model repo link was confirmed. No AI-specific law found; a reform of Law 09-08 is reported but not verified. add.gov.ma (Digital Development Agency) did not answer."
+    },
+    {
+      "id": "mr",
+      "name": {
+        "ar": "موريتانيا",
+        "en": "Mauritania"
+      },
+      "region": "maghreb",
+      "summary": {
+        "ar": "نشرت وزارة التحول الرقمي والابتكار وعصرنة الإدارة في موريتانيا الاستراتيجية الوطنية للذكاء الاصطناعي للفترة 2025-2029 في يوليو 2024، باللغتين الإنجليزية والعربية، إلى جانب استراتيجية وطنية للبيانات المفتوحة والقابلة للتشغيل البيني لعام 2023.",
+        "en": "Mauritania's Ministry of Digital Transformation, Innovation and Modernization of Administration published a National AI Strategy for 2025-2029 in July 2024, in English and Arabic, alongside a 2023 national open and interoperable data strategy."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في موريتانيا 2025-2029",
+            "en": "The National Artificial Intelligence Strategy of Mauritania 2025-2029"
+          },
+          "year": 2024,
+          "publisher": {
+            "ar": "وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)",
+            "en": "Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)"
+          },
+          "url": "https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-EN-Final-26-07-2024-.pdf",
+          "lang": [
+            "en",
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في موريتانيا 2025-2029 (ملف PDF بالعربية)",
+            "en": "The National Artificial Intelligence Strategy of Mauritania 2025-2029 (Arabic PDF)"
+          },
+          "year": 2024,
+          "publisher": {
+            "ar": "وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)",
+            "en": "Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)"
+          },
+          "url": "https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-AR-Final-26-07-2024-.pdf",
+          "lang": [
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للبيانات المفتوحة والقابلة للتشغيل البيني",
+            "en": "Stratégie nationale de données ouvertes et interopérables"
+          },
+          "year": 2023,
+          "publisher": {
+            "ar": "وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)",
+            "en": "MTNIMA"
+          },
+          "url": "https://mtnima.gov.mr/wp-content/uploads/2024/07/Strategie-de-donnees.pdf",
+          "lang": [
+            "fr"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة التحول الرقمي والابتكار وعصرنة الإدارة (MTNIMA)",
+            "en": "Ministry of Digital Transformation, Innovation and Modernization of Administration (MTNIMA)"
+          },
+          "role": "digital",
+          "url": "https://www.mtnima.gov.mr/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [],
+      "sources_checked": "2026-12-10",
+      "notes": "Arabic strategy PDF: https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-AR-Final-26-07-2024-.pdf (live). Data protection Law 2017-020 and its authority (APD) exist per ILO NATLEX and trackers, but no official text or APD website was found, and its entry into force is disputed by sources. No open data portal found (data.gov.mr did not answer)."
+    },
+    {
+      "id": "om",
+      "name": {
+        "ar": "عُمان",
+        "en": "Oman"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني Mu'een في 2025.",
+        "en": "Oman's Ministry of Transport, Communications and IT (MTCIT) runs the National Programme for AI and Advanced Digital Technologies (an upgrade of the 2022 executive programme) and issued a General Policy for the Safe and Ethical Use of AI Systems. The Personal Data Protection Law (Royal Decree 6/2022) was amended in 2026, and MTCIT launched the national LLM Mu'een in 2025."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "البرنامج الوطني للذكاء الاصطناعي (AI) والتقنيات الرقمية المتقدمة",
+            "en": "National Programme for Artificial Intelligence (AI) and Advanced Digital Technologies"
+          },
+          "year": 2024,
+          "publisher": {
+            "ar": "وزارة النقل والاتصالات وتقنية المعلومات (MTCIT)",
+            "en": "MTCIT"
+          },
+          "url": "https://www.mtcit.gov.om/media-4/projects-initiatives-12/program-89/national-programme-for-artificial-intelligence-ai-and-advanced-digital-technologies-450",
+          "lang": [
+            "en",
+            "ar"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة النقل والاتصالات وتقنية المعلومات (MTCIT)",
+            "en": "Ministry of Transport, Communications and Information Technology (MTCIT)"
+          },
+          "role": "ai",
+          "url": "https://www.mtcit.gov.om/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022)",
+            "en": "Personal Data Protection Law (Royal Decree 6/2022)"
+          },
+          "year": 2022,
+          "kind": "data-protection",
+          "url": "https://www.mtcit.gov.om/library-3/legislations-policies-8/laws-75/personal-data-protection-law-1034"
+        },
+        {
+          "title": {
+            "ar": "المرسوم السلطاني 68/2026 بتعديل بعض أحكام قانون حماية البيانات الشخصية",
+            "en": "Royal Decree 68/2026 amending some provisions of the Personal Data Protection Law"
+          },
+          "year": 2026,
+          "kind": "data-protection",
+          "url": "https://www.mtcit.gov.om/library-3/legislations-policies-8/laws-75/royal-decree-68-2026-amending-some-provisions-of-the-personal-data-protection-law-1481"
+        },
+        {
+          "title": {
+            "ar": "السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي",
+            "en": "General Policy for the Safe and Ethical Use of Artificial Intelligence Systems"
+          },
+          "year": 2025,
+          "kind": "ai-guideline",
+          "url": "https://www.mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "Mu'een (نموذج لغوي كبير وطني، MTCIT)",
+            "en": "Mu'een (national LLM, MTCIT)"
+          },
+          "url": "https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched"
+        }
+      ],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "البيئات التجريبية التنظيمية (MTCIT)",
+            "en": "Regulatory Sandboxes (MTCIT)"
+          },
+          "url": "https://www.mtcit.gov.om/media-4/projects-initiatives-12/initiative-91/regulatory-sandboxes-1498"
+        },
+        {
+          "title": {
+            "ar": "برامج التدريب والمسابقات في الذكاء الاصطناعي (MTCIT)",
+            "en": "Artificial Intelligence Training Programmes and Competitions (MTCIT)"
+          },
+          "url": "https://www.mtcit.gov.om/media-4/projects-initiatives-12/initiative-91/artificial-intelligence-training-programmes-and-competitions-1497"
+        },
+        {
+          "title": {
+            "ar": "تعميم وزاري بشأن الإطار التنظيمي لحوكمة البيانات الوطنية وإدارتها",
+            "en": "Ministerial Circular on the Regulatory Framework for National Data Governance and Management"
+          },
+          "url": "https://www.mtcit.gov.om/library-3/guidelines-documentation-7/circulars-66/ministerial-circular-on-the-regulatory-framework-for-national-data-governance-and-management-762"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"
+    },
+    {
+      "id": "ps",
+      "name": {
+        "ar": "فلسطين",
+        "en": "Palestine"
+      },
+      "region": "levant",
+      "summary": {
+        "ar": "شكّل مجلس الوزراء الفلسطيني فريقًا وطنيًا للذكاء الاصطناعي بقيادة وزارة الاتصالات والاقتصاد الرقمي في 2021. وأفادت تقارير بإطلاق استراتيجية وطنية للذكاء الاصطناعي في 2023، لكن لم يُعثر على نص رسمي لها على الإنترنت. ولم يُعثر في المواقع الرسمية على قواعد تنظّم الذكاء الاصطناعي أو قانون لحماية البيانات الشخصية.",
+        "en": "Palestine's Council of Ministers formed an AI National Team led by the telecom and digital economy ministry in 2021, and a national AI strategy was reported as launched in 2023, but no official text was found online. No AI rules or personal data protection law were found on official sites."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الاتصالات والاقتصاد الرقمي (الاسم على الموقع: وزارة الاتصالات وتكنولوجيا المعلومات)",
+            "en": "Ministry of Telecommunications and Digital Economy (site name: Ministry of Telecommunications and Information Technology)"
+          },
+          "role": "digital",
+          "url": "https://www.mtit.gov.ps/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [],
+      "sources_checked": "2026-12-10",
+      "notes": "The ministry's 'Policies and strategies' download page (https://www.mtit.gov.ps/index.php/c_home/ShowDownload/1) lists older ICT and e-government documents (e.g. e-government strategy 2013-2015) and no AI strategy. The 2021 AI National Team and the 2023 strategy launch are known only from a US trade.gov summary and a 2023 academic paper (AI & Society); the 2026 government plan (proposed National Council for the Digital Economy, 'Palestine AI Week 2026') is from Al-Quds newspaper. None could be confirmed on an official site. No open data portal or national model found."
+    },
+    {
+      "id": "qa",
+      "name": {
+        "ar": "قطر",
+        "en": "Qatar"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "نشر معهد قطر لبحوث الحوسبة (QCRI)، التابع لجامعة حمد بن خليفة، الاستراتيجية الوطنية للذكاء الاصطناعي في قطر في 2019. وتتولى لجنة الذكاء الاصطناعي التابعة لوزارة الاتصالات وتكنولوجيا المعلومات (MCIT) قيادة تنفيذها منذ 2021. وينظّم القانون رقم 13 لسنة 2016 حماية البيانات الشخصية، وتتولى الوكالة الوطنية للأمن السيبراني إنفاذه. ويصدر المعهد النموذج العربي Fanar.",
+        "en": "Qatar's National AI Strategy was published in 2019 by QCRI (Hamad Bin Khalifa University), and an AI Committee under MCIT has led implementation since 2021. Personal data is covered by Law No. 13 of 2016, enforced by the National Cyber Security Agency, and QCRI publishes the Arabic model Fanar."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي في قطر",
+            "en": "National Artificial Intelligence Strategy for Qatar"
+          },
+          "year": 2019,
+          "publisher": {
+            "ar": "معهد قطر لبحوث الحوسبة (QCRI)، جامعة حمد بن خليفة (HBKU)",
+            "en": "Qatar Computing Research Institute (QCRI), HBKU"
+          },
+          "url": "https://qcai-blog.qcri.org/wp-content/uploads/2020/04/QCRI-Artificial-Intelligence-Strategy-2019-ENG.pdf",
+          "lang": [
+            "en"
+          ],
+          "entry": "qatar-national-ai-strategy"
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الاتصالات وتكنولوجيا المعلومات (MCIT)، بما فيها لجنة الذكاء الاصطناعي",
+            "en": "Ministry of Communications and Information Technology (MCIT), incl. the Artificial Intelligence Committee"
+          },
+          "role": "ai",
+          "url": "https://www.mcit.gov.qa/en/"
+        },
+        {
+          "name": {
+            "ar": "الوكالة الوطنية للأمن السيبراني (NCSA)، إدارة حماية خصوصية البيانات الشخصية",
+            "en": "National Cyber Security Agency (NCSA), Personal Data Privacy Protection Department"
+          },
+          "role": "data",
+          "url": "https://www.ncsa.gov.qa/en/pages/personal-data-privacy-protection-department"
+        },
+        {
+          "name": {
+            "ar": "مركز قطر للذكاء الاصطناعي (QCAI)، معهد قطر لبحوث الحوسبة (QCRI)",
+            "en": "Qatar Center for Artificial Intelligence (QCAI), QCRI"
+          },
+          "role": "ai",
+          "url": "https://qcai.qcri.org/",
+          "company": "qcri"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قانون رقم 13 لسنة 2016 بشأن حماية خصوصية البيانات الشخصية (صفحة الوكالة الوطنية للأمن السيبراني)",
+            "en": "Law No. 13 of 2016 on Protecting Personal Data Privacy (NCSA page)"
+          },
+          "year": 2016,
+          "kind": "data-protection",
+          "url": "https://www.ncsa.gov.qa/en/pages/personal-data-privacy-personal-data-privacy-protection-law"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "فنار (QCRI)",
+            "en": "Fanar (QCRI)"
+          },
+          "url": "https://fanar.qa/en",
+          "entry": "fanar-1-9b-instruct"
+        }
+      ],
+      "open_data": {
+        "name": {
+          "ar": "منصة دولة قطر للبيانات المفتوحة",
+          "en": "State of Qatar Open Data portal"
+        },
+        "url": "https://www.data.gov.qa/"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "أبحاث مركز قطر للذكاء الاصطناعي (QCAI) وأدواته ومجموعات بياناته",
+            "en": "Qatar Center for Artificial Intelligence (QCAI) research, tools and datasets"
+          },
+          "url": "https://qcai.qcri.org/"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "mcit.gov.qa showed a 'Maintenance Page / site currently unavailable' to every client we tried on 2026-12-10 (curl, headless Chrome, WebFetch), so MCIT pages could not be checked: the AI Committee (created 2021 by Cabinet decision), the GovAI Program, and the draft National AI Policy put to public consultation in December 2025 are known only from QNA (state news agency, 2025-12-30) and press, and are not listed as separate items. The Qatar Central Bank AI Guideline (4 September 2024) is confirmed by QNA, but no live QCB URL for the text was found. The Al Meezan law page answers 200 but its content is blocked to automated browsers; the law ID 7121 is from secondary sources. Fanar's site answered 200 in one check and 403 (Cloudflare) in another. Qai (QIA AI company, December 2025) not listed: its site did not answer. The Al Meezan copy of Law No. 13 of 2016 (https://www.almeezan.qa/LawPage.aspx?id=7121&language=en) is not listed: its content is blocked to automated browsers and the law id comes from secondary sources."
+    },
+    {
+      "id": "sa",
+      "name": {
+        "ar": "السعودية",
+        "en": "Saudi Arabia"
+      },
+      "region": "gcc",
+      "summary": {
+        "ar": "تتولى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) رسم سياسات الذكاء الاصطناعي في السعودية. وقد أصدرت الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (2020)، ومبادئ أخلاقيات الذكاء الاصطناعي (2023، وحُدّثت في 2025)، وأدلة الذكاء الاصطناعي التوليدي (2024)، ودليل التزييف العميق وإطار تبنّي الذكاء الاصطناعي (2025). كما تتولى إنفاذ نظام حماية البيانات الشخصية. وتنشر شركة HUMAIN النموذج العربي ALLaM.",
+        "en": "Saudi Arabia runs AI policy through SDAIA, which published the National Strategy for Data and AI (2020), AI Ethics Principles (2023, updated 2025), generative AI guidelines (2024), deepfakes guidelines and an AI adoption framework (2025), and enforces the Personal Data Protection Law. The Arabic model ALLaM is published by HUMAIN."
+      },
+      "strategy_status": "published",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (NSDAI)",
+            "en": "National Strategy for Data & AI (NSDAI)"
+          },
+          "year": 2020,
+          "publisher": {
+            "ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+            "en": "SDAIA"
+          },
+          "url": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx",
+          "lang": [
+            "en",
+            "ar"
+          ]
+        },
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي (PDF)",
+            "en": "National Strategy for Data & AI (PDF)"
+          },
+          "year": 2020,
+          "publisher": {
+            "ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+            "en": "SDAIA"
+          },
+          "url": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Documents/NSDAI.pdf",
+          "lang": [
+            "en"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+            "en": "Saudi Data & AI Authority (SDAIA)"
+          },
+          "role": "ai",
+          "url": "https://sdaia.gov.sa/en/default.aspx",
+          "company": "sdaia"
+        },
+        {
+          "name": {
+            "ar": "مكتب إدارة البيانات الوطنية (NDMO)، التابع للهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+            "en": "National Data Management Office (NDMO), part of SDAIA"
+          },
+          "role": "data",
+          "url": "https://sdaia.gov.sa/ndmo/"
+        },
+        {
+          "name": {
+            "ar": "هيئة الحكومة الرقمية (DGA)",
+            "en": "Digital Government Authority (DGA)"
+          },
+          "role": "digital",
+          "url": "https://dga.gov.sa/en"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "نظام حماية البيانات الشخصية (المرسوم الملكي رقم م/19، 2021، والمعدّل بالمرسوم الملكي رقم م/148، 2023)، النص الإنجليزي",
+            "en": "Personal Data Protection Law (Royal Decree M/19, 2021; amended by Royal Decree M/148, 2023), English text"
+          },
+          "year": 2023,
+          "kind": "data-protection",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf"
+        },
+        {
+          "title": {
+            "ar": "مبادئ أخلاقيات الذكاء الاصطناعي (الإصدار الحالي مؤرخ في 2025؛ الإصدار الأول في 2023)",
+            "en": "AI Ethics Principles (current edition dated 2025; first edition 2023)"
+          },
+          "year": 2025,
+          "kind": "ai-guideline",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+          "entry": "sdaia-ai-ethics-principles"
+        },
+        {
+          "title": {
+            "ar": "دليل الذكاء الاصطناعي التوليدي للجهات الحكومية",
+            "en": "Generative AI Guidelines for Government"
+          },
+          "year": 2024,
+          "kind": "ai-guideline",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf",
+          "entry": "sdaia-genai-guidelines"
+        },
+        {
+          "title": {
+            "ar": "دليل الذكاء الاصطناعي التوليدي للعموم",
+            "en": "Generative AI Guidelines for the Public"
+          },
+          "year": 2024,
+          "kind": "ai-guideline",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/GenerativeAIPublicEN.pdf"
+        },
+        {
+          "title": {
+            "ar": "دليل التزييف العميق",
+            "en": "Deepfakes Guidelines"
+          },
+          "year": 2025,
+          "kind": "ai-guideline",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf"
+        },
+        {
+          "title": {
+            "ar": "إطار تبنّي الذكاء الاصطناعي",
+            "en": "Artificial Intelligence Adoption Framework"
+          },
+          "year": 2025,
+          "kind": "ai-guideline",
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf",
+          "entry": "sdaia-ai-adoption-framework"
+        }
+      ],
+      "national_models": [
+        {
+          "name": {
+            "ar": "ALLaM",
+            "en": "ALLaM"
+          },
+          "url": "https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview",
+          "entry": "allam-7b-instruct"
+        }
+      ],
+      "open_data": {
+        "name": {
+          "ar": "المنصة الوطنية للبيانات المفتوحة",
+          "en": "National Open Data Portal"
+        },
+        "url": "https://open.data.gov.sa/en/home"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "القمة العالمية للذكاء الاصطناعي (GAIN)، تستضيفها الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+            "en": "GAIN Summit (Global AI Summit), hosted by SDAIA"
+          },
+          "url": "https://globalaisummit.org/en/default.aspx"
+        },
+        {
+          "title": {
+            "ar": "المركز الدولي لأبحاث وأخلاقيات الذكاء الاصطناعي (ICAIRE)",
+            "en": "International Center for AI Research and Ethics (ICAIRE)"
+          },
+          "url": "https://icaire.org/"
+        },
+        {
+          "title": {
+            "ar": "الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (2025)",
+            "en": "National Occupational Standard Framework for Data & AI (2025)"
+          },
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/File0002.pdf"
+        },
+        {
+          "title": {
+            "ar": "الإطار الأكاديمي السعودي لمؤهلات الذكاء الاصطناعي (2025)",
+            "en": "Saudi Academic Framework for AI Qualifications (2025)"
+          },
+          "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/File0003.pdf"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "SDAIA HTML pages sit behind a web firewall: some pages returned 'Request Rejected' to automated browsers, so document URLs were found through archive.org's index and then checked live (all PDFs above answered 200 on 2026-12-10). humain.com is behind Cloudflare (403 to automated checks), so ALLaM links to HUMAIN's Hugging Face page. SDAIA Academy site did not answer. A draft Responsible AI Policy and the CST draft 'Global AI Hub Law' were reported as public consultations; not listed because no live official text was confirmed."
+    },
+    {
+      "id": "sd",
+      "name": {
+        "ar": "السودان",
+        "en": "Sudan"
+      },
+      "region": "nile",
+      "summary": {
+        "ar": "لا توجد في السودان استراتيجية وطنية منشورة للذكاء الاصطناعي. وتتولى وزارة الاتصالات والتحول الرقمي قيادة السياسات الرقمية، وأُطلقت الهيئة السودانية للأمن السيبراني في يناير 2026.",
+        "en": "Sudan has no published national AI strategy. The Ministry of Communications and Digital Transformation leads digital policy, and a Sudanese Cybersecurity Authority was launched in January 2026."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الاتصالات والتحول الرقمي",
+            "en": "Ministry of Communications and Digital Transformation"
+          },
+          "role": "digital",
+          "url": "https://mtdt.gov.sd/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "إطلاق الهيئة السودانية للأمن السيبراني (يناير 2026)",
+            "en": "Launch of the Sudanese Cybersecurity Authority (Jan 2026)"
+          },
+          "url": "https://sca.gov.sd/en/news/sudan-launches-sudanese-cybersecurity-authority"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "Press (AllAfrica, Nov 2025) reports a Prime Minister decree creating three bodies under the ministry, including a 'Sudanese Data and Artificial Intelligence Authority'; no official page or decree text was found, so it is not listed. The ministry site has empty 'Strategies' and 'Policies' pages. SUNA (state news) blocks automated access. No data protection law found. Conflict conditions limit public information."
+    },
+    {
+      "id": "so",
+      "name": {
+        "ar": "الصومال",
+        "en": "Somalia"
+      },
+      "region": "horn",
+      "summary": {
+        "ar": "لا توجد في الصومال استراتيجية وطنية مستقلة للذكاء الاصطناعي؛ إذ تتناوله استراتيجية التحول الرقمي (2025-2030) التي طُرحت للتشاور الوطني في أكتوبر 2025. ولدى الصومال قانون لحماية البيانات (2023) وهيئة لحماية البيانات، كما استضافت قممًا وطنية للذكاء الاصطناعي.",
+        "en": "Somalia has no standalone national AI strategy; AI is covered within a Digital Transformation Strategy (2025-2030) that went to national consultation in October 2025. Somalia has a Data Protection Act (2023) with a Data Protection Authority, and has held national AI summits."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "هيئة حماية البيانات الصومالية",
+            "en": "Somalia Data Protection Authority"
+          },
+          "role": "data",
+          "url": "https://dpa.gov.so/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "قانون حماية البيانات لسنة 2023 (القانون رقم 005)",
+            "en": "Data Protection Act, 2023 (Law No. 005)"
+          },
+          "year": 2023,
+          "kind": "data-protection",
+          "url": "https://dpa.gov.so/"
+        }
+      ],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "التشاور الوطني بشأن استراتيجية التحول الرقمي 2025-2030 (وزارة الاتصالات والتكنولوجيا)",
+            "en": "National consultation on the Digital Transformation Strategy 2025-2030 (Ministry of Communications and Technology)"
+          },
+          "url": "https://sonna.so/en/somalia-launches-national-consultation-on-the-digital-transformation-strategy-2025-2030/"
+        },
+        {
+          "title": {
+            "ar": "القمة الصومالية للذكاء الاصطناعي",
+            "en": "Somali AI Summit"
+          },
+          "url": "https://sonna.so/en/somali-ai-summit-concludes-with-promises-of-progress/"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "moct.gov.so (Ministry of Communications and Technology) and nca.gov.so (National Communications Authority) block automated access (Cloudflare 403), so they and their PDFs (Digital Transformation Strategy, eGovernment Strategy 2025-2029) are not linked. The Act text was not found on dpa.gov.so (page is script-only); copies exist on Refworld. SONNA is the state news agency. The NCA reports a second AI Summit in June 2026 (page blocked)."
+    },
+    {
+      "id": "sy",
+      "name": {
+        "ar": "سوريا",
+        "en": "Syria"
+      },
+      "region": "levant",
+      "summary": {
+        "ar": "لا توجد في سوريا استراتيجية وطنية منشورة أو قانون منشور للذكاء الاصطناعي. وقد نشرت وزارة الاتصالات والتقانة استراتيجية للقطاع للفترة 2026-2028، تركز على البنية التحتية والتحول الرقمي والأمن السيبراني والشركات الناشئة، ولا يرد في نصها ذكر للذكاء الاصطناعي.",
+        "en": "Syria has no published national AI strategy or AI law. The Ministry of Communications and Information Technology published a sector strategy for 2026-2028 focused on infrastructure, digital transformation, cybersecurity and startups; its text does not mention AI."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة الاتصالات والتقانة",
+            "en": "Ministry of Communications and Information Technology"
+          },
+          "role": "digital",
+          "url": "https://moct.gov.sy/"
+        }
+      ],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "استراتيجية وزارة الاتصالات والتقانة 2026-2028 (لقطاع الاتصالات وتقنية المعلومات؛ لا تذكر الذكاء الاصطناعي)",
+            "en": "Ministry of Communications and Information Technology Strategy 2026-2028 (ICT sector; it does not mention AI)"
+          },
+          "url": "https://moct.gov.sy/ministry-strategy"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "moct.gov.sy was read with a headless browser; the strategy page (2026-2028) has no mention of 'الذكاء' (AI). The ministry's laws page lists only the telecom law (18/2010, amended 30/2024) and postal law (38/2017); no data protection or AI law. Press reports a ministry AI forum (April 2025) and a National Agenda for Tech Startups 2025-2030 that mentions AI, but no official page for these was found. No open data portal or national model found."
+    },
+    {
+      "id": "tn",
+      "name": {
+        "ar": "تونس",
+        "en": "Tunisia"
+      },
+      "region": "maghreb",
+      "summary": {
+        "ar": "عرض وزير تكنولوجيات الاتصال التونسي الاستراتيجية الوطنية للذكاء الاصطناعي للفترة 2026-2030 على مجلس وزاري في 15 أغسطس 2026، مع التركيز على الخصوصية والسيادة الوطنية. ولم يُنشر نصها الكامل بعد. ولدى تونس منصة للبيانات المفتوحة وقانون لحماية البيانات يعود إلى عام 2004.",
+        "en": "Tunisia's Minister of Communication Technologies presented a National AI Strategy for 2026-2030 to a ministerial council on 15 August 2026, framed around privacy and national sovereignty; the full text is not public yet. Tunisia has an open data portal and a 2004 data protection law."
+      },
+      "strategy_status": "announced",
+      "strategy": [
+        {
+          "title": {
+            "ar": "الاستراتيجية الوطنية للذكاء الاصطناعي 2026-2030 (عُرضت على مجلس وزاري في 15 أغسطس 2026)",
+            "en": "National Artificial Intelligence Strategy 2026-2030 (presented at ministerial council, 15 Aug 2026)"
+          },
+          "year": 2026,
+          "publisher": {
+            "ar": "وزارة تكنولوجيات الاتصال (بحسب رئاسة الحكومة)",
+            "en": "Ministry of Communication Technologies (reported by the Presidency of the Government)"
+          },
+          "url": "https://pm.gov.tn/en/node/3140",
+          "lang": [
+            "fr"
+          ]
+        }
+      ],
+      "authorities": [
+        {
+          "name": {
+            "ar": "وزارة تكنولوجيات الاتصال",
+            "en": "Ministry of Communication Technologies"
+          },
+          "role": "digital",
+          "url": "https://www.mtc.gov.tn/"
+        },
+        {
+          "name": {
+            "ar": "الهيئة الوطنية لحماية المعطيات الشخصية (INPDP)",
+            "en": "National Authority for the Protection of Personal Data (INPDP)"
+          },
+          "role": "data",
+          "url": "https://web.archive.org/web/20260516072700/https://inpdp.nat.tn/"
+        }
+      ],
+      "laws": [
+        {
+          "title": {
+            "ar": "القانون الأساسي عدد 63 لسنة 2004 المؤرخ في 27 يوليو 2004 والمتعلق بحماية المعطيات الشخصية",
+            "en": "Organic Law No. 2004-63 of 27 July 2004 on the protection of personal data"
+          },
+          "year": 2004,
+          "kind": "data-protection",
+          "url": "https://www.ins.tn/sites/default/files/2020-04/Loi%2063-2004%20Fr.pdf"
+        }
+      ],
+      "national_models": [],
+      "open_data": {
+        "name": {
+          "ar": "المنصة الوطنية للبيانات المفتوحة في تونس",
+          "en": "Tunisia National Open Data Portal"
+        },
+        "url": "https://www.data.gov.tn/"
+      },
+      "initiatives": [
+        {
+          "title": {
+            "ar": "تطبيق خدمات: أكثر من 40 خدمة إدارية باستخدام الهوية الرقمية على الجوال (أُعلن عنه في أغسطس 2026)",
+            "en": "Khadamet app: more than 40 administrative services with Mobile ID (announced Aug 2026)"
+          },
+          "url": "https://pm.gov.tn/en/node/3140"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "No published text of the 2026-2030 AI strategy was found; the government page only reports its presentation. A 2021-2025 strategy/roadmap is cited by trackers but no official document was found. INPDP site (inpdp.nat.tn / inpdp.tn) did not answer; an archive.org copy (May 2026) is linked. The law PDF is hosted by the National Institute of Statistics (ins.tn), an official body. Press says the 2004 law is being updated (not verified)."
+    },
+    {
+      "id": "ye",
+      "name": {
+        "ar": "اليمن",
+        "en": "Yemen"
+      },
+      "region": "other",
+      "summary": {
+        "ar": "لم يُعثر لليمن على استراتيجية وطنية أو دليل إرشادي للذكاء الاصطناعي أو قانون لحماية البيانات. وتتنازع سلطتان حكم اليمن؛ والمصدر الرسمي الوحيد الذي عُثر عليه هو وزارة الخارجية التابعة للحكومة المعترف بها دوليًا، التي أوردت خبر مشاركة اليمن في قمة سيول للذكاء الاصطناعي.",
+        "en": "No national AI strategy, AI guideline or data protection law was found for Yemen. Two authorities claim to govern Yemen; the only official source found is the Ministry of Foreign Affairs of the internationally recognized government, which reports Yemen's part in the AI Seoul Summit."
+      },
+      "strategy_status": "none",
+      "strategy": [],
+      "authorities": [],
+      "laws": [],
+      "national_models": [],
+      "initiatives": [
+        {
+          "title": {
+            "ar": "مشاركة اليمن في قمة سيول للذكاء الاصطناعي (وزارة الخارجية)",
+            "en": "Yemen takes part in the AI Seoul Summit (Ministry of Foreign Affairs)"
+          },
+          "url": "https://www.mofa-ye.org/Pages/29034/"
+        }
+      ],
+      "sources_checked": "2026-12-10",
+      "notes": "Only official page found: Ministry of Foreign Affairs, 'Yemen takes part in Seoul summit on artificial intelligence' https://www.mofa-ye.org/Pages/29034/ (live; participation, not a program). The Ministry of Telecommunications and Information Technology has no reachable website (mtit.gov.ye did not answer); Saba news agency (sabanew.net) refuses automated requests. Trackers (dig.watch) mention a March 2025 ministry project 'Strategic Orientation towards Digital Transformation' and a 2023 cybersecurity strategy; no official text found. Two authorities claim the government; only the internationally recognized government's MOFA page was used."
+    }
+  ]
 }

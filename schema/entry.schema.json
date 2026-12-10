@@ -25,7 +25,7 @@
     "official_evidence": { "type": "string", "format": "uri", "pattern": "^https://" },
     "license": { "type": "string" },
     "logo": { "type": "string", "format": "uri", "pattern": "^https://", "description": "optional: a direct https link to the publisher's logo image; the site finds one itself when this is missing" },
-    "regions": { "type": "array", "minItems": 1, "items": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD"] } },
+    "regions": { "type": "array", "minItems": 1, "items": { "enum": ["MENA", "GLOBAL", "SA", "AE", "QA", "KW", "BH", "OM", "EG", "JO", "LB", "IQ", "SY", "PS", "YE", "MA", "DZ", "TN", "LY", "SD", "MR", "SO", "DJ", "KM"] } },
     "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "maxItems": 8 },
     "audience": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "who it is for: ids from taxonomy.json audiences (the build checks them)" },
     "industries": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "ids from taxonomy.json industries; use general when it is not for one industry" },

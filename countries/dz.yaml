@@ -1,0 +1,41 @@
+# Algeria (الجزائر): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: dz
+name:
+  ar: الجزائر
+  en: Algeria
+region: maghreb
+summary:
+  ar: عرضت الجزائر أول استراتيجية وطنية للذكاء الاصطناعي في ديسمبر 2024. وراجعت الحكومة مشروع الاستراتيجية في 25 مايو 2026، بمحاور تشمل البيانات والبنية التحتية الرقمية والمهارات البشرية، وتتولى وزارة التعليم العالي تنسيق تنفيذها. ولم يُنشر النص الكامل للاستراتيجية.
+  en: "Algeria presented its first National AI Strategy in December 2024; the government reviewed the draft strategy on 25 May 2026 (axes: data, digital infrastructure, human skills) and the Ministry of Higher Education is coordinating its implementation. No full strategy text is public."
+strategy_status: announced
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي (مشروع راجعته الحكومة في 25 مايو 2026)
+      en: National Artificial Intelligence Strategy (draft reviewed by the government, 25 May 2026)
+    year: 2026
+    publisher:
+      ar: الحكومة الجزائرية (نقلًا عن الإذاعة الحكومية؛ لا توجد وثيقة منشورة)
+      en: Government of Algeria (reported by state radio; no public document)
+    url: https://news.radioalgerie.dz/en/node/86938
+    lang:
+      - ar
+      - fr
+authorities:
+  - name:
+      ar: وزارة التعليم العالي والبحث العلمي
+      en: Ministry of Higher Education and Scientific Research
+    role: ai
+    url: https://www.mesrs.dz/
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: عرض أول استراتيجية وطنية للذكاء الاصطناعي في المؤتمر الأفريقي الثالث للمؤسسات الناشئة (ديسمبر 2024)
+      en: First National AI Strategy presented at the 3rd African Startup Conference (Dec 2024)
+    url: https://news.radioalgerie.dz/fr/node/56441
+  - title:
+      ar: اجتماع تنسيقي لتنفيذ الاستراتيجية الوطنية للذكاء الاصطناعي (وزارة التعليم العالي)
+      en: Coordination meeting on implementing the national AI strategy (Ministry of Higher Education)
+    url: https://www.aps.dz/fr/algerie/education-et-technologie/msg23yd3-reunion-de-coordination-pour-la-mise-en-%C5%93uvre-de-la-strategie-nationale-en-matiere-de-l-ia
+sources_checked: 2026-12-10
+notes: "Sources are state media (Radio Algérie, APS) only; no official strategy PDF was found. Data protection: Law 18-07 of 10 June 2018 (amended by Law 25-11 of 2025) and the authority ANPDP (anpdp.dz) exist, but anpdp.dz and joradp.dz (official journal) did not answer from here and had no archive.org copy, so they are not listed. APS (11 Mar 2026) reports the Ministry of Knowledge Economy, Startups and Micro-enterprises is 'developing AI models tailored to the country's specificities'; no model was found. Ministries for digitalization and post/telecom sites did not answer. Diwan lists libraries by linuxscout (Taha Zerrouki: mishkal, qalsadi, pyarabic) tagged MENA, not by country, so they are not linked here."

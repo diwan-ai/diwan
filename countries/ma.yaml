@@ -1,0 +1,78 @@
+# Morocco (المغرب): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: ma
+name:
+  ar: المغرب
+  en: Morocco
+region: maghreb
+summary:
+  ar: أُطلقت خارطة الطريق الوطنية للذكاء الاصطناعي «المغرب للذكاء الاصطناعي 2030»، المعروفة أيضًا باسم «ذكاء اصطناعي صُنع في المغرب»، في يناير 2026 ضمن «المغرب الرقمي 2030»، بعد المناظرة الوطنية الأولى للذكاء الاصطناعي في يوليو 2025. وأصبح الذكاء الاصطناعي جزءًا من اسم الوزارة المعنية بالانتقال الرقمي، التي أصدرت أدوات للهجة المغربية بالتعاون مع Mistral AI، ومساعدًا يعتمد على وكلاء الذكاء الاصطناعي للإجراءات الإدارية (Idarati AI).
+  en: Morocco's national AI roadmap 'Maroc IA 2030' (also 'AI Made in Morocco'), part of Digital Morocco 2030, was launched in January 2026 after the first National AI Assises in July 2025. The ministry for digital transition now carries AI in its name and has released Darija language tools with Mistral AI and an agentic assistant for administrative procedures (Idarati AI).
+strategy_status: announced
+strategy:
+  - title:
+      ar: خارطة طريق «المغرب للذكاء الاصطناعي 2030 / ذكاء اصطناعي صُنع في المغرب» (عرض التقدم المحرز في 8 سبتمبر 2026)
+      en: Maroc IA 2030 / AI Made in Morocco roadmap (progress presented 8 Sept 2026)
+    year: 2026
+    publisher:
+      ar: وزارة الانتقال الرقمي وإصلاح الإدارة (عبر maroc.ma، البوابة الحكومية الرسمية)
+      en: Ministry of Digital Transition and Administrative Reform (via maroc.ma, official government portal)
+    url: https://maroc.ma/en/news/morocco-moves-ai-strategy-implementation-targets-mad-100-bln-gdp-value-2030
+    lang:
+      - en
+      - fr
+      - ar
+  - title:
+      ar: التقرير التلخيصي للمناظرة الوطنية الأولى للذكاء الاصطناعي (الرباط، 1-2 يوليو 2025)
+      en: Synthesis report of the first National AI Assises (Rabat, 1-2 July 2025)
+    year: 2025
+    publisher:
+      ar: وزارة الانتقال الرقمي وإصلاح الإدارة
+      en: Ministry of Digital Transition and Administrative Reform
+    url: https://www.mmsp.gov.ma/fr/actualites/rapport-de-synth%C3%A8se-des-assises-nationales-de-l%E2%80%99intelligence-artificielle
+    lang:
+      - ar
+      - fr
+      - en
+authorities:
+  - name:
+      ar: وزارة الذكاء الاصطناعي والانتقال الرقمي وإصلاح الإدارة
+      en: Ministry of Artificial Intelligence, Digital Transition and Administrative Reform
+    role: ai
+    url: https://www.mmsp.gov.ma/
+  - name:
+      ar: اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP)
+      en: National Commission for the Control of Personal Data Protection (CNDP)
+    role: data
+    url: https://www.cndp.ma/
+laws:
+  - title:
+      ar: القانون رقم 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي
+      en: Law No. 09-08 on the protection of individuals with regard to the processing of personal data
+    year: 2009
+    kind: data-protection
+    url: https://adala.justice.gov.ma/api/uploads/2024/04/30/Protection%20des%20personnes%20physiques-1714464099884.pdf
+national_models:
+  - name:
+      ar: نموذج تصنيف للتعرف على اللهجة المغربية ونموذج Voxtral Darija للتعرف على الكلام (الوزارة بالتعاون مع Mistral AI)
+      en: Darija language identification classifier and Voxtral Darija speech recognition (Ministry with Mistral AI)
+    url: https://www.mmsp.gov.ma/fr/actualites/le-minist%C3%A8re-de-la-transition-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-du-royaume-du-maroc-et-mistral-ai-annoncent-les-premi%C3%A8res-briques-d%E2%80%99ia-d%C3%A9velopp%C3%A9es-dans-le-cadre-de-leur-partenariat
+open_data:
+  name:
+    ar: منصة البيانات المفتوحة للمغرب
+    en: Morocco Open Data Portal
+  url: https://www.data.gov.ma/
+initiatives:
+  - title:
+      ar: مساعد Idarati AI القائم على وكلاء الذكاء الاصطناعي للإجراءات الإدارية، وسوق الذكاء الاصطناعي السيادي، وشبكة معاهد JAZARI
+      en: Idarati AI agentic assistant for administrative procedures, sovereign AI marketplace and JAZARI institutes network
+    url: https://maroc.ma/en/news/morocco-moves-ai-strategy-implementation-targets-mad-100-bln-gdp-value-2030
+  - title:
+      ar: أولى المكونات الأساسية للذكاء الاصطناعي باللهجة المغربية بالتعاون مع Mistral AI (سبتمبر 2026)
+      en: First Darija AI building blocks with Mistral AI (Sept 2026)
+    url: https://www.maroc.ma/fr/actualites/le-ministere-de-la-transition-numerique-et-mistral-annoncent-les-premieres-briques-dia-developpees
+  - title:
+      ar: أبرز مستجدات خارطة طريق «المغرب للذكاء الاصطناعي 2030» (بالفرنسية)
+      en: Main advances of the Maroc IA 2030 roadmap (French)
+    url: https://maroc.ma/fr/actualites/les-principales-avancees-de-la-feuille-de-route-maroc-ia-2030-presentees-rabat
+sources_checked: 2026-12-10
+notes: "No full roadmap PDF for Maroc IA 2030 was found on mmsp.gov.ma; the official government portal maroc.ma is used. The ministry site title now reads 'Ministry of Artificial Intelligence, Digital Transition and Administrative Reform' (press says a reshuffle in Oct-Nov 2026 named a new minister); older pages use 'Ministry of Digital Transition and Administrative Reform'. Assises report PDFs: ANG and VF on mmsp.gov.ma (2025-09 folder). The Darija models were announced as open source; no model repo link was confirmed. No AI-specific law found; a reform of Law 09-08 is reported but not verified. add.gov.ma (Digital Development Agency) did not answer."

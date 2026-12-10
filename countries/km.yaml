@@ -1,0 +1,31 @@
+# Comoros (جزر القمر): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: km
+name:
+  ar: جزر القمر
+  en: Comoros
+region: other
+summary:
+  ar: لا توجد في جزر القمر استراتيجية وطنية أو تشريعات خاصة بالذكاء الاصطناعي. وتتولى الوكالة الوطنية للتنمية الرقمية (ANADEN) تنفيذ خطتها الرقمية «جزر القمر الرقمية 2028».
+  en: Comoros has no national AI strategy or AI law. Its digital plan is 'Comores Numérique 2028', run by the National Agency for Digital Development (ANADEN).
+strategy_status: none
+strategy: []
+authorities:
+  - name:
+      ar: الوكالة الوطنية للتنمية الرقمية (ANADEN)
+      en: National Agency for Digital Development (ANADEN)
+    role: digital
+    url: https://anaden.km/
+  - name:
+      ar: الهيئة الوطنية لتنظيم تكنولوجيا المعلومات والاتصالات (ANRTIC)
+      en: National ICT Regulatory Authority (ANRTIC)
+    role: digital
+    url: https://www.anrtic.km/
+laws: []
+national_models: []
+initiatives:
+  - title:
+      ar: الاستراتيجية الرقمية الوطنية «جزر القمر الرقمية 2028»
+      en: Comores Numérique 2028 national digital strategy
+    url: https://anaden.km/
+sources_checked: 2026-12-10
+notes: Press (CapMad, blocked to automated access) reports a first AI forum on 31 March 2026 in Moroni, co-organized with ANADEN; no official page found. No data protection authority or law text found. No open data portal found.

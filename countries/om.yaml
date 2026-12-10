@@ -1,0 +1,67 @@
+# Oman (عُمان): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: om
+name:
+  ar: عُمان
+  en: Oman
+region: gcc
+summary:
+  ar: تتولى وزارة النقل والاتصالات وتقنية المعلومات (MTCIT) في عُمان تنفيذ البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة، وهو تطوير للبرنامج التنفيذي لعام 2022. وأصدرت الوزارة السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي. وعُدّل قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022) في 2026، وأطلقت الوزارة النموذج اللغوي الكبير الوطني Mu'een في 2025.
+  en: Oman's Ministry of Transport, Communications and IT (MTCIT) runs the National Programme for AI and Advanced Digital Technologies (an upgrade of the 2022 executive programme) and issued a General Policy for the Safe and Ethical Use of AI Systems. The Personal Data Protection Law (Royal Decree 6/2022) was amended in 2026, and MTCIT launched the national LLM Mu'een in 2025.
+strategy_status: published
+strategy:
+  - title:
+      ar: البرنامج الوطني للذكاء الاصطناعي (AI) والتقنيات الرقمية المتقدمة
+      en: National Programme for Artificial Intelligence (AI) and Advanced Digital Technologies
+    year: 2024
+    publisher:
+      ar: وزارة النقل والاتصالات وتقنية المعلومات (MTCIT)
+      en: MTCIT
+    url: https://www.mtcit.gov.om/media-4/projects-initiatives-12/program-89/national-programme-for-artificial-intelligence-ai-and-advanced-digital-technologies-450
+    lang:
+      - en
+      - ar
+authorities:
+  - name:
+      ar: وزارة النقل والاتصالات وتقنية المعلومات (MTCIT)
+      en: Ministry of Transport, Communications and Information Technology (MTCIT)
+    role: ai
+    url: https://www.mtcit.gov.om/
+laws:
+  - title:
+      ar: قانون حماية البيانات الشخصية (المرسوم السلطاني 6/2022)
+      en: Personal Data Protection Law (Royal Decree 6/2022)
+    year: 2022
+    kind: data-protection
+    url: https://www.mtcit.gov.om/library-3/legislations-policies-8/laws-75/personal-data-protection-law-1034
+  - title:
+      ar: المرسوم السلطاني 68/2026 بتعديل بعض أحكام قانون حماية البيانات الشخصية
+      en: Royal Decree 68/2026 amending some provisions of the Personal Data Protection Law
+    year: 2026
+    kind: data-protection
+    url: https://www.mtcit.gov.om/library-3/legislations-policies-8/laws-75/royal-decree-68-2026-amending-some-provisions-of-the-personal-data-protection-law-1481
+  - title:
+      ar: السياسة العامة للاستخدام الآمن والأخلاقي لأنظمة الذكاء الاصطناعي
+      en: General Policy for the Safe and Ethical Use of Artificial Intelligence Systems
+    year: 2025
+    kind: ai-guideline
+    url: https://www.mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291
+national_models:
+  - name:
+      ar: Mu'een (نموذج لغوي كبير وطني، MTCIT)
+      en: Mu'een (national LLM, MTCIT)
+    url: https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched
+initiatives:
+  - title:
+      ar: البيئات التجريبية التنظيمية (MTCIT)
+      en: Regulatory Sandboxes (MTCIT)
+    url: https://www.mtcit.gov.om/media-4/projects-initiatives-12/initiative-91/regulatory-sandboxes-1498
+  - title:
+      ar: برامج التدريب والمسابقات في الذكاء الاصطناعي (MTCIT)
+      en: Artificial Intelligence Training Programmes and Competitions (MTCIT)
+    url: https://www.mtcit.gov.om/media-4/projects-initiatives-12/initiative-91/artificial-intelligence-training-programmes-and-competitions-1497
+  - title:
+      ar: تعميم وزاري بشأن الإطار التنظيمي لحوكمة البيانات الوطنية وإدارتها
+      en: Ministerial Circular on the Regulatory Framework for National Data Governance and Management
+    url: https://www.mtcit.gov.om/library-3/guidelines-documentation-7/circulars-66/ministerial-circular-on-the-regulatory-framework-for-national-data-governance-and-management-762
+sources_checked: 2026-12-10
+notes: "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"

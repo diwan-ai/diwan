@@ -1,0 +1,62 @@
+# Libya (ليبيا): AI profile. Facts only, every item links to an official source. See countries/README.en.md.
+id: ly
+name:
+  ar: ليبيا
+  en: Libya
+region: maghreb
+summary:
+  ar: توجد في ليبيا حكومات متنافسة. واعتمدت حكومة الوحدة الوطنية، ومقرها طرابلس، الاستراتيجية الوطنية للذكاء الاصطناعي (2026-2030) والميثاق الوطني لأخلاقيات الذكاء الاصطناعي في 1 يونيو 2026. وأعدّت الهيئة العامة للمعلومات الاستراتيجية، التي تستهدف استخدام الذكاء الاصطناعي في 80% من الجهات الحكومية وأتمتة 50% من المعاملات الحكومية.
+  en: Libya has rival governments. The Tripoli-based Government of National Unity adopted a National AI Strategy (2026-2030) and a National Charter for AI Ethics on 1 June 2026; the General Information Authority prepared the strategy. Its targets include AI use in 80% of government entities and 50% of government transactions automated.
+strategy_status: published
+strategy:
+  - title:
+      ar: الاستراتيجية الوطنية للذكاء الاصطناعي في ليبيا 2025-2030 (وثيقة مؤرخة في ديسمبر 2025)
+      en: National Artificial Intelligence Strategy of Libya 2025-2030 (document dated Dec 2025)
+    year: 2025
+    publisher:
+      ar: الهيئة العامة للمعلومات (GIA)
+      en: General Information Authority (GIA)
+    url: https://www.gia.gov.ly/wp-content/uploads/2026/02/Ai-s-l-i-r_.pdf
+    lang:
+      - ar
+  - title:
+      ar: اعتماد الاستراتيجية الوطنية للذكاء الاصطناعي 2026-2030 والميثاق الوطني لأخلاقيات الذكاء الاصطناعي (1 يونيو 2026)
+      en: Adoption of the National AI Strategy 2026-2030 and the National Charter for AI Ethics (1 June 2026)
+    year: 2026
+    publisher:
+      ar: الهيئة العامة للمعلومات (GIA)
+      en: General Information Authority (GIA)
+    url: https://www.gia.gov.ly/en/2026/06/02/libya-adopts-the-ethical-charter-and-artificial-intelligence-strategy-with-a-2030-vision-and-ambitious-goals/
+    lang:
+      - ar
+      - en
+authorities:
+  - name:
+      ar: الهيئة العامة للمعلومات (GIA)
+      en: General Information Authority (GIA)
+    role: data
+    url: https://www.gia.gov.ly/
+  - name:
+      ar: الهيئة العامة للاتصالات والمعلوماتية
+      en: General Authority for Communications and Informatics
+    role: digital
+    url: https://www.cim.gov.ly/
+laws:
+  - title:
+      ar: الميثاق الوطني لأخلاقيات الذكاء الاصطناعي
+      en: National Charter for Artificial Intelligence Ethics
+    year: 2026
+    kind: ai-guideline
+    url: https://www.gia.gov.ly/en/2026/06/02/libya-adopts-the-ethical-charter-and-artificial-intelligence-strategy-with-a-2030-vision-and-ambitious-goals/
+national_models: []
+initiatives:
+  - title:
+      ar: إطلاق المبادرات التنفيذية للاستراتيجية الوطنية للذكاء الاصطناعي (GIA، مايو 2026)
+      en: Launch of the executive initiatives of the National AI Strategy (GIA, May 2026)
+    url: https://www.gia.gov.ly/en/2026/05/03/the-general-authority-for-information-hosts-an-extensive-meeting-to-launch-the-executive-initiatives-of-the-national-artificial-intelligence-strategy/
+  - title:
+      ar: مقترح الاستراتيجية الوطنية للذكاء الاصطناعي 2025-2030 (مسودة للتشاور، أكتوبر 2025)
+      en: Proposed National AI Strategy 2025-2030 (consultation draft, Oct 2025)
+    url: https://www.gia.gov.ly/wp-content/uploads/2025/10/L-G-A-S-E.pdf
+sources_checked: 2026-12-10
+notes: Libya has rival governments; this strategy comes from the Tripoli-based Government of National Unity, overseen by the Minister of State for Digital Economy and AI (no ministry website found). The document says 2025-2030; the adoption news says 2026-2030. The charter text itself was not found as a separate file. Libya has no data protection law; the strategy proposes one. A 2024 'National AI Policy' (Communications and Informatics Authority working committee) is hosted only on lawsociety.ly (not official), so it is not listed. pm.gov.ly shows 'under development'.
