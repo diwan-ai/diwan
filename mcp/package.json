@@ -1,5 +1,5 @@
 {
-  "name": "diwan-mcp",
+  "name": "@diwan-ai/mcp",
   "version": "0.1.0",
   "private": false,
   "type": "module",
