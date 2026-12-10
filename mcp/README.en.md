@@ -1,8 +1,18 @@
+<p align="center">
+
+[![npm @diwan-ai/mcp](https://img.shields.io/npm/v/%40diwan-ai%2Fmcp?label=npm%20%40diwan-ai%2Fmcp)](https://www.npmjs.com/package/@diwan-ai/mcp)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.diwan--ai%2Fdiwan-6f42c1)](https://registry.modelcontextprotocol.io/v0/servers?search=diwan)
+[![check](https://github.com/diwan-ai/diwan/actions/workflows/check.yml/badge.svg)](https://github.com/diwan-ai/diwan/actions/workflows/check.yml)
+[![code: MIT](https://img.shields.io/badge/code-MIT-blue)](https://github.com/diwan-ai/diwan/blob/main/LICENSE)
+[![entries](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdiwan-ai%2Fdiwan%2Fmain%2Findex.json&query=%24.count&label=entries&color=c9a227)](https://diwan-ai.github.io)
+
+</p>
+
 # Diwan MCP server
 
 [العربية](README.md)
 
-A small MCP server for the [Diwan](../README.en.md) directory. MCP (Model Context Protocol) is a standard way for AI agents to use tools.
+A small MCP server for the [Diwan](https://github.com/diwan-ai/diwan/blob/main/README.en.md) directory. MCP (Model Context Protocol) is a standard way for AI agents to use tools.
 With this server, an agent can search Diwan for Arabic and MENA AI resources: models, datasets, benchmarks, packages, skills, plugins, MCP servers, APIs and lists.
 
 The server is read-only. It never changes the directory.
@@ -31,6 +41,24 @@ It returns `total` and a short list of `results`. Each result has `id`, `type`, 
 Get the full entry for one `id` (for example `jais`). If there is no entry with that id, the tool returns a clear "Not found" error.
 
 ## Run it
+
+### Quick start with npm (no clone)
+
+The package `@diwan-ai/mcp` on npm reads the public index from GitHub. You only need Node.js 20 or newer:
+
+```sh
+claude mcp add diwan -- npx -y @diwan-ai/mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "diwan": { "command": "npx", "args": ["-y", "@diwan-ai/mcp"] }
+  }
+}
+```
+
+### From a clone of the repo
 
 You need Node.js 20 or newer. Run it from a clone of the repo:
 
@@ -81,4 +109,4 @@ The tests use the real `../index.json`.
 
 ## License
 
-Code: MIT. Data: CC0. See the [repo README](../README.en.md).
+Code: MIT. Data: CC0. See the [repo README](https://github.com/diwan-ai/diwan/blob/main/README.en.md).

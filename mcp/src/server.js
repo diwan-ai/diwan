@@ -6,7 +6,7 @@ import { TYPES, DEFAULT_LIMIT, MAX_LIMIT, searchResources, getResource } from '.
 const json = (value) => ({ content: [{ type: 'text', text: JSON.stringify(value, null, 2) }] });
 
 export function createServer(entries) {
-  const server = new McpServer({ name: 'diwan', version: '0.1.0' });
+  const server = new McpServer({ name: 'diwan', version: '0.1.1' });
 
   server.registerTool(
     'search_resources',
