@@ -14,6 +14,8 @@
 
 # خادم MCP لديوان
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-diwan-ai-diwan-e4cd015f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-diwan-ai-diwan-e4cd015f)
+
 [English](README.en.md)
 
 خادم MCP صغير لدليل [ديوان](https://github.com/diwan-ai/diwan/blob/main/README.md). وبروتوكول MCP (Model Context Protocol) طريقة موحّدة تتيح لوكلاء الذكاء الاصطناعي استخدام الأدوات.
