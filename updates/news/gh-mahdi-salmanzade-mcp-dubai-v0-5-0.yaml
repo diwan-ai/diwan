@@ -1,0 +1,15 @@
+id: gh-mahdi-salmanzade-mcp-dubai-v0-5-0
+kind: release
+title:
+  ar: ""
+  en: MCP-Dubai 0.5.0 - Dubai data fixes and updated UAE business guidance
+date: 2026-12-12
+entry: mcp-dubai
+version: v0.5.0
+url: https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.5.0
+summary:
+  ar: ""
+  en: MCP-Dubai 0.5.0 includes the November and December updates across 120 tools. It supports Python 3.11 through 3.14 and retains the Alpha development status. What changed - Prayer times use the…
+origin: robot
+source: gh-mahdi-salmanzade-mcp-dubai
+checked: 2026-12-12
