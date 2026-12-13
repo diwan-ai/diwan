@@ -1,0 +1,8 @@
+id: oall
+name:
+  en: "Open Arabic LLM Leaderboard (OALL)"
+  ar: "Open Arabic LLM Leaderboard (OALL)"
+country: MENA
+huggingface: OALL
+logo: https://cdn-avatars.huggingface.co/v1/production/uploads/626237d9bbcbd1c34f1bb231/UQkqZaMnZMr3JISdHDv-a.png
+sector: language-tech

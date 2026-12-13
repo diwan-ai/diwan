@@ -1,0 +1,8 @@
+id: namaa
+name:
+  en: "NAMAA (Network for Advancing Modern ArabicNLP & AI)"
+  ar: "NAMAA (Network for Advancing Modern ArabicNLP & AI)"
+country: MENA
+huggingface: NAMAA-Space
+logo: https://cdn-avatars.huggingface.co/v1/production/uploads/628f7a71dd993507cfcbe587/y7CJLEtcTloizTnBgyBIe.png
+sector: language-tech

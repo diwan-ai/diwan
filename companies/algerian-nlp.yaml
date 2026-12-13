@@ -1,0 +1,8 @@
+id: algerian-nlp
+name:
+  en: "Algerian NLP Collective"
+  ar: "Algerian NLP Collective"
+country: DZ
+huggingface: algerian-nlp
+logo: https://cdn-avatars.huggingface.co/v1/production/uploads/6a45cbc51ded0feee8d1275a/2Pa1GsaFUK8CSkhWh-FHJ.png
+sector: language-tech

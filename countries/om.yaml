@@ -50,6 +50,11 @@ national_models:
       ar: مُعين (Mu'een)، نموذج لغوي كبير وطني (MTCIT)
       en: Mu'een (national LLM, MTCIT)
     url: https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched
+open_data:
+  name:
+    ar: بوابة البيانات - المركز الوطني للإحصاء والمعلومات
+    en: NCSI Data Portal (National Centre for Statistics and Information)
+  url: https://data.gov.om/
 initiatives:
   - title:
       ar: البيئات التجريبية التنظيمية (MTCIT)
@@ -64,4 +69,4 @@ initiatives:
       en: Ministerial Circular on the Regulatory Framework for National Data Governance and Management
     url: https://www.mtcit.gov.om/library-3/guidelines-documentation-7/circulars-66/ministerial-circular-on-the-regulatory-framework-for-national-data-governance-and-management-762
 sources_checked: 2026-12-10
-notes: "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"
+notes: "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Added 2026-12-13: data.gov.om answered 200 on a .gov.om domain and shows the NCSI (National Centre for Statistics and Information) data portal; it is a statistics portal, not proven to be the whole national open data programme. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"

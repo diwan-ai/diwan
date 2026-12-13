@@ -4574,6 +4574,62 @@
       "sector": "general"
     },
     {
+      "id": "alfanous",
+      "name": {
+        "en": "Alfanous",
+        "ar": "Alfanous"
+      },
+      "country": "MENA",
+      "github": "Alfanous-team",
+      "logo": "https://avatars.githubusercontent.com/u/1835951?v=4",
+      "sector": "islamic"
+    },
+    {
+      "id": "algerian-nlp",
+      "name": {
+        "en": "Algerian NLP Collective",
+        "ar": "Algerian NLP Collective"
+      },
+      "country": "DZ",
+      "huggingface": "algerian-nlp",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a45cbc51ded0feee8d1275a/2Pa1GsaFUK8CSkhWh-FHJ.png",
+      "sector": "language-tech"
+    },
+    {
+      "id": "arab-agent-skills",
+      "name": {
+        "en": "Arab Agent Skills",
+        "ar": "Arab Agent Skills"
+      },
+      "website": "https://arabskills.info/",
+      "country": "MENA",
+      "github": "ArabAgentSkills",
+      "logo": "https://avatars.githubusercontent.com/u/287296373?v=4",
+      "sector": "general"
+    },
+    {
+      "id": "arabic-ai",
+      "name": {
+        "en": "Arabic.ai",
+        "ar": "Arabic.ai"
+      },
+      "website": "https://arabic.ai/",
+      "country": "MENA",
+      "sector": "language-tech"
+    },
+    {
+      "id": "arabybot",
+      "name": {
+        "en": "ArabyBot",
+        "ar": "عربي بوت"
+      },
+      "website": "https://arabybot.com/",
+      "country": "MENA",
+      "github": "arabybot",
+      "logo": "https://avatars.githubusercontent.com/u/364942158?v=4",
+      "sector": "business-software"
+    },
+    {
       "id": "arbml",
       "name": {
         "en": "ARBML",
@@ -4596,6 +4652,16 @@
       "sector": "telecom"
     },
     {
+      "id": "awsel",
+      "name": {
+        "en": "Awsel",
+        "ar": "أوصل"
+      },
+      "website": "https://awsel.app/",
+      "country": "MENA",
+      "sector": "business-software"
+    },
+    {
       "id": "camel-lab",
       "name": {
         "en": "CAMeL Lab, NYU Abu Dhabi",
@@ -4615,6 +4681,17 @@
       "website": "https://www.careem.com/",
       "country": "AE",
       "sector": "general"
+    },
+    {
+      "id": "clusterlab",
+      "name": {
+        "en": "ClusterlabAi",
+        "ar": "ClusterlabAi"
+      },
+      "country": "MENA",
+      "huggingface": "ClusterlabAi",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/64bb6c06979949d2e2e82ff4/klEHHWol7EqeD8c0hLeMY.jpeg",
+      "sector": "language-tech"
     },
     {
       "id": "cohere",
@@ -4712,6 +4789,18 @@
       "sector": "business-software"
     },
     {
+      "id": "freedom-intelligence",
+      "name": {
+        "en": "FreedomIntelligence (FreedomAI)",
+        "ar": "FreedomIntelligence (FreedomAI)"
+      },
+      "country": "GLOBAL",
+      "github": "FreedomIntelligence",
+      "huggingface": "FreedomIntelligence",
+      "logo": "https://avatars.githubusercontent.com/u/127706844?v=4",
+      "sector": "language-tech"
+    },
+    {
       "id": "humain",
       "name": {
         "en": "HUMAIN",
@@ -4773,6 +4862,18 @@
       "sector": "language-tech"
     },
     {
+      "id": "kuwait-developers",
+      "name": {
+        "en": "Kuwait Developers",
+        "ar": "Kuwait Developers"
+      },
+      "website": "https://www.kuwaitdevs.com/",
+      "country": "KW",
+      "github": "kuwaitdevs",
+      "logo": "https://avatars.githubusercontent.com/u/178636461?v=4",
+      "sector": "general"
+    },
+    {
       "id": "kwtsms",
       "name": {
         "en": "kwtSMS",
@@ -4806,6 +4907,16 @@
       "sector": "general"
     },
     {
+      "id": "lucidya",
+      "name": {
+        "en": "Lucidya",
+        "ar": "Lucidya"
+      },
+      "website": "https://www.lucidya.com/",
+      "country": "SA",
+      "sector": "marketing"
+    },
+    {
       "id": "m42",
       "name": {
         "en": "M42",
@@ -4815,6 +4926,18 @@
       "country": "AE",
       "huggingface": "m42-health",
       "sector": "health"
+    },
+    {
+      "id": "maqsam",
+      "name": {
+        "en": "Maqsam",
+        "ar": "Maqsam"
+      },
+      "website": "https://maqsam.com/",
+      "country": "MENA",
+      "huggingface": "Maqsam",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/1673959444662-632085d79f7a9f2208c6c5a3.png",
+      "sector": "business-software"
     },
     {
       "id": "mbzuai",
@@ -4841,6 +4964,19 @@
       "sector": "business-software"
     },
     {
+      "id": "misraj",
+      "name": {
+        "en": "Misraj AI",
+        "ar": "مسراج أذكى"
+      },
+      "website": "https://misraj.ai/",
+      "country": "SA",
+      "github": "misraj-ai",
+      "huggingface": "Misraj",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/65046ed7d4a3b0f508b6e263/9Hzlvr8S-T-bcSbnK2ypb.jpeg",
+      "sector": "language-tech"
+    },
+    {
       "id": "mistral-ai",
       "name": {
         "en": "Mistral AI",
@@ -4853,6 +4989,17 @@
       "sector": "general"
     },
     {
+      "id": "morocco-mitnra",
+      "name": {
+        "en": "Morocco Ministry of Digital Transition and Administration Reform",
+        "ar": "وزارة الانتقال الرقمي وإصلاح الإدارة"
+      },
+      "country": "MA",
+      "huggingface": "Morocco-MITNRA-Labs",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/62792d39541f3d2dfa7ab078/nOd-x7HZs0hhw6Ahpp_2k.png",
+      "sector": "government"
+    },
+    {
       "id": "moyasar",
       "name": {
         "en": "Moyasar",
@@ -4861,6 +5008,38 @@
       "website": "https://moyasar.com/",
       "country": "SA",
       "sector": "payments"
+    },
+    {
+      "id": "mozn",
+      "name": {
+        "en": "MOZN",
+        "ar": "MOZN"
+      },
+      "website": "https://www.mozn.ai/",
+      "country": "SA",
+      "sector": "business-software"
+    },
+    {
+      "id": "namaa",
+      "name": {
+        "en": "NAMAA (Network for Advancing Modern ArabicNLP & AI)",
+        "ar": "NAMAA (Network for Advancing Modern ArabicNLP & AI)"
+      },
+      "country": "MENA",
+      "huggingface": "NAMAA-Space",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/628f7a71dd993507cfcbe587/y7CJLEtcTloizTnBgyBIe.png",
+      "sector": "language-tech"
+    },
+    {
+      "id": "navid-ai",
+      "name": {
+        "en": "Navid AI",
+        "ar": "Navid AI"
+      },
+      "country": "MENA",
+      "huggingface": "Navid-AI",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/65218753b0e0d57453efdfe0/IMMmg2KhUVkZrgV6J5O56.png",
+      "sector": "language-tech"
     },
     {
       "id": "noon",
@@ -4883,6 +5062,27 @@
       "sector": "education"
     },
     {
+      "id": "oall",
+      "name": {
+        "en": "Open Arabic LLM Leaderboard (OALL)",
+        "ar": "Open Arabic LLM Leaderboard (OALL)"
+      },
+      "country": "MENA",
+      "huggingface": "OALL",
+      "logo": "https://cdn-avatars.huggingface.co/v1/production/uploads/626237d9bbcbd1c34f1bb231/UQkqZaMnZMr3JISdHDv-a.png",
+      "sector": "language-tech"
+    },
+    {
+      "id": "omran-intelligence",
+      "name": {
+        "en": "Omran Intelligence",
+        "ar": "Omran Intelligence"
+      },
+      "website": "https://omranintelligence.com/",
+      "country": "SA",
+      "sector": "business-software"
+    },
+    {
       "id": "paymob",
       "name": {
         "en": "Paymob",
@@ -4891,6 +5091,18 @@
       "website": "https://paymob.com/",
       "country": "EG",
       "sector": "payments"
+    },
+    {
+      "id": "presight",
+      "name": {
+        "en": "Presight AI",
+        "ar": "Presight AI"
+      },
+      "website": "https://www.presight.ai/",
+      "country": "AE",
+      "github": "Presight-AI",
+      "logo": "https://avatars.githubusercontent.com/u/126862770?v=4",
+      "sector": "business-software"
     },
     {
       "id": "qcri",
@@ -4923,6 +5135,38 @@
       "country": "GLOBAL",
       "github": "quran",
       "sector": "islamic"
+    },
+    {
+      "id": "quran-gallery",
+      "name": {
+        "en": "Quran Gallery",
+        "ar": "Quran Gallery"
+      },
+      "website": "https://qurangallery.com/",
+      "country": "MENA",
+      "sector": "islamic"
+    },
+    {
+      "id": "rtl-pdf",
+      "name": {
+        "en": "RTL PDF",
+        "ar": "RTL PDF"
+      },
+      "website": "https://rtlpdf.com/",
+      "country": "MENA",
+      "sector": "language-tech"
+    },
+    {
+      "id": "sahaba-ai",
+      "name": {
+        "en": "SAHABA:AI",
+        "ar": "SAHABA:AI"
+      },
+      "website": "https://sahaba.ai/",
+      "country": "MENA",
+      "github": "sahaba-ai",
+      "logo": "https://avatars.githubusercontent.com/u/158225386?v=4",
+      "sector": "general"
     },
     {
       "id": "salla",
@@ -5019,6 +5263,16 @@
       "sector": "payments"
     },
     {
+      "id": "taqnyat",
+      "name": {
+        "en": "Taqnyat",
+        "ar": "تقنيات"
+      },
+      "website": "https://taqnyat.sa/",
+      "country": "SA",
+      "sector": "telecom"
+    },
+    {
       "id": "tarabut",
       "name": {
         "en": "Tarabut",
@@ -5027,6 +5281,27 @@
       "website": "https://tarabut.com/",
       "country": "BH",
       "sector": "payments"
+    },
+    {
+      "id": "tarjama",
+      "name": {
+        "en": "Tarjama",
+        "ar": "Tarjama"
+      },
+      "website": "https://tarjama.com/",
+      "country": "MENA",
+      "sector": "language-tech"
+    },
+    {
+      "id": "the-company-atlas",
+      "name": {
+        "en": "The Company Atlas",
+        "ar": "The Company Atlas"
+      },
+      "country": "MENA",
+      "github": "TheCompanyAtlas",
+      "logo": "https://avatars.githubusercontent.com/u/337260176?v=4",
+      "sector": "business-software"
     },
     {
       "id": "tii",
@@ -5071,6 +5346,16 @@
       "sector": "telecom"
     },
     {
+      "id": "usefulapi",
+      "name": {
+        "en": "UsefulAPI",
+        "ar": "UsefulAPI"
+      },
+      "website": "https://usefulapi.io/",
+      "country": "MENA",
+      "sector": "business-software"
+    },
+    {
       "id": "wadifa-info",
       "name": {
         "en": "Wadifa Info",
@@ -5088,6 +5373,18 @@
       },
       "website": "https://www.wafeq.com/",
       "country": "SA",
+      "sector": "business-software"
+    },
+    {
+      "id": "wittify",
+      "name": {
+        "en": "Wittify AI",
+        "ar": "Wittify AI"
+      },
+      "website": "https://wittify.ai/",
+      "country": "MENA",
+      "github": "Wittify-ai",
+      "logo": "https://avatars.githubusercontent.com/u/177056038?v=4",
       "sector": "business-software"
     },
     {
@@ -6585,6 +6882,15 @@
           "year": null,
           "kind": "ai-guideline",
           "url": "https://assets.u.ae/api/public/content/efd38f961c104415a22db5e177a73e02?v=57989b9e"
+        },
+        {
+          "title": {
+            "ar": "مرسوم بقانون اتحادي بشأن استخدام أنظمة الذكاء الاصطناعي في الجهات الاتحادية (خبر وكالة أنباء الإمارات؛ لم نجد النص الرسمي بعد)",
+            "en": "Federal Decree-Law on the use of AI systems by federal entities (WAM state news report; the official text was not found yet)"
+          },
+          "year": 2026,
+          "kind": "ai-law",
+          "url": "https://www.wam.ae/en/article/c3ncxte-uae-government-issues-federal-decree-law"
         }
       ],
       "national_models": [
@@ -6643,7 +6949,7 @@
         }
       ],
       "sources_checked": "2026-12-10",
-      "notes": "ai.gov.ae, uaelegislation.gov.ae, inceptionai.ai, mbzuai.ac.ae and dubaiai.ae return Cloudflare/WAF 403 to automated checks, so documents are linked from the official u.ae portal and its assets.u.ae copies (all answered 200). The ai.gov.ae links (AI Office, AI Council) are taken from u.ae pages and could not be opened directly. Years read from the PDFs: strategy PDF mentions February 2018 (so year 2018), AI Ethics Guide is dated 2022. The AI Adoption Guideline has no clear date (it cites 2022 indexes), so year is null. The Strategy launch (October 2017) is stated on u.ae. ADGM data protection regulations exist but no official ADGM page was checked. The Jais link is MBZUAI's Institute of Foundation Models Hugging Face org (the Diwan entry 'jais' points to huggingface.co/IFM)."
+      "notes": "Added 2026-12-13: the Federal Decree-Law on AI use by federal entities (reported 8 Dec 2026 by WAM, The National, Gulf News, Khaleej Times); the WAM page answered 200 but is a JavaScript page, so the number, exact date and official text on uaelegislation.gov.ae are not confirmed, and the year is from the press date. The Cabinet will issue general regulations later. ai.gov.ae, uaelegislation.gov.ae, inceptionai.ai, mbzuai.ac.ae and dubaiai.ae return Cloudflare/WAF 403 to automated checks, so documents are linked from the official u.ae portal and its assets.u.ae copies (all answered 200). The ai.gov.ae links (AI Office, AI Council) are taken from u.ae pages and could not be opened directly. Years read from the PDFs: strategy PDF mentions February 2018 (so year 2018), AI Ethics Guide is dated 2022. The AI Adoption Guideline has no clear date (it cites 2022 indexes), so year is null. The Strategy launch (October 2017) is stated on u.ae. ADGM data protection regulations exist but no official ADGM page was checked. The Jais link is MBZUAI's Institute of Foundation Models Hugging Face org (the Diwan entry 'jais' points to huggingface.co/IFM)."
     },
     {
       "id": "bh",
@@ -7705,6 +8011,13 @@
           "url": "https://www.omanobserver.om/article/1176266/oman/first-large-language-model-mueen-launched"
         }
       ],
+      "open_data": {
+        "name": {
+          "ar": "بوابة البيانات - المركز الوطني للإحصاء والمعلومات",
+          "en": "NCSI Data Portal (National Centre for Statistics and Information)"
+        },
+        "url": "https://data.gov.om/"
+      },
       "initiatives": [
         {
           "title": {
@@ -7729,7 +8042,7 @@
         }
       ],
       "sources_checked": "2026-12-10",
-      "notes": "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"
+      "notes": "MTCIT pages answered 200. The programme page says MTCIT issued the executive AI programme in October 2022 and upgraded it after the Sultan's speech of 14 November 2023; the 2024 launch year of the upgraded national programme is from press (Zawya, Telecom Review), not the MTCIT page. The AI policy year (May 2025) is from press (Times of Oman, Muscat Daily); MTCIT's policy page has no readable date. MTCIT is called 'AI regulator' because its national programme leads AI policy; no separate AI authority exists. Mu'een has no official MTCIT product page we could find; the link is Oman Observer coverage of the launch (state-linked daily), so treat it as press. opendata.gov.om did not load. Added 2026-12-13: data.gov.om answered 200 on a .gov.om domain and shows the NCSI (National Centre for Statistics and Information) data portal; it is a statistics portal, not proven to be the whole national open data programme. Open data portal not listed: https://opendata.gov.om/ (National Open Data Portal, linked from MTCIT's Open Data page; it redirected (307) and did not finish loading in our checks.)"
     },
     {
       "id": "ps",
@@ -8036,7 +8349,7 @@
         }
       ],
       "sources_checked": "2026-12-10",
-      "notes": "SDAIA HTML pages sit behind a web firewall: some pages returned 'Request Rejected' to automated browsers, so document URLs were found through archive.org's index and then checked live (all PDFs above answered 200 on 2026-12-10). humain.com is behind Cloudflare (403 to automated checks), so ALLaM links to HUMAIN's Hugging Face page. SDAIA Academy site did not answer. A draft Responsible AI Policy and the CST draft 'Global AI Hub Law' were reported as public consultations; not listed because no live official text was confirmed."
+      "notes": "Not listed yet (checked 2026-12-13): SDAIA National AI Risk Management Framework, announced 14 July 2026 (press: Arab News, Riyadh Daily; full text is Arabic, SDAIA-P145, with an English summary SDAIA-P145EN). No sdaia.gov.sa link could be opened, so it stays out of the lists until an official URL is checked. SDAIA HTML pages sit behind a web firewall: some pages returned 'Request Rejected' to automated browsers, so document URLs were found through archive.org's index and then checked live (all PDFs above answered 200 on 2026-12-10). humain.com is behind Cloudflare (403 to automated checks), so ALLaM links to HUMAIN's Hugging Face page. SDAIA Academy site did not answer. A draft Responsible AI Policy and the CST draft 'Global AI Hub Law' were reported as public consultations; not listed because no live official text was confirmed."
     },
     {
       "id": "sd",
