@@ -197,6 +197,7 @@
       },
       "url": "https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard",
       "publisher": "Navid AI",
+      "company": "navid-ai",
       "official": true,
       "official_evidence": "https://huggingface.co/Navid-AI",
       "regions": [
@@ -738,6 +739,7 @@
       },
       "url": "https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset",
       "publisher": "Clusterlab",
+      "company": "clusterlab",
       "official": true,
       "official_evidence": "https://huggingface.co/ClusterlabAi",
       "license": "Apache-2.0",
@@ -1342,6 +1344,7 @@
       "url": "https://github.com/sahaba-ai/awesome-arabic-speakers",
       "repo": "sahaba-ai/awesome-arabic-speakers",
       "publisher": "sahaba-ai",
+      "company": "sahaba-ai",
       "official": false,
       "license": "MIT",
       "regions": [
@@ -1609,6 +1612,7 @@
       },
       "url": "https://arabybot.com/claude-chatgpt?lang=en",
       "publisher": "ArabyBot",
+      "company": "arabybot",
       "official": true,
       "official_evidence": "https://arabybot.com/claude-chatgpt?lang=en",
       "regions": [
@@ -1690,6 +1694,7 @@
       },
       "url": "https://awsel.app/qoyod/",
       "publisher": "Awsel",
+      "company": "awsel",
       "official": false,
       "regions": [
         "SA"
@@ -1815,6 +1820,7 @@
       "url": "https://docs.globalquran.com/mcp",
       "repo": "GlobalQuran/globalquran-mcp",
       "publisher": "Global Quran",
+      "company": "globalquran",
       "official": true,
       "official_evidence": "https://docs.globalquran.com/mcp",
       "license": "Apache-2.0",
@@ -2035,6 +2041,7 @@
       "url": "https://github.com/kuwaitdevs/myfatoorah-mcp",
       "repo": "kuwaitdevs/myfatoorah-mcp",
       "publisher": "kuwaitdevs",
+      "company": "kuwait-developers",
       "official": false,
       "license": "MIT",
       "regions": [
@@ -2082,6 +2089,7 @@
       },
       "url": "https://omranintelligence.com/ai/",
       "publisher": "Omran Intelligence",
+      "company": "omran-intelligence",
       "official": true,
       "official_evidence": "https://omranintelligence.com/ai/",
       "regions": [
@@ -2168,6 +2176,7 @@
       },
       "url": "https://qurangallery.com/mcp",
       "publisher": "Quran Gallery",
+      "company": "quran-gallery",
       "official": true,
       "official_evidence": "https://qurangallery.com/mcp",
       "regions": [
@@ -2301,6 +2310,7 @@
       },
       "url": "https://rtlpdf.com",
       "publisher": "RTL PDF",
+      "company": "rtl-pdf",
       "official": true,
       "official_evidence": "https://registry.modelcontextprotocol.io/v0/servers?search=rtlpdf",
       "regions": [
@@ -2338,6 +2348,7 @@
       "url": "https://github.com/sahmk-sa/sahmk-mcp",
       "repo": "sahmk-sa/sahmk-mcp",
       "publisher": "SAHMK",
+      "company": "sahmk",
       "official": true,
       "official_evidence": "https://sahmk.sa/developers",
       "license": "MIT",
@@ -2591,6 +2602,7 @@
       },
       "url": "https://docs.taqnyat.sa/llms.txt",
       "publisher": "Taqnyat",
+      "company": "taqnyat",
       "official": true,
       "official_evidence": "https://docs.taqnyat.sa/llms.txt",
       "logo": "https://taqnyat.sa/assets/images/icon.ico",
@@ -2632,6 +2644,7 @@
       "url": "https://github.com/TheCompanyAtlas/uae-company-mcp",
       "repo": "TheCompanyAtlas/uae-company-mcp",
       "publisher": "The Company Atlas",
+      "company": "the-company-atlas",
       "official": true,
       "official_evidence": "https://github.com/TheCompanyAtlas/uae-company-mcp",
       "regions": [
@@ -2714,6 +2727,7 @@
       "url": "https://usefulapi.io/daftra/",
       "repo": "m190/usefulapi-mcp",
       "publisher": "UsefulAPI",
+      "company": "usefulapi",
       "official": false,
       "license": "MIT",
       "regions": [
@@ -3012,6 +3026,7 @@
       "url": "https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat",
       "repo": "FreedomIntelligence/AceGPT",
       "publisher": "FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD)",
+      "company": "freedom-intelligence",
       "official": true,
       "official_evidence": "https://huggingface.co/FreedomIntelligence",
       "license": "Apache-2.0",
@@ -3049,6 +3064,7 @@
       },
       "url": "https://huggingface.co/algerian-nlp",
       "publisher": "Algerian NLP Collective",
+      "company": "algerian-nlp",
       "official": true,
       "official_evidence": "https://huggingface.co/algerian-nlp",
       "license": "Apache-2.0 / MIT (per model)",
@@ -3163,6 +3179,7 @@
       },
       "url": "https://huggingface.co/Misraj/Baseer__Nakba",
       "publisher": "Misraj AI",
+      "company": "misraj",
       "official": true,
       "official_evidence": "https://huggingface.co/Misraj",
       "license": "CC-BY-NC-SA-4.0",
@@ -3624,6 +3641,7 @@
       },
       "url": "https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic",
       "publisher": "Morocco MITNRA Labs",
+      "company": "morocco-mitnra",
       "official": false,
       "license": "Apache-2.0",
       "regions": [
@@ -3700,6 +3718,7 @@
       },
       "url": "https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS",
       "publisher": "NAMAA Community",
+      "company": "namaa",
       "official": true,
       "official_evidence": "https://huggingface.co/NAMAA-Space",
       "license": "MIT",
@@ -3932,6 +3951,7 @@
       "url": "https://github.com/Alfanous-team/alfanous",
       "repo": "Alfanous-team/alfanous",
       "publisher": "Alfanous team",
+      "company": "alfanous",
       "official": false,
       "license": "LGPL-3.0",
       "regions": [
@@ -4932,6 +4952,7 @@
       "url": "https://github.com/ArabAgentSkills/Skills",
       "repo": "ArabAgentSkills/Skills",
       "publisher": "Arab Agent Skills",
+      "company": "arab-agent-skills",
       "official": false,
       "license": "MIT",
       "regions": [
@@ -5555,6 +5576,17 @@
       "sector": "language-tech"
     },
     {
+      "id": "globalquran",
+      "name": {
+        "en": "Global Quran",
+        "ar": "القرآن العالمي"
+      },
+      "website": "https://globalquran.com/",
+      "country": "MENA",
+      "github": "GlobalQuran",
+      "sector": "islamic"
+    },
+    {
       "id": "humain",
       "name": {
         "en": "HUMAIN",
@@ -5920,6 +5952,17 @@
       "country": "MENA",
       "github": "sahaba-ai",
       "logo": "https://avatars.githubusercontent.com/u/158225386?v=4",
+      "sector": "general"
+    },
+    {
+      "id": "sahmk",
+      "name": {
+        "en": "SAHMK",
+        "ar": "سهمك"
+      },
+      "website": "https://sahmk.sa/",
+      "country": "SA",
+      "github": "sahmk-sa",
       "sector": "general"
     },
     {

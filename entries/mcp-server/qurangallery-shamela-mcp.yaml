@@ -9,6 +9,7 @@ summary_plain:
   ar: "يتيح لأداة الذكاء الاصطناعي اقتباس كتب التراث الإسلامي حرفيًا، مع توثيق الكتاب والمجلد والصفحة بدقة."
 url: https://qurangallery.com/mcp
 publisher: "Quran Gallery"
+company: quran-gallery
 official: true
 official_evidence: https://qurangallery.com/mcp
 regions: [MENA]

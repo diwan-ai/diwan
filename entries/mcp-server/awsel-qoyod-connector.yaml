@@ -9,6 +9,7 @@ summary_plain:
   ar: "أرسل صورة فاتورة إلى Claude أو ChatGPT ليحفظها كمسودة فاتورة في حسابك على Qoyod."
 url: https://awsel.app/qoyod/
 publisher: "Awsel"
+company: awsel
 official: false
 regions: [SA]
 tags: [accounting, invoices, connector]

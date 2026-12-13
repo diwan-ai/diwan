@@ -6,6 +6,7 @@ summary:
   ar: "نموذج بصري لغوي من Misraj AI له 3 مليارات معلمة، يقرأ الخط العربي في المخطوطات القديمة، وفاز بالمركز الأول في مهمة قراءة الخط اليدوي في NAKBA NLP 2026، وترخيصه لغير الأغراض التجارية."
 url: https://huggingface.co/Misraj/Baseer__Nakba
 publisher: "Misraj AI"
+company: misraj
 official: true
 official_evidence: https://huggingface.co/Misraj
 license: CC-BY-NC-SA-4.0

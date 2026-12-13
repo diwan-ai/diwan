@@ -9,6 +9,7 @@ summary_plain:
   ar: "اطلب من مساعد الذكاء الاصطناعي تحويل نص عربي إلى ملف PDF منسّق بحروف متصلة وترتيب قراءة صحيح."
 url: https://rtlpdf.com
 publisher: "RTL PDF"
+company: rtl-pdf
 official: true
 official_evidence: https://registry.modelcontextprotocol.io/v0/servers?search=rtlpdf
 regions: [MENA]

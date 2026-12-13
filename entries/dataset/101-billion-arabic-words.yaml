@@ -6,6 +6,7 @@ summary:
   ar: "مدوّنة نصية منقّحة من الويب تضم نحو 101 مليار كلمة عربية، للتدريب المسبق لنماذج اللغة العربية."
 url: https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset
 publisher: "Clusterlab"
+company: clusterlab
 official: true
 official_evidence: https://huggingface.co/ClusterlabAi
 license: Apache-2.0

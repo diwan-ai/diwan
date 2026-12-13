@@ -9,6 +9,7 @@ summary_plain:
   ar: "يتيح لأداة الذكاء الاصطناعي لدى المطوّر قراءة أدلة Taqnyat للرسائل النصية وWhatsApp أثناء بناء خدمة لمراسلة العملاء."
 url: https://docs.taqnyat.sa/llms.txt
 publisher: "Taqnyat"
+company: taqnyat
 official: true
 official_evidence: https://docs.taqnyat.sa/llms.txt
 logo: https://taqnyat.sa/assets/images/icon.ico

@@ -10,6 +10,7 @@ summary_plain:
 url: https://docs.globalquran.com/mcp
 repo: GlobalQuran/globalquran-mcp
 publisher: "Global Quran"
+company: globalquran
 official: true
 official_evidence: https://docs.globalquran.com/mcp
 license: Apache-2.0

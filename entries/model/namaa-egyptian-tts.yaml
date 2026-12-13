@@ -6,6 +6,7 @@ summary:
   ar: "نموذج مفتوح من مجتمع NAMAA يحوّل النص إلى كلام طبيعي باللهجة المصرية، مبني على Chatterbox Multilingual TTS."
 url: https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS
 publisher: "NAMAA Community"
+company: namaa
 official: true
 official_evidence: https://huggingface.co/NAMAA-Space
 license: "MIT"

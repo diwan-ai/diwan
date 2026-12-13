@@ -6,6 +6,7 @@ summary:
   ar: "لوحة صدارة من Navid AI ترتّب نماذج الاسترجاع وإعادة الترتيب للبحث بالعربية والتوليد المعزّز بالاسترجاع."
 url: https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard
 publisher: "Navid AI"
+company: navid-ai
 official: true
 official_evidence: https://huggingface.co/Navid-AI
 regions: [MENA]

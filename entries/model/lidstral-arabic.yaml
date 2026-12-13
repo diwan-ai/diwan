@@ -6,6 +6,7 @@ summary:
   ar: "أداة تصنيف سريعة تميّز العربية الفصحى ولهجاتها المختلفة واللغات الأخرى المكتوبة بالحرف العربي، من مختبر وزارة الانتقال الرقمي المغربية."
 url: https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic
 publisher: "Morocco MITNRA Labs"
+company: morocco-mitnra
 official: false
 license: "Apache-2.0"
 regions: [MA, MENA]

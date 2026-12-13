@@ -9,6 +9,7 @@ summary_plain:
   ar: "اسأل Claude أو ChatGPT عن أسعار العقارات وإيجاراتها في السعودية حسب الحي، مع مصدر كل رقم."
 url: https://omranintelligence.com/ai/
 publisher: "Omran Intelligence"
+company: omran-intelligence
 official: true
 official_evidence: https://omranintelligence.com/ai/
 regions: [SA]

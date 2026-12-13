@@ -7,6 +7,7 @@ summary:
 url: https://huggingface.co/FreedomIntelligence/AceGPT-v2-8B-Chat
 repo: FreedomIntelligence/AceGPT
 publisher: "FreedomIntelligence (KAUST, CUHK-Shenzhen, SRIBD)"
+company: freedom-intelligence
 official: true
 official_evidence: https://huggingface.co/FreedomIntelligence
 license: Apache-2.0

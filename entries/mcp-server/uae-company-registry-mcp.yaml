@@ -10,6 +10,7 @@ summary_plain:
 url: https://github.com/TheCompanyAtlas/uae-company-mcp
 repo: TheCompanyAtlas/uae-company-mcp
 publisher: "The Company Atlas"
+company: the-company-atlas
 official: true
 official_evidence: https://github.com/TheCompanyAtlas/uae-company-mcp
 regions: [AE]

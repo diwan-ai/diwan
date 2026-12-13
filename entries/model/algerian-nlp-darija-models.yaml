@@ -6,6 +6,7 @@ summary:
   ar: "نماذج مفتوحة باللهجة الجزائرية من Algerian NLP Collective: نموذج DZAIR لترميز النصوص، وEL-ANKA للتعرّف على الكلام، وEL-HARRACHI لتحويل النص إلى كلام."
 url: https://huggingface.co/algerian-nlp
 publisher: "Algerian NLP Collective"
+company: algerian-nlp
 official: true
 official_evidence: https://huggingface.co/algerian-nlp
 license: "Apache-2.0 / MIT (per model)"
