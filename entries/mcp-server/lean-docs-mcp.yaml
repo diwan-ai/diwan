@@ -19,4 +19,4 @@ industries: [payments]
 tasks: [take-payments]
 works_with: [cursor, claude, any-mcp-client]
 added: 2026-12-10
-last_checked: 2026-12-10
+last_checked: 2026-12-13

@@ -19,4 +19,4 @@ industries: [payments, ecommerce]
 tasks: [take-payments]
 works_with: [chatgpt, claude, cursor]
 added: 2026-12-10
-last_checked: 2026-12-10
+last_checked: 2026-12-13

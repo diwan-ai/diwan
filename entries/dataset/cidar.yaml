@@ -18,4 +18,4 @@ tasks: [train-models, chat-assistant]
 works_with: [code]
 company: arbml
 added: 2026-12-10
-last_checked: 2026-12-10
+last_checked: 2026-12-13

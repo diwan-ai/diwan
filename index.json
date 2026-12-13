@@ -1,5 +1,5 @@
 {
-  "count": 116,
+  "count": 135,
   "entries": [
     {
       "id": "aladhan-api",
@@ -36,7 +36,7 @@
       ],
       "company": "islamic-network",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "quran-foundation-api",
@@ -75,7 +75,7 @@
       ],
       "company": "quran-foundation",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "wafeq-zatca-api",
@@ -89,10 +89,10 @@
         "en": "A service that sends your invoices to ZATCA so they meet Saudi e-invoicing rules.",
         "ar": "خدمة ترسل فواتيرك إلى هيئة الزكاة والضريبة والجمارك لتستوفي متطلبات الفوترة الإلكترونية في السعودية."
       },
-      "url": "https://docs.wafeq.com/zatca",
+      "url": "https://docs.wafeq.com/zatca/report-a-simplified-invoice-to-zatca",
       "publisher": "Wafeq",
       "official": true,
-      "official_evidence": "https://docs.wafeq.com/zatca",
+      "official_evidence": "https://docs.wafeq.com/zatca/report-a-simplified-invoice-to-zatca",
       "company": "wafeq",
       "regions": [
         "SA"
@@ -116,7 +116,43 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "alyah-emirati-benchmark",
+      "type": "benchmark",
+      "name": "Alyah: Emirati dialect benchmark",
+      "summary": {
+        "en": "A hand-made test from TII with 1,173 multiple-choice questions. It checks how well Arabic LLMs know the Emirati dialect, culture and social norms.",
+        "ar": "اختبار أعدّه فريق TII يدويًا، يضم 1,173 سؤالًا من نوع الاختيار من متعدد لقياس معرفة النماذج اللغوية الكبيرة بالعربية باللهجة الإماراتية وثقافة الإمارات وأعرافها الاجتماعية."
+      },
+      "url": "https://huggingface.co/datasets/tiiuae/alyah-emirati-benchmark",
+      "publisher": "TII (Technology Innovation Institute)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/tiiuae",
+      "regions": [
+        "AE"
+      ],
+      "tags": [
+        "dialect",
+        "emirati",
+        "evaluation"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "tii",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-broad-leaderboard",
@@ -149,7 +185,7 @@
       ],
       "company": "silma-ai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-ir-leaderboard",
@@ -184,7 +220,7 @@
         "search-arabic-text"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-llm-benchmarks",
@@ -219,7 +255,7 @@
       ],
       "company": "tii",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabicmmlu",
@@ -258,7 +294,7 @@
       ],
       "company": "mbzuai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "aragen-leaderboard",
@@ -294,7 +330,7 @@
         "evaluate-models"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "balsam",
@@ -328,7 +364,7 @@
       ],
       "company": "ksaa",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "bimed-mbench",
@@ -366,7 +402,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "bimedix-arabic-medical-benchmark",
@@ -404,7 +440,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "darijammlu",
@@ -442,7 +478,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "diwan-agent-ready-index",
@@ -482,7 +518,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "helm-arabic",
@@ -515,7 +551,43 @@
       ],
       "company": "stanford-crfm",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "lc-eval",
+      "type": "benchmark",
+      "name": "LC-Eval",
+      "summary": {
+        "en": "A long-context test from HUMAIN for LLMs in Arabic and English. It has real-world tasks with contexts from 4K to over 128K tokens.",
+        "ar": "اختبار من HUMAIN لقياس قدرة النماذج اللغوية الكبيرة على التعامل مع السياقات الطويلة بالعربية والإنجليزية، ويضم مهام واقعية تتراوح سياقاتها بين 4 آلاف وأكثر من 128 ألف وحدة نصية."
+      },
+      "url": "https://huggingface.co/datasets/humain-ai/LC-Eval",
+      "publisher": "HUMAIN",
+      "official": true,
+      "official_evidence": "https://huggingface.co/humain-ai",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "long-context",
+        "evaluation",
+        "bilingual"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "humain",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "medarabiq",
@@ -552,7 +624,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "oall-leaderboard",
@@ -584,7 +656,7 @@
         "evaluate-models"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "open-universal-arabic-asr-leaderboard",
@@ -621,7 +693,7 @@
       ],
       "company": "elm",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "qimma-leaderboard",
@@ -654,7 +726,7 @@
         "evaluate-models"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "101-billion-arabic-words",
@@ -690,7 +762,45 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "arabic-function-calling",
+      "type": "dataset",
+      "name": "Arabic Function Calling",
+      "summary": {
+        "en": "A community dataset of about 50,800 Arabic examples for teaching and testing tool use (function calling). It covers 5 dialects and 8 areas such as banking and government services.",
+        "ar": "مجموعة بيانات مجتمعية تضم نحو 50,800 مثال بالعربية لتدريب النماذج على استخدام الأدوات عبر استدعاء الدوال واختبارها، وتشمل 5 لهجات و8 مجالات منها الخدمات المصرفية والحكومية."
+      },
+      "url": "https://huggingface.co/datasets/HeshamHaroon/Arabic_Function_Calling",
+      "publisher": "HeshamHaroon",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "function-calling",
+        "tool-use",
+        "agents",
+        "dialects"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "train-models",
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "bimed-v",
@@ -728,7 +838,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "cidar",
@@ -766,7 +876,7 @@
       ],
       "company": "arbml",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "clartts",
@@ -803,7 +913,7 @@
       ],
       "company": "mbzuai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "masader",
@@ -840,7 +950,42 @@
       ],
       "company": "arbml",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "saudi-najdi-dialect-conversations",
+      "type": "dataset",
+      "name": "Saudi Najdi Dialect Conversations",
+      "summary": {
+        "en": "A community dataset of 3,545 multi-turn chats in the Najdi dialect of central Saudi Arabia, in 18 topics, made for fine-tuning Arabic language models.",
+        "ar": "مجموعة بيانات مجتمعية تضم 3,545 محادثة متعددة الجولات باللهجة النجدية في وسط السعودية، تغطي 18 موضوعًا وأُعدّت لضبط نماذج اللغة العربية."
+      },
+      "url": "https://huggingface.co/datasets/HeshamHaroon/saudi-dialect-conversations",
+      "publisher": "HeshamHaroon",
+      "official": false,
+      "license": "Apache-2.0",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "dialect",
+        "najdi",
+        "sft"
+      ],
+      "audience": [
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "train-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "dha-ai-healthcare-policy",
@@ -879,7 +1024,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "qatar-national-ai-strategy",
@@ -916,7 +1061,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "sdaia-ai-adoption-framework",
@@ -955,7 +1100,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "sdaia-ai-ethics-principles",
@@ -993,7 +1138,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "sdaia-genai-guidelines",
@@ -1030,7 +1175,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "uae-ai-ethics-guidelines",
@@ -1068,7 +1213,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "uae-genai-applications-guide",
@@ -1106,7 +1251,7 @@
         "plan-ai-adoption"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-arabic-claude-skills",
@@ -1149,7 +1294,7 @@
         "ar": "قائمة إضافات عربية جاهزة لـ Claude وغيره من مساعدي الذكاء الاصطناعي، للكتابة وترجمات الفيديو والنصوص من اليمين إلى اليسار."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-arabic-nlp-h9",
@@ -1184,7 +1329,7 @@
         "find-resources"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-arabic-speakers",
@@ -1216,7 +1361,7 @@
         "find-resources"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-darija-nlp",
@@ -1251,7 +1396,7 @@
       ],
       "company": "um6p-emines",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-arabic",
@@ -1285,7 +1430,7 @@
         "rtl-interfaces"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awesome-arabic-ai",
@@ -1319,7 +1464,7 @@
         "find-resources"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "al-taswia-iraqi-law-mcp",
@@ -1359,7 +1504,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "algeria-mcp",
@@ -1403,7 +1548,52 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "arabicfmt-mcp",
+      "type": "mcp-server",
+      "name": "arabicfmt MCP",
+      "summary": {
+        "en": "A community MCP server on npm for Arabic formatting: Arab currencies, Hijri dates, numbers to words (tafqit), right-to-left text and checks.",
+        "ar": "خادم MCP مجتمعي على npm لتنسيق العملات العربية والتواريخ الهجرية وتفقيط الأعداد وضبط اتجاه النص من اليمين إلى اليسار والتحقق من صحة التنسيق."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant write Arab currencies, Hijri dates and numbers in words correctly.",
+        "ar": "يتيح لمساعدك الذكي كتابة العملات العربية والتواريخ الهجرية وتفقيط الأعداد بصورة صحيحة."
+      },
+      "url": "https://github.com/cc1a2b/arabicfmt/tree/main/mcp",
+      "repo": "cc1a2b/arabicfmt",
+      "publisher": "cc1a2b",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "formatting",
+        "hijri",
+        "currency",
+        "npm"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "write-arabic-content",
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "cursor"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabybot-mcp",
@@ -1447,7 +1637,7 @@
         "chatgpt"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "authentica-docs-mcp",
@@ -1484,7 +1674,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "awsel-qoyod-connector",
@@ -1523,7 +1713,7 @@
         "chatgpt"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "datasaudi-mcp",
@@ -1566,7 +1756,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "dorar-hadith-mcp",
@@ -1608,7 +1798,53 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي البحث عن الأحاديث في Dorar.net وعرض مصدر كل حديث ودرجته."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "globalquran-mcp",
+      "type": "mcp-server",
+      "name": "Global Quran MCP",
+      "summary": {
+        "en": "The official MCP server of globalquran.com: Quran text, about 95 translations, tafsir and recitation audio. Free, read-only and needs no sign-in.",
+        "ar": "خادم MCP الرسمي لموقع globalquran.com، يوفّر نص القرآن الكريم ونحو 95 ترجمة لمعانيه والتفسير وتلاوات صوتية، وهو مجاني للقراءة فقط ولا يتطلب تسجيل الدخول."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant read the Quran in many translations and play recitations.",
+        "ar": "يتيح لمساعدك الذكي قراءة ترجمات معاني القرآن الكريم بلغات عديدة وتشغيل التلاوات."
+      },
+      "url": "https://docs.globalquran.com/mcp",
+      "repo": "GlobalQuran/globalquran-mcp",
+      "publisher": "Global Quran",
+      "official": true,
+      "official_evidence": "https://docs.globalquran.com/mcp",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "quran",
+        "tafsir",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "chatgpt",
+        "cursor"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "kwtsms-mcp",
@@ -1653,7 +1889,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "lean-docs-mcp",
@@ -1696,7 +1932,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "mcp-dubai",
@@ -1740,7 +1976,7 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي الاطلاع على البيانات العامة لدبي والإمارات، مثل بيانات العقارات والنقل والإحصاءات."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "morocco-communes",
@@ -1782,7 +2018,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "myfatoorah-mcp",
@@ -1830,7 +2066,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "omran-saudi-property-mcp",
@@ -1872,7 +2108,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "paymob-mcp",
@@ -1916,7 +2152,7 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع ومراجعة العمليات والأرصدة والفواتير في حسابك لدى Paymob."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "qurangallery-shamela-mcp",
@@ -1960,7 +2196,7 @@
         "gemini"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "quran-mcp",
@@ -2007,7 +2243,49 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي قراءة القرآن والبحث فيه، مع ترجمات معانيه وتفسيره من Quran.com."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "quran-search-engine-mcp",
+      "type": "mcp-server",
+      "name": "Quran Search Engine MCP",
+      "summary": {
+        "en": "A community MCP server for exact Quran text: search, surah and verse navigation, lemmas, roots and morphology in 8 tools. Hosted and free, or on npm.",
+        "ar": "خادم MCP مجتمعي يوفّر 8 أدوات للبحث في نص القرآن الكريم بدقة، والتنقل بين السور والآيات، واستعراض الصيغ المعجمية والجذور والتحليل الصرفي، ويتاح مستضافًا مجانًا أو عبر npm."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant quote the Quran word for word, so it does not guess verses.",
+        "ar": "يتيح لمساعدك الذكي نقل الآيات بنصّها من القرآن الكريم دون تخمين."
+      },
+      "url": "https://github.com/adelpro/quran-search-engine-mcp",
+      "repo": "adelpro/quran-search-engine-mcp",
+      "publisher": "adelpro",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "quran",
+        "morphology",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "islamic"
+      ],
+      "tasks": [
+        "islamic-references",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "any-mcp-client"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "rtlpdf-arabic-pdf-mcp",
@@ -2043,7 +2321,52 @@
         "arabic-documents"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "sahmk-mcp",
+      "type": "mcp-server",
+      "name": "SAHMK MCP",
+      "summary": {
+        "en": "The official MCP server from SAHMK for Saudi stock data: TASI and Nomu quotes, company data and your portfolios, in 24 tools. Hosted, or install with pip.",
+        "ar": "خادم MCP الرسمي من SAHMK لبيانات الأسهم السعودية، يوفّر 24 أداة لعرض أسعار الأسهم في تاسي ونمو وبيانات الشركات ومحافظك، ويتاح خادمًا مستضافًا أو للتثبيت عبر pip."
+      },
+      "summary_plain": {
+        "en": "Lets your AI assistant answer questions about Saudi stocks and your portfolio.",
+        "ar": "يتيح لمساعدك الذكي الإجابة عن أسئلتك حول الأسهم السعودية ومحفظتك الاستثمارية."
+      },
+      "url": "https://github.com/sahmk-sa/sahmk-mcp",
+      "repo": "sahmk-sa/sahmk-mcp",
+      "publisher": "SAHMK",
+      "official": true,
+      "official_evidence": "https://sahmk.sa/developers",
+      "license": "MIT",
+      "regions": [
+        "SA"
+      ],
+      "tags": [
+        "stocks",
+        "tadawul",
+        "remote-mcp"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "general"
+      ],
+      "tasks": [
+        "find-resources"
+      ],
+      "works_with": [
+        "any-mcp-client",
+        "claude",
+        "chatgpt",
+        "cursor"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "salla-merchant-mcp",
@@ -2085,7 +2408,7 @@
         "chatgpt"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "salla-partners-mcp",
@@ -2124,7 +2447,7 @@
       ],
       "company": "salla",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "saudi-open-data-mcp",
@@ -2165,7 +2488,7 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي العثور على البيانات الحكومية السعودية المفتوحة والرسمية والاطلاع عليها."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "stream-mcp",
@@ -2207,7 +2530,7 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء روابط دفع وفواتير وإجراء عمليات استرداد في حسابك لدى Stream للمدفوعات."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "tabby-docs-mcp",
@@ -2252,7 +2575,7 @@
         "cursor"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "taqnyat-docs-mcp",
@@ -2292,7 +2615,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "uae-company-registry-mcp",
@@ -2334,7 +2657,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "uae-einvoice-mcp",
@@ -2374,7 +2697,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "usefulapi-daftra-mcp",
@@ -2418,7 +2741,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "wadifa-info-mcp",
@@ -2464,7 +2787,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "wafeq-mcp",
@@ -2506,7 +2829,7 @@
         "chatgpt"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "wasl-mcp",
@@ -2551,7 +2874,7 @@
         "ar": "يوفّر لمساعد الذكاء الاصطناعي مواقيت الصلاة والبحث في القرآن والأحاديث والترجمة بين اللهجات العربية."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "zatca-mcp-doubleh10",
@@ -2592,7 +2915,7 @@
         "ar": "يتيح لمساعد الذكاء الاصطناعي إنشاء فواتير إلكترونية سعودية متوافقة مع متطلبات ZATCA."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "zid-open-apis-mcp",
@@ -2633,7 +2956,7 @@
         "cursor"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "zid-store-mcp",
@@ -2676,7 +2999,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "acegpt-v2",
@@ -2714,7 +3037,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "algerian-nlp-darija-models",
@@ -2754,7 +3077,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "allam-7b-instruct",
@@ -2791,7 +3114,7 @@
       ],
       "company": "humain",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-triplet-matryoshka-v2",
@@ -2828,7 +3151,44 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "baseer-nakba-htr",
+      "type": "model",
+      "name": "Baseer-Nakba HTR",
+      "summary": {
+        "en": "A 3B vision-language model from Misraj AI that reads Arabic handwriting in old manuscripts. It won 1st place in the NAKBA NLP 2026 handwriting task. Non-commercial licence.",
+        "ar": "نموذج بصري لغوي من Misraj AI له 3 مليارات معلمة، يقرأ الخط العربي في المخطوطات القديمة، وفاز بالمركز الأول في مهمة قراءة الخط اليدوي في NAKBA NLP 2026، وترخيصه لغير الأغراض التجارية."
+      },
+      "url": "https://huggingface.co/Misraj/Baseer__Nakba",
+      "publisher": "Misraj AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/Misraj",
+      "license": "CC-BY-NC-SA-4.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "ocr",
+        "handwriting",
+        "vlm"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "arabic-documents"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "bimedix2",
@@ -2867,7 +3227,45 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "type": "model",
+      "name": "Cohere Transcribe 2",
+      "summary": {
+        "en": "An open 2B speech-to-text model from Cohere for 14 languages, Arabic included. It gives word timestamps, finds the spoken language and can align audio to text.",
+        "ar": "نموذج مفتوح من Cohere لتحويل الكلام إلى نص في 14 لغة منها العربية، له مليارا معلمة، ويحدّد لغة المتحدث وتوقيت كل كلمة، ويطابق الصوت مع النص."
+      },
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publisher": "Cohere",
+      "official": true,
+      "official_evidence": "https://huggingface.co/CohereLabs",
+      "license": "Apache-2.0",
+      "regions": [
+        "GLOBAL"
+      ],
+      "tags": [
+        "asr",
+        "multilingual",
+        "open-weights"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "cohere",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "command-r7b-arabic",
@@ -2906,7 +3304,7 @@
       ],
       "company": "cohere",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "falcon-h1-arabic",
@@ -2943,7 +3341,7 @@
       ],
       "company": "tii",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "fanar-1-9b-instruct",
@@ -2981,7 +3379,124 @@
       ],
       "company": "qcri",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "fanar-2-27b-instruct",
+      "type": "model",
+      "name": "Fanar-2-27B-Instruct",
+      "summary": {
+        "en": "A 27B Arabic-English instruction model from QCRI, part of the Fanar 2.0 release, built on Gemma 3 27B and trained on about 166B more tokens. Open weights.",
+        "ar": "نموذج من QCRI يتبع التعليمات بالعربية والإنجليزية، له 27 مليار معلمة وأوزان مفتوحة، ضمن Fanar 2.0، مبني على Gemma 3 27B ومدرّب على نحو 166 مليار وحدة نصية إضافية."
+      },
+      "url": "https://huggingface.co/QCRI/Fanar-2-27B-Instruct",
+      "publisher": "QCRI (Qatar Computing Research Institute)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/QCRI",
+      "license": "Apache-2.0",
+      "regions": [
+        "QA"
+      ],
+      "tags": [
+        "llm",
+        "open-weights",
+        "gemma"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "chat-assistant",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "qcri",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "fanar-2-diwan",
+      "type": "model",
+      "name": "Fanar-2-Diwan",
+      "summary": {
+        "en": "An Arabic poetry model from QCRI, part of Fanar 2.0. It writes classical poems that follow meter and rhyme rules, and was trained on 118K poems. Open weights.",
+        "ar": "نموذج للشعر العربي من QCRI ضمن Fanar 2.0، بأوزان مفتوحة، تدرّب على 118 ألف قصيدة وينظم الشعر العمودي وفق قواعد الوزن والقافية."
+      },
+      "url": "https://huggingface.co/QCRI/Fanar-2-Diwan",
+      "publisher": "QCRI (Qatar Computing Research Institute)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/QCRI",
+      "license": "Apache-2.0",
+      "regions": [
+        "QA"
+      ],
+      "tags": [
+        "poetry",
+        "llm",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech",
+        "media"
+      ],
+      "tasks": [
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "qcri",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "fanar-2-oryx-ig",
+      "type": "model",
+      "name": "Fanar-2-Oryx-IG",
+      "summary": {
+        "en": "A text-to-image model from QCRI, part of Fanar 2.0. It is tuned to draw Arabic, Islamic and regional scenes that general image models often get wrong. Open weights.",
+        "ar": "نموذج من QCRI لتوليد الصور من النصوص ضمن Fanar 2.0، بأوزان مفتوحة، ضُبط لتصوير مشاهد عربية وإسلامية وأخرى من المنطقة غالبًا ما تخطئ نماذج الصور العامة في تصويرها."
+      },
+      "url": "https://huggingface.co/QCRI/Fanar-2-Oryx-IG",
+      "publisher": "QCRI (Qatar Computing Research Institute)",
+      "official": true,
+      "official_evidence": "https://huggingface.co/QCRI",
+      "license": "Apache-2.0",
+      "regions": [
+        "QA"
+      ],
+      "tags": [
+        "image-generation",
+        "culture",
+        "open-weights"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech",
+        "media"
+      ],
+      "tasks": [
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "qcri",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "jais",
@@ -3019,7 +3534,7 @@
       ],
       "company": "mbzuai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "karnak",
@@ -3058,7 +3573,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "labess-7b-chat",
@@ -3097,7 +3612,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "lidstral-arabic",
@@ -3135,7 +3650,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "med42",
@@ -3173,7 +3688,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "namaa-egyptian-tts",
@@ -3212,7 +3727,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "silma-9b-instruct",
@@ -3250,7 +3765,7 @@
       ],
       "company": "silma-ai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "silma-embedding-matryoshka",
@@ -3288,7 +3803,45 @@
       ],
       "company": "silma-ai",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "silma-tts",
+      "type": "model",
+      "name": "SILMA TTS",
+      "summary": {
+        "en": "An open 150M-parameter text-to-speech model for Arabic and English from SILMA AI. It can clone a voice from under 8 seconds of audio and allows commercial use.",
+        "ar": "نموذج مفتوح من SILMA AI لتحويل النص إلى كلام بالعربية والإنجليزية، له 150 مليون معلمة، ويستنسخ الصوت من تسجيل أقصر من 8 ثوانٍ، ويُسمح باستخدامه تجاريًا."
+      },
+      "url": "https://huggingface.co/silma-ai/silma-tts",
+      "publisher": "SILMA AI",
+      "official": true,
+      "official_evidence": "https://huggingface.co/silma-ai",
+      "license": "Apache-2.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "tts",
+        "voice-cloning",
+        "open-weights"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "speech"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "company": "silma-ai",
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "telecomgpt-r1",
@@ -3326,7 +3879,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "voxtral-mini-realtime-arabic",
@@ -3366,7 +3919,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "alfanous",
@@ -3405,7 +3958,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "ar-php",
@@ -3443,7 +3996,85 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "arabert",
+      "type": "package",
+      "name": "AraBERT",
+      "summary": {
+        "en": "A Python package and code for AraBERT, AraGPT2 and AraELECTRA, early Arabic language models from the American University of Beirut, with text pre-processing.",
+        "ar": "حزمة Python وشيفرة برمجية لنماذج AraBERT وAraGPT2 وAraELECTRA، وهي من أوائل نماذج اللغة العربية التي طوّرتها الجامعة الأمريكية في بيروت، وتشمل أدوات للمعالجة المسبقة للنصوص."
+      },
+      "url": "https://github.com/aub-mind/arabert",
+      "repo": "aub-mind/arabert",
+      "publisher": "AUB MIND Lab",
+      "official": false,
+      "regions": [
+        "LB",
+        "MENA"
+      ],
+      "tags": [
+        "bert",
+        "gpt2",
+        "electra",
+        "building-block"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text",
+        "train-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "arabicfmt",
+      "type": "package",
+      "name": "arabicfmt",
+      "summary": {
+        "en": "A JavaScript and TypeScript library with no dependencies for Arabic formatting: currency for 22 Arab countries, Hijri dates, number words, plurals and right-to-left text.",
+        "ar": "مكتبة JavaScript وTypeScript تعمل دون مكتبات إضافية، وتدعم تنسيق عملات 22 دولة عربية والتواريخ الهجرية وتفقيط الأعداد وصيغ الجمع واتجاه النص من اليمين إلى اليسار."
+      },
+      "url": "https://github.com/cc1a2b/arabicfmt",
+      "repo": "cc1a2b/arabicfmt",
+      "publisher": "cc1a2b",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "hijri",
+        "currency",
+        "building-block"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "rtl-interfaces",
+        "analyze-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "camel-tools",
@@ -3484,7 +4115,7 @@
       ],
       "company": "camel-lab",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "catt",
@@ -3524,7 +4155,7 @@
       ],
       "company": "abjad",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "charabia",
@@ -3562,7 +4193,7 @@
       ],
       "company": "meilisearch",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "farasapy",
@@ -3599,7 +4230,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "garabic",
@@ -3636,7 +4267,46 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "hijridate",
+      "type": "package",
+      "name": "HijriDate",
+      "summary": {
+        "en": "A Python package that converts dates between Hijri and Gregorian using the Umm al-Qura calendar, with official sources. It was called hijri-converter before.",
+        "ar": "حزمة Python للتحويل بين التاريخين الهجري والميلادي وفق تقويم أم القرى، تعتمد على مصادر رسمية، وكان اسمها سابقًا hijri-converter."
+      },
+      "url": "https://github.com/dralshehri/hijridate",
+      "repo": "dralshehri/hijridate",
+      "publisher": "dralshehri",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA",
+        "MENA"
+      ],
+      "tags": [
+        "hijri",
+        "calendar",
+        "python",
+        "building-block"
+      ],
+      "audience": [
+        "developer"
+      ],
+      "industries": [
+        "islamic",
+        "general"
+      ],
+      "tasks": [
+        "islamic-references"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "klaam",
@@ -3675,7 +4345,7 @@
       ],
       "company": "arbml",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "libtashkeel",
@@ -3713,7 +4383,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "maha",
@@ -3750,7 +4420,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "mishkal",
@@ -3787,7 +4457,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "pyarabic",
@@ -3823,7 +4493,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-reshaper",
@@ -3861,7 +4531,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "python-bidi",
@@ -3899,7 +4569,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "qalsadi",
@@ -3936,7 +4606,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "rtlcss",
@@ -3972,7 +4642,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "storybook-addon-rtl",
@@ -4008,7 +4678,7 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "tailwindcss-rtl",
@@ -4045,7 +4715,46 @@
         "code"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "tashaphyne",
+      "type": "package",
+      "name": "Tashaphyne",
+      "summary": {
+        "en": "A Python light stemmer for Arabic. It strips prefixes and suffixes and returns the possible stems and roots of a word, with custom affix lists.",
+        "ar": "أداة Python للتجذيع الخفيف للكلمات العربية، تزيل السوابق واللواحق وتعرض الجذوع والجذور المحتملة للكلمة، وتتيح تخصيص قوائم السوابق واللواحق."
+      },
+      "url": "https://github.com/linuxscout/tashaphyne",
+      "repo": "linuxscout/tashaphyne",
+      "publisher": "linuxscout",
+      "official": false,
+      "license": "GPL-3.0",
+      "regions": [
+        "MENA"
+      ],
+      "tags": [
+        "stemmer",
+        "nlp",
+        "python",
+        "building-block"
+      ],
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "industries": [
+        "language-tech"
+      ],
+      "tasks": [
+        "analyze-arabic-text",
+        "search-arabic-text"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "zatca-toolkit",
@@ -4086,7 +4795,7 @@
         "any-mcp-client"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-docx-pptx-skills",
@@ -4125,7 +4834,7 @@
         "claude"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-ready",
@@ -4167,7 +4876,7 @@
         "ar": "يساعد Claude على إنشاء ملفات وصفحات ويب ورسوم بيانية بالعربية، بحروف متصلة وتنسيق من اليمين إلى اليسار."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "salla-partners-agent-kit",
@@ -4206,7 +4915,7 @@
       ],
       "company": "salla",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arab-agent-skills",
@@ -4251,7 +4960,52 @@
         "cursor"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "hosam382-arabic-claude-skills",
+      "type": "skill",
+      "name": "Arabic Claude Skills (hosam382)",
+      "summary": {
+        "en": "Four Claude Code skills in Arabic: right-to-left web pages, Arabic writing review, Saudi school reports and Hijri dates (Umm al-Qura) in JavaScript and Python.",
+        "ar": "4 مهارات بالعربية لـClaude Code لإنشاء صفحات ويب من اليمين إلى اليسار، ومراجعة النصوص العربية، وإعداد تقارير المدارس السعودية، والتعامل مع تقويم أم القرى الهجري في JavaScript وPython."
+      },
+      "summary_plain": {
+        "en": "Teaches Claude to build Arabic web pages, check Arabic writing and write Saudi school reports.",
+        "ar": "تعلّم Claude إنشاء صفحات ويب عربية ومراجعة النصوص العربية وكتابة تقارير المدارس السعودية."
+      },
+      "url": "https://github.com/hosam382/arabic-claude-skills",
+      "repo": "hosam382/arabic-claude-skills",
+      "publisher": "hosam382",
+      "official": false,
+      "license": "MIT",
+      "regions": [
+        "SA",
+        "MENA"
+      ],
+      "tags": [
+        "rtl",
+        "hijri",
+        "education",
+        "writing"
+      ],
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "industries": [
+        "education",
+        "language-tech"
+      ],
+      "tasks": [
+        "rtl-interfaces",
+        "write-arabic-content"
+      ],
+      "works_with": [
+        "claude"
+      ],
+      "added": "2026-12-13",
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-advertising-skill",
@@ -4292,7 +5046,7 @@
         "claude"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-video-subtitles-skill",
@@ -4334,7 +5088,7 @@
         "cursor"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "arabic-copywriting-clarity",
@@ -4376,7 +5130,7 @@
         "cursor"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "claude-arabic-docs",
@@ -4417,7 +5171,7 @@
         "ar": "يصحّح اتجاه النص في ملفات Word وPDF العربية التي ينشئها Claude، ليظهر من اليمين إلى اليسار."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "claude-arabic-writing",
@@ -4459,7 +5213,7 @@
         "ar": "يساعد Claude على الكتابة والترجمة بعربية طبيعية وسليمة، بالفصحى أو بلهجة محلية."
       },
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "karem-arabic-presentation",
@@ -4499,7 +5253,7 @@
         "claude"
       ],
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "zid-agent-skill",
@@ -4537,7 +5291,7 @@
       ],
       "company": "zid",
       "added": "2026-12-10",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     }
   ],
   "companies": [

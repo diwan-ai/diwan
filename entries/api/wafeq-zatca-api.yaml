@@ -7,10 +7,10 @@ summary:
 summary_plain:
   en: "A service that sends your invoices to ZATCA so they meet Saudi e-invoicing rules."
   ar: "خدمة ترسل فواتيرك إلى هيئة الزكاة والضريبة والجمارك لتستوفي متطلبات الفوترة الإلكترونية في السعودية."
-url: https://docs.wafeq.com/zatca
+url: https://docs.wafeq.com/zatca/report-a-simplified-invoice-to-zatca
 publisher: "Wafeq"
 official: true
-official_evidence: https://docs.wafeq.com/zatca
+official_evidence: https://docs.wafeq.com/zatca/report-a-simplified-invoice-to-zatca
 company: wafeq
 regions: [SA]
 tags: [zatca, e-invoicing, vat]
@@ -19,4 +19,4 @@ industries: [business-software]
 tasks: [e-invoicing]
 works_with: [code]
 added: 2026-12-10
-last_checked: 2026-12-10
+last_checked: 2026-12-13
