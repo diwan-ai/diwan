@@ -1,0 +1,23 @@
+id: sahmk-mcp
+type: mcp-server
+name: "SAHMK MCP"
+summary:
+  en: "The official MCP server from SAHMK for Saudi stock data: TASI and Nomu quotes, company data and your portfolios, in 24 tools. Hosted, or install with pip."
+  ar: "خادم MCP الرسمي من SAHMK لبيانات الأسهم السعودية، يوفّر 24 أداة لعرض أسعار الأسهم في تاسي ونمو وبيانات الشركات ومحافظك، ويتاح خادمًا مستضافًا أو للتثبيت عبر pip."
+summary_plain:
+  en: "Lets your AI assistant answer questions about Saudi stocks and your portfolio."
+  ar: "يتيح لمساعدك الذكي الإجابة عن أسئلتك حول الأسهم السعودية ومحفظتك الاستثمارية."
+url: https://github.com/sahmk-sa/sahmk-mcp
+repo: sahmk-sa/sahmk-mcp
+publisher: "SAHMK"
+official: true
+official_evidence: https://sahmk.sa/developers
+license: MIT
+regions: [SA]
+tags: [stocks, tadawul, remote-mcp]
+audience: [business, developer]
+industries: [general]
+tasks: [find-resources]
+works_with: [any-mcp-client, claude, chatgpt, cursor]
+added: 2026-12-13
+last_checked: 2026-12-13

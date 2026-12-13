@@ -1,0 +1,19 @@
+id: arabicfmt
+type: package
+name: "arabicfmt"
+summary:
+  en: "A JavaScript and TypeScript library with no dependencies for Arabic formatting: currency for 22 Arab countries, Hijri dates, number words, plurals and right-to-left text."
+  ar: "مكتبة JavaScript وTypeScript تعمل دون مكتبات إضافية، وتدعم تنسيق عملات 22 دولة عربية والتواريخ الهجرية وتفقيط الأعداد وصيغ الجمع واتجاه النص من اليمين إلى اليسار."
+url: https://github.com/cc1a2b/arabicfmt
+repo: cc1a2b/arabicfmt
+publisher: "cc1a2b"
+official: false
+license: MIT
+regions: [MENA]
+tags: [javascript, typescript, hijri, currency, building-block]
+audience: [developer]
+industries: [language-tech]
+tasks: [rtl-interfaces, analyze-arabic-text]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

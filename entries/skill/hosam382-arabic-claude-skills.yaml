@@ -1,0 +1,22 @@
+id: hosam382-arabic-claude-skills
+type: skill
+name: "Arabic Claude Skills (hosam382)"
+summary:
+  en: "Four Claude Code skills in Arabic: right-to-left web pages, Arabic writing review, Saudi school reports and Hijri dates (Umm al-Qura) in JavaScript and Python."
+  ar: "4 مهارات بالعربية لـClaude Code لإنشاء صفحات ويب من اليمين إلى اليسار، ومراجعة النصوص العربية، وإعداد تقارير المدارس السعودية، والتعامل مع تقويم أم القرى الهجري في JavaScript وPython."
+summary_plain:
+  en: "Teaches Claude to build Arabic web pages, check Arabic writing and write Saudi school reports."
+  ar: "تعلّم Claude إنشاء صفحات ويب عربية ومراجعة النصوص العربية وكتابة تقارير المدارس السعودية."
+url: https://github.com/hosam382/arabic-claude-skills
+repo: hosam382/arabic-claude-skills
+publisher: "hosam382"
+official: false
+license: MIT
+regions: [SA, MENA]
+tags: [rtl, hijri, education, writing]
+audience: [business, developer]
+industries: [education, language-tech]
+tasks: [rtl-interfaces, write-arabic-content]
+works_with: [claude]
+added: 2026-12-13
+last_checked: 2026-12-13

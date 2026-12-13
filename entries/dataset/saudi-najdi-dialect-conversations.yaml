@@ -1,0 +1,18 @@
+id: saudi-najdi-dialect-conversations
+type: dataset
+name: "Saudi Najdi Dialect Conversations"
+summary:
+  en: "A community dataset of 3,545 multi-turn chats in the Najdi dialect of central Saudi Arabia, in 18 topics, made for fine-tuning Arabic language models."
+  ar: "مجموعة بيانات مجتمعية تضم 3,545 محادثة متعددة الجولات باللهجة النجدية في وسط السعودية، تغطي 18 موضوعًا وأُعدّت لضبط نماذج اللغة العربية."
+url: https://huggingface.co/datasets/HeshamHaroon/saudi-dialect-conversations
+publisher: "HeshamHaroon"
+official: false
+license: Apache-2.0
+regions: [SA]
+tags: [dialect, najdi, sft]
+audience: [researcher]
+industries: [language-tech]
+tasks: [train-models]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

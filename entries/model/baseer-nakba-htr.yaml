@@ -1,0 +1,19 @@
+id: baseer-nakba-htr
+type: model
+name: "Baseer-Nakba HTR"
+summary:
+  en: "A 3B vision-language model from Misraj AI that reads Arabic handwriting in old manuscripts. It won 1st place in the NAKBA NLP 2026 handwriting task. Non-commercial licence."
+  ar: "نموذج بصري لغوي من Misraj AI له 3 مليارات معلمة، يقرأ الخط العربي في المخطوطات القديمة، وفاز بالمركز الأول في مهمة قراءة الخط اليدوي في NAKBA NLP 2026، وترخيصه لغير الأغراض التجارية."
+url: https://huggingface.co/Misraj/Baseer__Nakba
+publisher: "Misraj AI"
+official: true
+official_evidence: https://huggingface.co/Misraj
+license: CC-BY-NC-SA-4.0
+regions: [MENA]
+tags: [ocr, handwriting, vlm]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [arabic-documents]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

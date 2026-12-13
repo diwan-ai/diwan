@@ -1,0 +1,22 @@
+id: arabicfmt-mcp
+type: mcp-server
+name: "arabicfmt MCP"
+summary:
+  en: "A community MCP server on npm for Arabic formatting: Arab currencies, Hijri dates, numbers to words (tafqit), right-to-left text and checks."
+  ar: "خادم MCP مجتمعي على npm لتنسيق العملات العربية والتواريخ الهجرية وتفقيط الأعداد وضبط اتجاه النص من اليمين إلى اليسار والتحقق من صحة التنسيق."
+summary_plain:
+  en: "Lets your AI assistant write Arab currencies, Hijri dates and numbers in words correctly."
+  ar: "يتيح لمساعدك الذكي كتابة العملات العربية والتواريخ الهجرية وتفقيط الأعداد بصورة صحيحة."
+url: https://github.com/cc1a2b/arabicfmt/tree/main/mcp
+repo: cc1a2b/arabicfmt
+publisher: "cc1a2b"
+official: false
+license: MIT
+regions: [MENA]
+tags: [formatting, hijri, currency, npm]
+audience: [business, developer]
+industries: [language-tech]
+tasks: [write-arabic-content, analyze-arabic-text]
+works_with: [any-mcp-client, claude, cursor]
+added: 2026-12-13
+last_checked: 2026-12-13

@@ -1,0 +1,18 @@
+id: arabert
+type: package
+name: "AraBERT"
+summary:
+  en: "A Python package and code for AraBERT, AraGPT2 and AraELECTRA, early Arabic language models from the American University of Beirut, with text pre-processing."
+  ar: "حزمة Python وشيفرة برمجية لنماذج AraBERT وAraGPT2 وAraELECTRA، وهي من أوائل نماذج اللغة العربية التي طوّرتها الجامعة الأمريكية في بيروت، وتشمل أدوات للمعالجة المسبقة للنصوص."
+url: https://github.com/aub-mind/arabert
+repo: aub-mind/arabert
+publisher: "AUB MIND Lab"
+official: false
+regions: [LB, MENA]
+tags: [bert, gpt2, electra, building-block]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [analyze-arabic-text, train-models]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

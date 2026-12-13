@@ -1,0 +1,20 @@
+id: silma-tts
+type: model
+name: "SILMA TTS"
+summary:
+  en: "An open 150M-parameter text-to-speech model for Arabic and English from SILMA AI. It can clone a voice from under 8 seconds of audio and allows commercial use."
+  ar: "نموذج مفتوح من SILMA AI لتحويل النص إلى كلام بالعربية والإنجليزية، له 150 مليون معلمة، ويستنسخ الصوت من تسجيل أقصر من 8 ثوانٍ، ويُسمح باستخدامه تجاريًا."
+url: https://huggingface.co/silma-ai/silma-tts
+publisher: "SILMA AI"
+official: true
+official_evidence: https://huggingface.co/silma-ai
+license: Apache-2.0
+regions: [MENA]
+tags: [tts, voice-cloning, open-weights]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [speech]
+works_with: [code]
+company: silma-ai
+added: 2026-12-13
+last_checked: 2026-12-13

@@ -1,0 +1,19 @@
+id: lc-eval
+type: benchmark
+name: "LC-Eval"
+summary:
+  en: "A long-context test from HUMAIN for LLMs in Arabic and English. It has real-world tasks with contexts from 4K to over 128K tokens."
+  ar: "اختبار من HUMAIN لقياس قدرة النماذج اللغوية الكبيرة على التعامل مع السياقات الطويلة بالعربية والإنجليزية، ويضم مهام واقعية تتراوح سياقاتها بين 4 آلاف وأكثر من 128 ألف وحدة نصية."
+url: https://huggingface.co/datasets/humain-ai/LC-Eval
+publisher: "HUMAIN"
+official: true
+official_evidence: https://huggingface.co/humain-ai
+regions: [SA]
+tags: [long-context, evaluation, bilingual]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+works_with: [code]
+company: humain
+added: 2026-12-13
+last_checked: 2026-12-13

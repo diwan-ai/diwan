@@ -1,0 +1,19 @@
+id: tashaphyne
+type: package
+name: "Tashaphyne"
+summary:
+  en: "A Python light stemmer for Arabic. It strips prefixes and suffixes and returns the possible stems and roots of a word, with custom affix lists."
+  ar: "أداة Python للتجذيع الخفيف للكلمات العربية، تزيل السوابق واللواحق وتعرض الجذوع والجذور المحتملة للكلمة، وتتيح تخصيص قوائم السوابق واللواحق."
+url: https://github.com/linuxscout/tashaphyne
+repo: linuxscout/tashaphyne
+publisher: "linuxscout"
+official: false
+license: GPL-3.0
+regions: [MENA]
+tags: [stemmer, nlp, python, building-block]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [analyze-arabic-text, search-arabic-text]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

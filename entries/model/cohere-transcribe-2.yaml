@@ -1,0 +1,20 @@
+id: cohere-transcribe-2
+type: model
+name: "Cohere Transcribe 2"
+summary:
+  en: "An open 2B speech-to-text model from Cohere for 14 languages, Arabic included. It gives word timestamps, finds the spoken language and can align audio to text."
+  ar: "نموذج مفتوح من Cohere لتحويل الكلام إلى نص في 14 لغة منها العربية، له مليارا معلمة، ويحدّد لغة المتحدث وتوقيت كل كلمة، ويطابق الصوت مع النص."
+url: https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+publisher: "Cohere"
+official: true
+official_evidence: https://huggingface.co/CohereLabs
+license: Apache-2.0
+regions: [GLOBAL]
+tags: [asr, multilingual, open-weights]
+audience: [developer, researcher]
+industries: [language-tech]
+tasks: [speech]
+works_with: [code]
+company: cohere
+added: 2026-12-13
+last_checked: 2026-12-13

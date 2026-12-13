@@ -1,0 +1,18 @@
+id: arabic-function-calling
+type: dataset
+name: "Arabic Function Calling"
+summary:
+  en: "A community dataset of about 50,800 Arabic examples for teaching and testing tool use (function calling). It covers 5 dialects and 8 areas such as banking and government services."
+  ar: "مجموعة بيانات مجتمعية تضم نحو 50,800 مثال بالعربية لتدريب النماذج على استخدام الأدوات عبر استدعاء الدوال واختبارها، وتشمل 5 لهجات و8 مجالات منها الخدمات المصرفية والحكومية."
+url: https://huggingface.co/datasets/HeshamHaroon/Arabic_Function_Calling
+publisher: "HeshamHaroon"
+official: false
+license: Apache-2.0
+regions: [MENA]
+tags: [function-calling, tool-use, agents, dialects]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [train-models, evaluate-models]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

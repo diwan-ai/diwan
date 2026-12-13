@@ -1,0 +1,19 @@
+id: alyah-emirati-benchmark
+type: benchmark
+name: "Alyah: Emirati dialect benchmark"
+summary:
+  en: "A hand-made test from TII with 1,173 multiple-choice questions. It checks how well Arabic LLMs know the Emirati dialect, culture and social norms."
+  ar: "اختبار أعدّه فريق TII يدويًا، يضم 1,173 سؤالًا من نوع الاختيار من متعدد لقياس معرفة النماذج اللغوية الكبيرة بالعربية باللهجة الإماراتية وثقافة الإمارات وأعرافها الاجتماعية."
+url: https://huggingface.co/datasets/tiiuae/alyah-emirati-benchmark
+publisher: "TII (Technology Innovation Institute)"
+official: true
+official_evidence: https://huggingface.co/tiiuae
+regions: [AE]
+tags: [dialect, emirati, evaluation]
+audience: [researcher]
+industries: [language-tech]
+tasks: [evaluate-models]
+works_with: [code]
+company: tii
+added: 2026-12-13
+last_checked: 2026-12-13

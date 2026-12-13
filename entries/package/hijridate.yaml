@@ -1,0 +1,19 @@
+id: hijridate
+type: package
+name: "HijriDate"
+summary:
+  en: "A Python package that converts dates between Hijri and Gregorian using the Umm al-Qura calendar, with official sources. It was called hijri-converter before."
+  ar: "حزمة Python للتحويل بين التاريخين الهجري والميلادي وفق تقويم أم القرى، تعتمد على مصادر رسمية، وكان اسمها سابقًا hijri-converter."
+url: https://github.com/dralshehri/hijridate
+repo: dralshehri/hijridate
+publisher: "dralshehri"
+official: false
+license: MIT
+regions: [SA, MENA]
+tags: [hijri, calendar, python, building-block]
+audience: [developer]
+industries: [islamic, general]
+tasks: [islamic-references]
+works_with: [code]
+added: 2026-12-13
+last_checked: 2026-12-13

@@ -1,0 +1,23 @@
+id: globalquran-mcp
+type: mcp-server
+name: "Global Quran MCP"
+summary:
+  en: "The official MCP server of globalquran.com: Quran text, about 95 translations, tafsir and recitation audio. Free, read-only and needs no sign-in."
+  ar: "خادم MCP الرسمي لموقع globalquran.com، يوفّر نص القرآن الكريم ونحو 95 ترجمة لمعانيه والتفسير وتلاوات صوتية، وهو مجاني للقراءة فقط ولا يتطلب تسجيل الدخول."
+summary_plain:
+  en: "Lets your AI assistant read the Quran in many translations and play recitations."
+  ar: "يتيح لمساعدك الذكي قراءة ترجمات معاني القرآن الكريم بلغات عديدة وتشغيل التلاوات."
+url: https://docs.globalquran.com/mcp
+repo: GlobalQuran/globalquran-mcp
+publisher: "Global Quran"
+official: true
+official_evidence: https://docs.globalquran.com/mcp
+license: Apache-2.0
+regions: [MENA]
+tags: [quran, tafsir, remote-mcp]
+audience: [business, developer]
+industries: [islamic]
+tasks: [islamic-references, search-arabic-text]
+works_with: [any-mcp-client, claude, chatgpt, cursor]
+added: 2026-12-13
+last_checked: 2026-12-13

@@ -1,0 +1,20 @@
+id: fanar-2-27b-instruct
+type: model
+name: "Fanar-2-27B-Instruct"
+summary:
+  en: "A 27B Arabic-English instruction model from QCRI, part of the Fanar 2.0 release, built on Gemma 3 27B and trained on about 166B more tokens. Open weights."
+  ar: "نموذج من QCRI يتبع التعليمات بالعربية والإنجليزية، له 27 مليار معلمة وأوزان مفتوحة، ضمن Fanar 2.0، مبني على Gemma 3 27B ومدرّب على نحو 166 مليار وحدة نصية إضافية."
+url: https://huggingface.co/QCRI/Fanar-2-27B-Instruct
+publisher: "QCRI (Qatar Computing Research Institute)"
+official: true
+official_evidence: https://huggingface.co/QCRI
+license: Apache-2.0
+regions: [QA]
+tags: [llm, open-weights, gemma]
+audience: [researcher, developer]
+industries: [language-tech]
+tasks: [chat-assistant, write-arabic-content]
+works_with: [code]
+company: qcri
+added: 2026-12-13
+last_checked: 2026-12-13

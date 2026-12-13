@@ -1,0 +1,20 @@
+id: fanar-2-oryx-ig
+type: model
+name: "Fanar-2-Oryx-IG"
+summary:
+  en: "A text-to-image model from QCRI, part of Fanar 2.0. It is tuned to draw Arabic, Islamic and regional scenes that general image models often get wrong. Open weights."
+  ar: "نموذج من QCRI لتوليد الصور من النصوص ضمن Fanar 2.0، بأوزان مفتوحة، ضُبط لتصوير مشاهد عربية وإسلامية وأخرى من المنطقة غالبًا ما تخطئ نماذج الصور العامة في تصويرها."
+url: https://huggingface.co/QCRI/Fanar-2-Oryx-IG
+publisher: "QCRI (Qatar Computing Research Institute)"
+official: true
+official_evidence: https://huggingface.co/QCRI
+license: Apache-2.0
+regions: [QA]
+tags: [image-generation, culture, open-weights]
+audience: [researcher, developer]
+industries: [language-tech, media]
+tasks: [write-arabic-content]
+works_with: [code]
+company: qcri
+added: 2026-12-13
+last_checked: 2026-12-13

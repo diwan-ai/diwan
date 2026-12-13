@@ -1,0 +1,20 @@
+id: fanar-2-diwan
+type: model
+name: "Fanar-2-Diwan"
+summary:
+  en: "An Arabic poetry model from QCRI, part of Fanar 2.0. It writes classical poems that follow meter and rhyme rules, and was trained on 118K poems. Open weights."
+  ar: "نموذج للشعر العربي من QCRI ضمن Fanar 2.0، بأوزان مفتوحة، تدرّب على 118 ألف قصيدة وينظم الشعر العمودي وفق قواعد الوزن والقافية."
+url: https://huggingface.co/QCRI/Fanar-2-Diwan
+publisher: "QCRI (Qatar Computing Research Institute)"
+official: true
+official_evidence: https://huggingface.co/QCRI
+license: Apache-2.0
+regions: [QA]
+tags: [poetry, llm, open-weights]
+audience: [researcher, developer]
+industries: [language-tech, media]
+tasks: [write-arabic-content]
+works_with: [code]
+company: qcri
+added: 2026-12-13
+last_checked: 2026-12-13

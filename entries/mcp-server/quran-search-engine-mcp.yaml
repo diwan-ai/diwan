@@ -1,0 +1,22 @@
+id: quran-search-engine-mcp
+type: mcp-server
+name: "Quran Search Engine MCP"
+summary:
+  en: "A community MCP server for exact Quran text: search, surah and verse navigation, lemmas, roots and morphology in 8 tools. Hosted and free, or on npm."
+  ar: "خادم MCP مجتمعي يوفّر 8 أدوات للبحث في نص القرآن الكريم بدقة، والتنقل بين السور والآيات، واستعراض الصيغ المعجمية والجذور والتحليل الصرفي، ويتاح مستضافًا مجانًا أو عبر npm."
+summary_plain:
+  en: "Lets your AI assistant quote the Quran word for word, so it does not guess verses."
+  ar: "يتيح لمساعدك الذكي نقل الآيات بنصّها من القرآن الكريم دون تخمين."
+url: https://github.com/adelpro/quran-search-engine-mcp
+repo: adelpro/quran-search-engine-mcp
+publisher: "adelpro"
+official: false
+license: MIT
+regions: [MENA]
+tags: [quran, morphology, remote-mcp]
+audience: [business, developer]
+industries: [islamic]
+tasks: [islamic-references, search-arabic-text]
+works_with: [any-mcp-client]
+added: 2026-12-13
+last_checked: 2026-12-13
