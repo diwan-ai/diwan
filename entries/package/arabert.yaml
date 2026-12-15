@@ -7,7 +7,8 @@ summary:
 url: https://github.com/aub-mind/arabert
 repo: aub-mind/arabert
 publisher: "AUB MIND Lab"
-official: false
+official: true
+official_evidence: https://github.com/aub-mind/arabert
 regions: [LB, MENA]
 tags: [bert, gpt2, electra, building-block]
 audience: [researcher, developer]
@@ -15,4 +16,4 @@ industries: [language-tech]
 tasks: [analyze-arabic-text, train-models]
 works_with: [code]
 added: 2026-12-13
-last_checked: 2026-12-13
+last_checked: 2026-12-15
