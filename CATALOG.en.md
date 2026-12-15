@@ -73,7 +73,7 @@
 |---|---|---|---|---|
 | [Alfanous](https://github.com/Alfanous-team/alfanous) | A Python search engine and API for simple and advanced Arabic search in the Quran text, published on PyPI as alfanous3. | Alfanous team | Community | MENA |
 | [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) | A PHP library for Arabic web apps: search, transliteration, number and date formatting, glyph joining and sentiment. | Khaled Al-Sham'aa | Community | MENA |
-| [AraBERT](https://github.com/aub-mind/arabert) | A Python package and code for AraBERT, AraGPT2 and AraELECTRA, early Arabic language models from the American University of Beirut, with text pre-processing. | AUB MIND Lab | Community | LB, MENA |
+| [AraBERT](https://github.com/aub-mind/arabert) | A Python package and code for AraBERT, AraGPT2 and AraELECTRA, early Arabic language models from the American University of Beirut, with text pre-processing. | AUB MIND Lab | ✅ Official | LB, MENA |
 | [arabicfmt](https://github.com/cc1a2b/arabicfmt) | A JavaScript and TypeScript library with no dependencies for Arabic formatting: currency for 22 Arab countries, Hijri dates, number words, plurals and right-to-left text. | cc1a2b | Community | MENA |
 | [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | A Python suite for Arabic NLP: morphology, dialect identification, named entities and more. | CAMeL Lab, NYU Abu Dhabi | ✅ Official | AE, MENA |
 | [CATT (catt-tashkeel)](https://github.com/abjadai/catt) | Official code and pip package for CATT, transformer models that add diacritics (tashkeel) to Arabic text. | Abjad | ✅ Official | SA, MENA |
@@ -141,7 +141,7 @@
 | [Quran MCP (quran.ai)](https://github.com/quran/quran-mcp) | Quran.com's official MCP server: Quran text in several qira'at, 50+ translations, tafsir, search and word morphology. | Quran.com (Quran Foundation) | ✅ Official | MENA |
 | [Quran Search Engine MCP](https://github.com/adelpro/quran-search-engine-mcp) | A community MCP server for exact Quran text: search, surah and verse navigation, lemmas, roots and morphology in 8 tools. Hosted and free, or on npm. | adelpro | Community | MENA |
 | [RTL PDF Arabic PDF MCP](https://rtlpdf.com) | Remote MCP server of RTL PDF: lays out Arabic, Urdu and Persian text as a correctly shaped right-to-left PDF and checks the text first. | RTL PDF | ✅ Official | MENA |
-| [SAHMK MCP](https://github.com/sahmk-sa/sahmk-mcp) | The official MCP server from SAHMK for Saudi stock data: TASI and Nomu quotes, company data and your portfolios, in 24 tools. Hosted, or install with pip. | SAHMK | ✅ Official | SA |
+| [SAHMK MCP](https://github.com/sahmk-sa/sahmk-mcp) | SAHMK's official MCP server reads Saudi market data and updates portfolio records without placing trades. Hosted sign-in or a local API key is required; access varies by plan. | SAHMK | ✅ Official | SA |
 | [Salla Merchant MCP](https://salla.com/en/tools/ai-prompts/connect-ai) | Salla's official remote MCP server for merchants: read orders, sales and stock, and update products and prices, with OAuth sign-in. | Salla | ✅ Official | SA |
 | [Salla Partners MCP](https://github.com/SallaApp/salla-partners-agent-kit/blob/master/docs/getting-started.md) | Salla's official remote MCP server for app partners: create, configure, hook and publish Salla apps, with OAuth sign-in. | Salla | ✅ Official | SA |
 | [Saudi Open Data MCP](https://github.com/raheb77/saudi-open-data-mcp) | A community MCP server that gives AI agents access to curated Saudi official open data. | raheb77 | Community | SA |
