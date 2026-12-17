@@ -7055,6 +7055,26 @@
     ],
     "news": [
       {
+        "id": "mcp-ai-quran-mcp-1-1-94",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "quran.ai MCP server 1.1.94 in the MCP Registry"
+        },
+        "date": "2026-12-17",
+        "company": "quran-foundation",
+        "entry": "quran-mcp",
+        "version": "1.1.94",
+        "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions",
+        "summary": {
+          "ar": "",
+          "en": "Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com"
+        },
+        "origin": "robot",
+        "source": "mcp-registry-official",
+        "checked": "2026-12-17"
+      },
+      {
         "id": "gh-qcri-codebadger-v0-10-0-beta",
         "kind": "release",
         "title": {
