@@ -1,0 +1,20 @@
+id: ai-arabic-tools
+type: list
+name: "دليل أدوات الذكاء الاصطناعي"
+summary:
+ en: "A free Arabic directory of 1,512 AI tools: 805 run in the browser with no upload or account, and 580 external tools in 28 fields."
+ ar: "دليل عربي مجاني لـ1,512 أداة ذكاء اصطناعي: 805 منها تعمل داخل المتصفح بلا رفع ولا حساب، و580 أداة خارجية في 28 مجالًا."
+url: https://ai-arabic-tools.pages.dev/
+publisher: "Osama El-Awney"
+official: true
+official_evidence: https://ai-arabic-tools.pages.dev/
+regions: [MENA, EG]
+tags: [tools, directory, arabic, free]
+audience: [business, developer]
+industries: [general, language-tech]
+tasks: [find-resources]
+summary_plain:
+ en: "Find free AI tools in Arabic, and use most of them in your browser without an account."
+ ar: "اعثر على أدوات ذكاء اصطناعي مجانية بالعربية، وأكثرها يعمل داخل المتصفح دون حساب."
+added: 2026-12-12
+last_checked: 2026-12-12
