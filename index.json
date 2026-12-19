@@ -7058,7 +7058,7 @@
         "id": "mcp-ai-quran-mcp-1-1-94",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "خادم MCP من quran.ai بإصدار 1.1.94 في سجلّ MCP",
           "en": "quran.ai MCP server 1.1.94 in the MCP Registry"
         },
         "date": "2026-12-17",
@@ -7067,12 +7067,13 @@
         "version": "1.1.94",
         "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions",
         "summary": {
-          "ar": "",
+          "ar": "خادم MCP رسمي من quran.com يتيح قراءة القرآن الكريم وترجمة معانيه وتفسيره وإعرابه، ويوفر قارئًا تفاعليًا بالذكاء الاصطناعي",
           "en": "Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com"
         },
         "origin": "robot",
         "source": "mcp-registry-official",
-        "checked": "2026-12-17"
+        "checked": "2026-12-17",
+        "ar_machine": true
       },
       {
         "id": "gh-qcri-codebadger-v0-10-0-beta",
@@ -7097,7 +7098,7 @@
         "id": "gh-mahdi-salmanzade-mcp-dubai-v0-5-0",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "MCP-Dubai 0.5.0 – تصحيح بيانات دبي وتحديث إرشادات ممارسة الأعمال في الإمارات",
           "en": "MCP-Dubai 0.5.0 - Dubai data fixes and updated UAE business guidance"
         },
         "date": "2026-12-12",
@@ -7105,12 +7106,13 @@
         "version": "v0.5.0",
         "url": "https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.5.0",
         "summary": {
-          "ar": "",
+          "ar": "يضم إصدار MCP-Dubai 0.5.0 تحديثات نوفمبر وديسمبر لـ120 أداة. ويدعم إصدارات Python من 3.11 إلى 3.14، ولا يزال في مرحلة التطوير الأولية. أبرز التغييرات – تعتمد مواقيت الصلاة على…",
           "en": "MCP-Dubai 0.5.0 includes the November and December updates across 120 tools. It supports Python 3.11 through 3.14 and retains the Alpha development status. What changed - Prayer times use the…"
         },
         "origin": "robot",
         "source": "gh-mahdi-salmanzade-mcp-dubai",
-        "checked": "2026-12-12"
+        "checked": "2026-12-12",
+        "ar_machine": true
       },
       {
         "id": "sitemap-tii-news-technology-innovation-institute-and-korea-institute-science-and-technol-1rhlte",

@@ -1,7 +1,7 @@
 id: mcp-ai-quran-mcp-1-1-94
 kind: release
 title:
-  ar: ""
+  ar: "خادم MCP من quran.ai بإصدار 1.1.94 في سجلّ MCP"
   en: quran.ai MCP server 1.1.94 in the MCP Registry
 date: 2026-12-17
 company: quran-foundation
@@ -9,8 +9,9 @@ entry: quran-mcp
 version: 1.1.94
 url: https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions
 summary:
-  ar: ""
+  ar: "خادم MCP رسمي من quran.com يتيح قراءة القرآن الكريم وترجمة معانيه وتفسيره وإعرابه، ويوفر قارئًا تفاعليًا بالذكاء الاصطناعي"
   en: Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com
 origin: robot
 source: mcp-registry-official
 checked: 2026-12-17
+ar_machine: true
