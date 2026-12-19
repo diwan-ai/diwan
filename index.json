@@ -7055,6 +7055,25 @@
     ],
     "news": [
       {
+        "id": "gh-khaled-alshamaa-ar-php-v7-5-0",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "Ar-PHP Version 7.5.0"
+        },
+        "date": "2026-12-18",
+        "entry": "ar-php",
+        "version": "v7.5.0",
+        "url": "https://github.com/khaled-alshamaa/ar-php/releases/tag/v7.5.0",
+        "summary": {
+          "ar": "",
+          "en": "Added support for the 2012 ALA-LC Arabic romanization standard in ar2en(). The new romanizeAlaLc() method accepts word-level guidance for ambiguous readings, capitalization, and construct endings…"
+        },
+        "origin": "robot",
+        "source": "gh-khaled-alshamaa-ar-php",
+        "checked": "2026-12-19"
+      },
+      {
         "id": "mcp-ai-quran-mcp-1-1-94",
         "kind": "release",
         "title": {
