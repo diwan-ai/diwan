@@ -1,15 +1,16 @@
 id: gh-qcri-codebadger-v0-10-0-beta
 kind: release
 title:
-  ar: ""
+  ar: "الإصدار v0.10.0-beta من codebadger"
   en: codebadger v0.10.0-beta
 date: 2026-12-13
 company: qcri
 version: v0.10.0-beta
 url: https://github.com/qcri/codebadger/releases/tag/v0.10.0-beta
 summary:
-  ar: ""
+  ar: "إصدار يضيف ميزات ويصلح أخطاء. أصبحت الأدوات تقبل مدخلات أكثر مما ترسله وكلاء النماذج اللغوية، وتعيد رسائل خطأ أقصر وأدق، وتصمد أمام إعادة تشغيل العامل مع تلميح لإعادة المحاولة…"
   en: Feature and fix release. The tools now accept more of the inputs that language-model agents send, return shorter and more specific errors, and survive worker restarts with a retry hint. Read the…
 origin: robot
 source: gh-qcri-codebadger
 checked: 2026-12-13
+ar_machine: true

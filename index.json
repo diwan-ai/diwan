@@ -7058,7 +7058,7 @@
         "id": "gh-khaled-alshamaa-ar-php-v7-5-0",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "الإصدار 7.5.0 من Ar-PHP",
           "en": "Ar-PHP Version 7.5.0"
         },
         "date": "2026-12-18",
@@ -7066,12 +7066,13 @@
         "version": "v7.5.0",
         "url": "https://github.com/khaled-alshamaa/ar-php/releases/tag/v7.5.0",
         "summary": {
-          "ar": "",
+          "ar": "أصبحت الدالة ar2en() تدعم معيار ALA-LC لعام 2012 لكتابة العربية بالحروف اللاتينية. وتتيح الدالة الجديدة romanizeAlaLc() تحديد طريقة قراءة الكلمات الملتبسة، واستخدام الحروف الكبيرة، وضبط أواخر الكلمات عند الإضافة…",
           "en": "Added support for the 2012 ALA-LC Arabic romanization standard in ar2en(). The new romanizeAlaLc() method accepts word-level guidance for ambiguous readings, capitalization, and construct endings…"
         },
         "origin": "robot",
         "source": "gh-khaled-alshamaa-ar-php",
-        "checked": "2026-12-19"
+        "checked": "2026-12-19",
+        "ar_machine": true
       },
       {
         "id": "mcp-ai-quran-mcp-1-1-94",
@@ -7098,7 +7099,7 @@
         "id": "gh-qcri-codebadger-v0-10-0-beta",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "الإصدار v0.10.0-beta من codebadger",
           "en": "codebadger v0.10.0-beta"
         },
         "date": "2026-12-13",
@@ -7106,12 +7107,13 @@
         "version": "v0.10.0-beta",
         "url": "https://github.com/qcri/codebadger/releases/tag/v0.10.0-beta",
         "summary": {
-          "ar": "",
+          "ar": "إصدار يضيف ميزات ويصلح أخطاء. أصبحت الأدوات تقبل مدخلات أكثر مما ترسله وكلاء النماذج اللغوية، وتعيد رسائل خطأ أقصر وأدق، وتصمد أمام إعادة تشغيل العامل مع تلميح لإعادة المحاولة…",
           "en": "Feature and fix release. The tools now accept more of the inputs that language-model agents send, return shorter and more specific errors, and survive worker restarts with a retry hint. Read the…"
         },
         "origin": "robot",
         "source": "gh-qcri-codebadger",
-        "checked": "2026-12-13"
+        "checked": "2026-12-13",
+        "ar_machine": true
       },
       {
         "id": "gh-mahdi-salmanzade-mcp-dubai-v0-5-0",
@@ -7137,19 +7139,20 @@
         "id": "sitemap-tii-news-technology-innovation-institute-and-korea-institute-science-and-technol-1rhlte",
         "kind": "company-update",
         "title": {
-          "ar": "",
+          "ar": "معهد الابتكار التكنولوجي (TII) ومعهد كوريا للعلوم والتكنولوجيا (KIST) يوقّعان اتفاقية لتطبيق الذكاء الاصطناعي في تحلية المياه",
           "en": "Technology Innovation Institute and Korea Institute of Science and Technology Sign Agreement to Apply AI to Desalination"
         },
         "date": "2026-12-10",
         "company": "tii",
         "url": "https://www.tii.ae/news/technology-innovation-institute-and-korea-institute-science-and-technology-sign-agreement",
         "summary": {
-          "ar": "",
+          "ar": "وقّع TII وKIST اتفاقية مدتها 18 شهرًا خلال مؤتمر الأمم المتحدة للمياه، لتطوير وكلاء ذكاء اصطناعي يحسّنون استهلاك الطاقة والمواد الكيميائية في محطات تحلية المياه بالتناضح العكسي (SWRO).",
           "en": "TII and KIST sign an 18-month agreement at the UN Water Conference to develop AI agents that optimise SWRO desalination plants for energy and chemical use."
         },
         "origin": "robot",
         "source": "sitemap-tii-news",
-        "checked": "2026-12-14"
+        "checked": "2026-12-14",
+        "ar_machine": true
       },
       {
         "id": "omran-saudi-real-estate-mcp-registry",

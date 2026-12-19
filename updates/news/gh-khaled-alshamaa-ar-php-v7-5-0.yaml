@@ -1,15 +1,16 @@
 id: gh-khaled-alshamaa-ar-php-v7-5-0
 kind: release
 title:
-  ar: ""
+  ar: "الإصدار 7.5.0 من Ar-PHP"
   en: Ar-PHP Version 7.5.0
 date: 2026-12-18
 entry: ar-php
 version: v7.5.0
 url: https://github.com/khaled-alshamaa/ar-php/releases/tag/v7.5.0
 summary:
-  ar: ""
+  ar: "أصبحت الدالة ar2en() تدعم معيار ALA-LC لعام 2012 لكتابة العربية بالحروف اللاتينية. وتتيح الدالة الجديدة romanizeAlaLc() تحديد طريقة قراءة الكلمات الملتبسة، واستخدام الحروف الكبيرة، وضبط أواخر الكلمات عند الإضافة…"
   en: Added support for the 2012 ALA-LC Arabic romanization standard in ar2en(). The new romanizeAlaLc() method accepts word-level guidance for ambiguous readings, capitalization, and construct endings…
 origin: robot
 source: gh-khaled-alshamaa-ar-php
 checked: 2026-12-19
+ar_machine: true

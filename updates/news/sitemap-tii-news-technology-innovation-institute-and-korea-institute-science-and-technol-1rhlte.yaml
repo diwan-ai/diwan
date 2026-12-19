@@ -1,14 +1,15 @@
 id: sitemap-tii-news-technology-innovation-institute-and-korea-institute-science-and-technol-1rhlte
 kind: company-update
 title:
-  ar: ""
+  ar: "معهد الابتكار التكنولوجي (TII) ومعهد كوريا للعلوم والتكنولوجيا (KIST) يوقّعان اتفاقية لتطبيق الذكاء الاصطناعي في تحلية المياه"
   en: Technology Innovation Institute and Korea Institute of Science and Technology Sign Agreement to Apply AI to Desalination
 date: 2026-12-10
 company: tii
 url: https://www.tii.ae/news/technology-innovation-institute-and-korea-institute-science-and-technology-sign-agreement
 summary:
-  ar: ""
+  ar: "وقّع TII وKIST اتفاقية مدتها 18 شهرًا خلال مؤتمر الأمم المتحدة للمياه، لتطوير وكلاء ذكاء اصطناعي يحسّنون استهلاك الطاقة والمواد الكيميائية في محطات تحلية المياه بالتناضح العكسي (SWRO)."
   en: TII and KIST sign an 18-month agreement at the UN Water Conference to develop AI agents that optimise SWRO desalination plants for energy and chemical use.
 origin: robot
 source: sitemap-tii-news
 checked: 2026-12-14
+ar_machine: true
