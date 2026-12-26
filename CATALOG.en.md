@@ -1,10 +1,10 @@
 # Diwan catalog
 
-> Generated from `entries/`. Do not edit by hand. Entries: 135.
+> Generated from `entries/`. Do not edit by hand. Entries: 136.
 
 [العربية](CATALOG.md)
 
-## Models (24)
+## Models (25)
 
 | Name | Summary | Publisher | Status | Region |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [LIDstral Arabic](https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic) | A fast classifier that tells Modern Standard Arabic, each Arabic dialect and other Arabic-script languages apart, from Morocco's digital ministry lab. | Morocco MITNRA Labs | Community | MA, MENA |
 | [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | Open clinical LLMs (8B and 70B, built on Llama 3) from M42 in Abu Dhabi. English only, and not ready for real clinical use. | M42 | Community | AE |
 | [NAMAA Egyptian TTS](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) | An open text-to-speech model for natural Egyptian Arabic speech from the NAMAA community, built on Chatterbox Multilingual TTS. | NAMAA Community | ✅ Official | EG |
+| [Sa'luk (صعلوك)](https://huggingface.co/alucardx2010/saaluk) | A 127.4M Arabic classical poetry model trained from scratch, with a prosody-aware tokenizer, a 16-meter arud verifier and open weights. | Abdulrahman Khyry | ✅ Official | EG |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | A 9B Arabic-English instruction model from SILMA AI, built on Google Gemma 2. | SILMA AI | ✅ Official | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | An Arabic text embedding model from SILMA AI, built on AraBERT, for semantic search and similarity. | SILMA AI | ✅ Official | SA |
 | [SILMA TTS](https://huggingface.co/silma-ai/silma-tts) | An open 150M-parameter text-to-speech model for Arabic and English from SILMA AI. It can clone a voice from under 8 seconds of audio and allows commercial use. | SILMA AI | ✅ Official | MENA |
