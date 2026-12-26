@@ -7058,7 +7058,7 @@
         "id": "mcp-ai-quran-mcp-1-2-22",
         "kind": "release",
         "title": {
-          "ar": "",
+          "ar": "الإصدار 1.2.22 من خادم MCP الخاص بـ quran.ai في سجلّ MCP",
           "en": "quran.ai MCP server 1.2.22 in the MCP Registry"
         },
         "date": "2026-12-24",
@@ -7067,12 +7067,13 @@
         "version": "1.2.22",
         "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions",
         "summary": {
-          "ar": "",
+          "ar": "خادم MCP الرسمي من quran.com للقرآن الكريم وترجمة معانيه وتفسيره وإعرابه، مع قارئ تفاعلي يعمل بالذكاء الاصطناعي",
           "en": "Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com"
         },
         "origin": "robot",
         "source": "mcp-registry-official",
-        "checked": "2026-12-25"
+        "checked": "2026-12-25",
+        "ar_machine": true
       },
       {
         "id": "gh-khaled-alshamaa-ar-php-v7-5-0",
