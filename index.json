@@ -7055,6 +7055,25 @@
     ],
     "news": [
       {
+        "id": "gh-literalpie-storybook-addon-rtl-v4-0-0",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "storybook-addon-rtl v4.0.0"
+        },
+        "date": "2026-12-27",
+        "entry": "storybook-addon-rtl",
+        "version": "v4.0.0",
+        "url": "https://github.com/literalpie/storybook-addon-rtl/releases/tag/v4.0.0",
+        "summary": {
+          "ar": "",
+          "en": ":tada: This release contains work from a new contributor! :tada: Thank you, YfengJ (@YfengJ), for all your work! 💥 Breaking Change - chore: update to storybook 11 54 (@literalpie) 🐛 Bug Fix - pin…"
+        },
+        "origin": "robot",
+        "source": "gh-literalpie-storybook-addon-rtl",
+        "checked": "2026-12-28"
+      },
+      {
         "id": "mcp-ai-quran-mcp-1-2-22",
         "kind": "release",
         "title": {

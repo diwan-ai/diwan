@@ -191,6 +191,7 @@
 
 ## Updates: releases and company news
 
+- 2026-12-27: [storybook-addon-rtl v4.0.0](https://github.com/literalpie/storybook-addon-rtl/releases/tag/v4.0.0)
 - 2026-12-24: [quran.ai MCP server 1.2.22 in the MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions)
 - 2026-12-18: [Ar-PHP Version 7.5.0](https://github.com/khaled-alshamaa/ar-php/releases/tag/v7.5.0)
 - 2026-12-17: [quran.ai MCP server 1.1.94 in the MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ai.quran%2Fmcp/versions)
@@ -220,7 +221,6 @@
 - 2026-10-09: [QCRI publishes M2CQA-S on Hugging Face](https://huggingface.co/datasets/QCRI/M2CQA-S)
 - 2026-10-06: [TII Launches Falcon-Emirati Alongside New Arabic AI Models for Speech and Visual Text Understanding](https://www.tii.ae/news/tii-launches-falcon-emirati-alongside-new-arabic-ai-models-speech-and-visual-text)
 - 2026-10-01: [QCRI publishes AraMega-SSum for Arabic speech LLMs](https://huggingface.co/datasets/QCRI/AraMega-SSum)
-- 2026-09-29: [Inception publishes Jais-3-0.9B-Uno on Hugging Face](https://huggingface.co/inception42/Jais-3-0.9B-Uno)
 
 ## Events
 
