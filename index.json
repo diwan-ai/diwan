@@ -7055,6 +7055,25 @@
     ],
     "news": [
       {
+        "id": "gh-mahdi-salmanzade-mcp-dubai-v0-6-0",
+        "kind": "release",
+        "title": {
+          "ar": "",
+          "en": "MCP-Dubai 0.6.0 - December knowledge review and AGPLv3"
+        },
+        "date": "2026-12-29",
+        "entry": "mcp-dubai",
+        "version": "v0.6.0",
+        "url": "https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.6.0",
+        "summary": {
+          "ar": "",
+          "en": "What changed - Reviewed all 19 knowledge domains on December 29, 2026. The audit records effective dates, source links, estimates and outstanding verification gaps. - Free zone comparisons now use…"
+        },
+        "origin": "robot",
+        "source": "gh-mahdi-salmanzade-mcp-dubai",
+        "checked": "2026-12-29"
+      },
+      {
         "id": "gh-literalpie-storybook-addon-rtl-v4-0-0",
         "kind": "release",
         "title": {
