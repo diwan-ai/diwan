@@ -2,11 +2,11 @@
 
 # فهرس ديوان
 
-> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 135.
+> هذا الملف يُولَّد تلقائيًّا من مجلد `entries/`، فلا تعدّله يدويًّا. عدد المدخلات: 136.
 
 [English](CATALOG.en.md)
 
-## النماذج (24)
+## النماذج (25)
 
 | الاسم | الوصف | الناشر | الحالة | المنطقة |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [LIDstral Arabic](https://huggingface.co/Morocco-MITNRA-Labs/LIDstral-Arabic) | أداة تصنيف سريعة تميّز العربية الفصحى ولهجاتها المختلفة واللغات الأخرى المكتوبة بالحرف العربي، من مختبر وزارة الانتقال الرقمي المغربية. | Morocco MITNRA Labs | مجتمعي | MA, MENA |
 | [Med42-v2](https://huggingface.co/m42-health/Llama3-Med42-8B) | نماذج لغوية كبيرة مفتوحة للاستخدام السريري من M42 في أبوظبي، بحجمَي 8B و70B ومبنية على Llama 3، بالإنجليزية فقط وغير جاهزة للاستخدام السريري الفعلي. | M42 | مجتمعي | AE |
 | [NAMAA Egyptian TTS](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) | نموذج مفتوح من مجتمع NAMAA يحوّل النص إلى كلام طبيعي باللهجة المصرية، مبني على Chatterbox Multilingual TTS. | NAMAA Community | ✅ رسمي | EG |
+| [Sa'luk (صعلوك)](https://huggingface.co/alucardx2010/saaluk) | نموذج عربي للشعر الكلاسيكي بحجم 127.4 مليون معامل، مدرّب من الصفر، مع مجزّئ واعٍ بالعروض ومدقّق للبحور الستة عشر وأوزان مفتوحة. | Abdulrahman Khyry | ✅ رسمي | EG |
 | [SILMA 9B Instruct](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) | نموذج من SILMA AI بالعربية والإنجليزية مدرّب على اتباع التعليمات، يضم 9 مليارات معلمة ومبني على Google Gemma 2. | SILMA AI | ✅ رسمي | SA |
 | [SILMA Embedding Matryoshka v0.1](https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1) | نموذج من SILMA AI لتمثيل النصوص العربية بمتجهات، مبني على AraBERT للبحث الدلالي وقياس التشابه. | SILMA AI | ✅ رسمي | SA |
 | [SILMA TTS](https://huggingface.co/silma-ai/silma-tts) | نموذج مفتوح من SILMA AI لتحويل النص إلى كلام بالعربية والإنجليزية، له 150 مليون معلمة، ويستنسخ الصوت من تسجيل أقصر من 8 ثوانٍ، ويُسمح باستخدامه تجاريًا. | SILMA AI | ✅ رسمي | MENA |

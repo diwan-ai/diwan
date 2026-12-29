@@ -1,5 +1,5 @@
 {
-  "count": 135,
+  "count": 136,
   "entries": [
     {
       "id": "aladhan-api",
@@ -3747,6 +3747,49 @@
       ],
       "added": "2026-12-10",
       "last_checked": "2026-12-13"
+    },
+    {
+      "id": "saaluk",
+      "type": "model",
+      "name": "Sa'luk (صعلوك)",
+      "summary": {
+        "en": "A 127.4M Arabic classical poetry model trained from scratch, with a prosody-aware tokenizer, a 16-meter arud verifier and open weights.",
+        "ar": "نموذج عربي للشعر الكلاسيكي بحجم 127.4 مليون معامل، مدرّب من الصفر، مع مجزّئ واعٍ بالعروض ومدقّق للبحور الستة عشر وأوزان مفتوحة."
+      },
+      "url": "https://huggingface.co/alucardx2010/saaluk",
+      "repo": "Abdulrahman-khyry/saaluk",
+      "publisher": "Abdulrahman Khyry",
+      "official": true,
+      "official_evidence": "https://github.com/Abdulrahman-khyry",
+      "license": "CC-BY-NC-SA-4.0 (weights) / AGPL-3.0-or-later (code)",
+      "regions": [
+        "EG"
+      ],
+      "tags": [
+        "poetry",
+        "llm",
+        "open-weights",
+        "prosody",
+        "from-scratch"
+      ],
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "industries": [
+        "language-tech",
+        "media"
+      ],
+      "tasks": [
+        "write-arabic-content",
+        "train-models",
+        "evaluate-models"
+      ],
+      "works_with": [
+        "code"
+      ],
+      "added": "2026-12-26",
+      "last_checked": "2026-12-26"
     },
     {
       "id": "silma-9b-instruct",
