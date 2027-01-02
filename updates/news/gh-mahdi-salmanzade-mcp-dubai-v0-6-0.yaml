@@ -1,15 +1,16 @@
 id: gh-mahdi-salmanzade-mcp-dubai-v0-6-0
 kind: release
 title:
-  ar: ""
+  ar: "MCP-Dubai 0.6.0 - مراجعة ديسمبر للمحتوى المعرفي وترخيص AGPLv3"
   en: MCP-Dubai 0.6.0 - December knowledge review and AGPLv3
 date: 2026-12-29
 entry: mcp-dubai
 version: v0.6.0
 url: https://github.com/mahdi-salmanzade/MCP-Dubai/releases/tag/v0.6.0
 summary:
-  ar: ""
+  ar: "أبرز التغييرات - شملت المراجعة جميع المجالات المعرفية الـ19 في 29 ديسمبر 2026. ووثّقت تواريخ السريان وروابط المصادر والتقديرات وما لا يزال بحاجة إلى تحقق. - تعتمد مقارنات المناطق الحرة الآن على…"
   en: What changed - Reviewed all 19 knowledge domains on December 29, 2026. The audit records effective dates, source links, estimates and outstanding verification gaps. - Free zone comparisons now use…
 origin: robot
 source: gh-mahdi-salmanzade-mcp-dubai
 checked: 2026-12-29
+ar_machine: true
